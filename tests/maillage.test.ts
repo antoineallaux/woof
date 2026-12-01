@@ -52,3 +52,10 @@ test('maillage : l\'article entretien lie les pages d\'achat et la loi, deux art
   const entrants = pages.filter((p) => corps(p.html).includes(`href="/${slug.replace('index.html', '')}"`));
   assert.ok(entrants.length >= 3, `${entrants.length} articles`);
 });
+
+test('maillage : chaque article agility du blog lie /agility/ une fois (OBJ-02, D-20261201-3)', () => {
+  const articles = pages.filter((p) => /^blog\/[^/]*agility[^/]*\/index\.html$/.test(p.f));
+  assert.ok(articles.length >= 15, `${articles.length} articles agility`);
+  const sans = articles.filter((p) => !corps(p.html).includes('href="/agility/"')).map((p) => p.f);
+  assert.deepEqual(sans, []);
+});
