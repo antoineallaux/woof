@@ -34,5 +34,33 @@
     "categorie": "Conseils",
     "motCle": "faire connaître son parc canin commune",
     "statut": "À publier"
+  },
+  {
+    "date": "05/01/2027",
+    "titre": "Parc canin : calendrier d'un projet, du vote du budget à la pose",
+    "categorie": "Guide Pratique",
+    "motCle": "budget communal parc canin",
+    "statut": "À publier"
+  },
+  {
+    "date": "12/01/2027",
+    "titre": "Parc canin : les questions que posent les élus avant de voter",
+    "categorie": "Conseils",
+    "motCle": "parc canin commune",
+    "statut": "À publier"
+  },
+  {
+    "date": "19/01/2027",
+    "titre": "Règlement et arrêté municipal d'un parc canin : modèle et affichage",
+    "categorie": "Règlementation",
+    "motCle": "règlement parc canin",
+    "statut": "À publier"
+  },
+  {
+    "date": "26/01/2027",
+    "titre": "Bancs, ombrage et point d'eau : les équipements de confort d'un parc canin",
+    "categorie": "Équipements",
+    "motCle": "mobilier parc canin",
+    "statut": "À publier"
   }
 ]
