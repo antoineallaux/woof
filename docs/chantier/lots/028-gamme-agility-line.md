@@ -52,3 +52,83 @@ Lot en cours : terminé, vérification à lancer par le chef.
 Fait : 19 pages FC (16 adresses gardées, 3 neuves), images, 19 PDF, 4 articles sourcés, /agility/, /produits/, accueil, llms-full.txt, planning, test des mots interdits ; préprod locale contrôlée ; captures 1440 et 390.
 Reste : rien dans ce lot ; publication retenue (prix et date d'Antoine).
 Dernière preuve : 109 tests verts, recherche des mots interdits vide (code 1), captures docs/chantier/lots/028-captures/.
+
+Demande de fusion : PR #33 https://github.com/antoineallaux/woof/pull/33 (ouverte, NON fusionnée : publication retenue).
+
+Préprod locale (atelier/preprod-locale.sh, http://127.0.0.1:50561/), codes HTTP des 19 pages, PDF, images et articles :
+```
+200 /produits/petite-plateforme/ · 200 /fiches/FC-101.pdf · 200 FC-101.webp · 200 FC-101-face.webp
+200 /produits/grande-plateforme/ · 200 /fiches/FC-102.pdf · 200 FC-102.webp · 200 FC-102-face.webp
+200 /produits/petite-palissade/ · 200 /fiches/FC-103.pdf · 200 FC-103.webp · 200 FC-103-face.webp
+200 /produits/grande-palissade/ · 200 /fiches/FC-104.pdf · 200 FC-104.webp · 200 FC-104-face.webp
+200 /produits/grande-passerelle/ · 200 /fiches/FC-105.pdf · 200 FC-105.webp · 200 FC-105-face.webp
+200 /produits/passerelle/ · 200 /fiches/FC-106.pdf · 200 FC-106.webp · 200 FC-106-face.webp
+200 /produits/barre-saut/ · 200 /fiches/FC-107.pdf · 200 FC-107.webp · 200 FC-107-face.webp
+200 /produits/slalom/ · 200 /fiches/FC-108.pdf · 200 FC-108.webp · 200 FC-108-face.webp
+200 /produits/champignons/ · 200 /fiches/FC-109.pdf · 200 FC-109.webp · 200 FC-109-face.webp
+200 /produits/petite-balance/ · 200 /fiches/FC-110.pdf · 200 FC-110.webp · 200 FC-110-face.webp
+200 /produits/grande-balance/ · 200 /fiches/FC-111.pdf · 200 FC-111.webp · 200 FC-111-face.webp
+200 /produits/haie-de-saut/ · 200 /fiches/FC-112.pdf · 200 FC-112.webp · 200 FC-112-face.webp
+200 /produits/tunnel-maison/ · 200 /fiches/FC-113.pdf · 200 FC-113.webp · 200 FC-113-face.webp
+200 /produits/tunnel-maison-xl/ · 200 /fiches/FC-113-2.pdf · 200 FC-113-2.webp · 200 FC-113-2-face.webp
+200 /produits/cerceau/ · 200 /fiches/FC-114.pdf · 200 FC-114.webp · 200 FC-114-face.webp
+200 /produits/3-cercles/ · 200 /fiches/FC-115.pdf · 200 FC-115.webp · 200 FC-115-face.webp
+200 /produits/banc/ · 200 /fiches/FC-116.pdf · 200 FC-116.webp · 200 FC-116-face.webp
+200 /produits/panneau-info/ · 200 /fiches/FC-117.pdf · 200 FC-117.webp · 200 FC-117-face.webp
+200 /produits/borne-urinoir/ · 200 /fiches/FC-118.pdf · 200 FC-118.webp · 200 FC-118-face.webp
+200 /blog/agility-line-bleu-et-jaune-les-couleurs-que-voit-le-chien/
+200 /blog/agility-line-dimensions-comparees-au-reglement-fci/
+200 /blog/agility-line-materiaux-visserie-anti-vol-et-entretien/
+200 /blog/agility-line-surfaces-antiderapantes-epoxy-et-lattes/
+```
+Plan du site (sitemap-0.xml de la préprod) : /produits/haie-de-saut/, /produits/banc/, /produits/borne-urinoir/ et les 4 articles /blog/agility-line-…/ y figurent.
+
+Captures (préprod locale) : `docs/chantier/lots/028-captures/grande-palissade-1440.jpg`, `borne-urinoir-390.jpg`, `agility-section-1440.jpg`, `agility-section-390.jpg`, `article-couleurs-1440.jpg`, `article-fci-390.jpg`. Largeur de page 390 pour une fenêtre de 390 (borne-urinoir, /agility/, article FCI) : pas de défilement horizontal.
+
+Test neuf rouge : « Acier galvanisé, homologué, 1 200 € HT » glissé dans src/content/products/slalom.json, `node --test tests/agility-line.test.ts`, puis fichier remis à l'identique :
+```
+✖ Agility Line : aucun mot interdit, galvanisé (8.176084ms)
+✖ Agility Line : aucun mot interdit, homologué (7.49825ms)
+✖ Agility Line : aucun mot interdit, prix (7.275667ms)
+  +   'données slalom.json : « galvanis »'
+  +   'données slalom.json : « homologu »'
+  +   'données slalom.json : « 1 200 € »'
+```
+code 1
+
+Recherche des mots interdits (galvanisé, homologué, conforme, certifié, norme, EN 1176, zone de sécurité, gaine, massif, enterré, anthracite, poids, kg, fabricant français, €, garantie) sur les 19 fiches FC (données + pages construites) et les 4 articles (sources + pages construites), `bash recherche.sh` (grep -n -i -E sur 46 fichiers) :
+```
+46 fichiers
+```
+code 1 (1 = aucune ligne trouvée)
+
+Build (npm run build), fin de sortie :
+```
+14:46:30 [@astrojs/vercel] Copying static files to .vercel/output/static
+14:46:30 [build] Server built in 7.53s
+14:46:30 [build] Complete!
+```
+code 0
+
+Tests (npm test, comprend tests/agility-line.test.ts) :
+```
+ℹ tests 109
+ℹ suites 0
+ℹ pass 109
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 932.72925
+```
+code 0
+
+gitleaks git --log-opts="origin/main..HEAD" . :
+```
+2:46PM INF 2 commits scanned.
+2:46PM INF scanned ~125354 bytes (125.35 KB) in 106ms
+2:46PM INF no leaks found
+```
+code 0
+
+~/Projects/atelier/livre.sh
