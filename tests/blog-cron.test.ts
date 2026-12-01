@@ -161,6 +161,10 @@ test('validateur : personne, témoignage, citation, étude ou « certifié » in
     'Selon une étude, les propriétaires marchent plus.',
     'Des équipements certifiés conformes aux normes.',
     'Chaque livraison est accompagnée du certificat de conformité.',
+    'comme en témoignent les paroles de riverains.',
+    "Lisez l'avis d'un éducateur canin.",
+    "L’avis d’une vétérinaire compte.",
+    "Selon l'étude de l'Université de Lyon.",
   ]) {
     assert.throws(() => validerEtFormaterMdx(reponse({ article: corps(` ${phrase}`) }), sheet), /Invention détectée/, phrase);
   }
@@ -172,6 +176,26 @@ test('dépôt : aucun article du blog avec personne, témoignage, étude ou « c
   const trouves = readdirSync('src/content/blog').filter((f) => f.endsWith('.mdx'))
     .flatMap((f) => { const r = inventions(readFileSync(`src/content/blog/${f}`, 'utf8')); return r ? [`${f} : ${r}`] : []; });
   assert.deepEqual(trouves, []);
+});
+
+// Articles retitrés par le lot 027 : un lien interne vers eux reprend leur titre actuel, jamais l'ancien
+test('dépôt : tout lien interne vers un article retitré porte son titre actuel', () => {
+  const retitres = ['lavis-dun-veterinaire-sur-les-structures-dagility-du-parc-canin', 'un-educateur-donne-son-avis-sur-les-modules-dagility-en-libre-acces',
+    'temoignage-mon-chien-sest-metamorphose-grace-au-parc-canin', 'etude-les-benefices-du-parc-canin-sur-la-sante-des-proprietaires',
+    'paroles-de-riverains-limpact-positif-du-parc-canin-sur-le-quartier', 'succes-damenagement-du-terrain-vague-au-parc-chien-collectivite'];
+  const titre = (slug: string) => readFileSync(`src/content/blog/${slug}.mdx`, 'utf8').match(/^title: "(.*)"$/m)![1].replace(/\\"/g, '"').replace(/\.$/, '');
+  const fichiers = ['src/content/blog', 'src/pages', 'src/components'].flatMap((d) => readdirSync(d, { recursive: true, encoding: 'utf8' }).map((f) => `${d}/${f}`)).filter((f) => /\.(mdx?|astro)$/.test(f));
+  const ecarts: string[] = [];
+  let vus = 0;
+  for (const f of fichiers) {
+    for (const [, texte, slug] of readFileSync(f, 'utf8').matchAll(/\[([^\]]+)\]\((?:https:\/\/www\.woof-parcs\.fr)?\/blog\/([^/)#]+)\/?[^)]*\)/g)) {
+      if (!retitres.includes(slug)) continue;
+      vus++;
+      if (texte !== titre(slug)) ecarts.push(`${f} : « ${texte} » ≠ « ${titre(slug)} »`);
+    }
+  }
+  assert.deepEqual(ecarts, []);
+  assert.ok(vus >= 6, `${vus} liens vus`);
 });
 
 test('validateur : titre SEO 20-65 caractères', () => {

@@ -70,7 +70,8 @@ export function construireRequeteClaude(ligne: EntreePlanning, annee: number = n
 export const INVENTIONS: [string, RegExp][] = [
   ['personne nommée', /\b(Dr\.?|Docteur|Madame|Monsieur|Mme|Mlle|Professeur|Pr\.)\s+[A-ZÉ][a-zéèëï]+/],
   ['personne présentée par son métier', /\b[A-ZÉ][a-zéèëï]+(-[A-ZÉ][a-zéèëï]+)?( [A-ZÉ][a-zéèëï]+)?, (vétérinaire|éducat|comportementaliste|maire|adjoint|élu|président|habitant|riverain|directeur|directrice|membre|propriétaire|agent|gérant)/],
-  ['témoignage', /témoignage|\btémoigne\b/i],
+  ['témoignage', /témoign|paroles de riverains/i],
+  ['avis d\'expert inventé', /avis d['’]une? (vétérinaire|éducat|comportementaliste|expert)/i],
   ['citation attribuée', /\b(explique|raconte|confie|affirme|souligne|témoigne|conclut|précise|ajoute|assure|s'exclame|se souvient)-t-(il|elle)\b/i],
   ['étude', /universit[ée]|selon (une?|les|des|plusieurs) (étude|enquête|recherche|sondage)|(une|des|plusieurs) (études?|recherches?|enquêtes?) (publiée|menée|réalisée|récente|scientifique|américaine|britannique|canadienne|montrent|démontrent|révèlent|confirment|ont montré)/i],
   ['allégation de conformité', /certifi|conformes? aux normes|conformité aux normes/i],

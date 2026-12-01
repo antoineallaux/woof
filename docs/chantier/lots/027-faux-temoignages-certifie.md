@@ -16,7 +16,7 @@ Porte         : rien
 Ticket        : aucun
 Demande       : D-20261201-27
 Branche       : lot/027-faux-temoignages-certifie
-Tentatives    : 1/3
+Tentatives    : 2/3
 
 ## Ce qui change
 
@@ -46,19 +46,72 @@ Aussi : « selon plusieurs études, plus de la moitié des foyers français poss
 - prompt : paragraphe « INVENTIONS INTERDITES (D-20261201-27) » (aucune personne, témoignage, citation attribuée, client, commune équipée ni étude ; jamais « certifié », « conforme aux normes », « certificat de conformité ») ;
 - contrôle avant publication : `inventions()` (personne nommée, personne présentée par son métier, témoignage, « explique-t-elle », université / étude / enquête / sondage, allégation de conformité) ; un article qui en contient est refusé (« Invention détectée (…) »), son entrée du planning passe en « Erreur : … », rien n'est publié. Limite : ce sont des motifs, pas une lecture du texte (commentaire `ponytail:` dans le code).
 
-**5. Tests** : `tests/blog-cron.test.ts` (consigne présente, 10 phrases relevées refusées + titre, faux positifs « étude de sol », « enquête publique », « Y a-t-il » acceptés ; scan des 47 articles du dépôt) ; `tests/chiffres.test.ts` (site construit, texte + JSON-LD + llms-full.txt : « certifié / conforme aux normes », « des milliers d'espaces publics », « 100 % acier »).
+**4 bis. Liens internes vers les articles retitrés** (tentative 2, verdict REFUS t1) : les 6 liens qui annonçaient encore les anciens titres reprennent le titre actuel de l'article visé : « comme en témoignent les paroles de riverains » (loi), « Paroles de riverains : L'impact positif… » (attractivité, revêtements), « l'avis d'un éducateur canin » (lien maître-chien), « L'avis d'un éducateur » (inclusion), « bien-être des propriétaires » (terrain vague). Rien d'autre ne renvoyait aux anciens titres : `llms-full.txt` et le plan du site sont tirés des titres et adresses (adresses gardées), `vercel.json` ne redirige que l'adresse de l'article étude.
+
+**5. Tests** : `tests/blog-cron.test.ts` (consigne présente, 10 phrases relevées refusées + titre, faux positifs « étude de sol », « enquête publique », « Y a-t-il » acceptés ; scan des 47 articles du dépôt, motifs élargis en tentative 2 : « témoign… » sous toutes ses formes, « paroles de riverains », « avis d'un/d'une vétérinaire, éducateur, comportementaliste, expert », université ; nouveau test « tout lien interne vers un article retitré porte son titre actuel » qui lit les liens de src/content/blog, src/pages et src/components et compare leur texte au titre de l'article visé) ; `tests/chiffres.test.ts` (site construit, texte + JSON-LD + llms-full.txt : « certifié / conforme aux normes », « des milliers d'espaces publics », « 100 % acier »).
 
 ## Pour Alfred
 Textes du site Woof seulement : plus aucune vétérinaire, éducateur, riverain, association ni étude inventés (6 articles réécrits, mêmes adresses), plus de « certifié » ni de « conforme aux normes » nulle part, plus de « des milliers d'espaces publics » ni de « 100 % acier galvanisé ». Le générateur d'articles refuse désormais tout article qui invente une personne, une citation, une étude ou un « certifié ».
-Non traité (hors demande, à signaler au pilote SEO) : article « financer un caniparc » : « l'AFNOR publie les référentiels applicables… à exiger auprès du fabricant » laisse croire qu'une norme s'applique ; article « tendances 2026 » : « normes renforcées », « de plus en plus strictes » (prévision sans source) ; FAQ « 15 à 20 ans » contre /agility/ « 20 ans » (diagnostic § 3 point 4).
-Suite : mise en service : Alfred cherche sur woof-parcs.fr en ligne (accueil, /agility/, /qui-sommes-nous/, /contact/, /cgv/, les 6 articles) « certifi », « conforme aux normes », « certificat de conformité », « milliers d'espaces », « 100% », « Dubois », « Jean-Luc », « Laura », « British Columbia » : aucun résultat attendu.
+Non traité (hors demande, à signaler au pilote SEO) : article « financer un caniparc » : « l'AFNOR publie les référentiels applicables… à exiger auprès du fabricant » laisse croire qu'une norme s'applique ; article « tendances 2026 » : « normes renforcées », « de plus en plus strictes » (prévision sans source) ; FAQ « 15 à 20 ans » contre /agility/ « 20 ans » (diagnostic § 3 point 4) ; article « budget participatif » l. 33 : « un foyer français sur deux possède un chien ou un chat, selon les données publiées par des organismes comme la Société Centrale Canine » (chiffre attribué sans source précise, remarque du verdict t1).
+Suite : mise en service : Alfred cherche sur woof-parcs.fr en ligne (accueil, /agility/, /qui-sommes-nous/, /contact/, /cgv/, les 6 articles) « certifi », « conforme aux normes », « certificat de conformité », « milliers d'espaces », « 100% », « Dubois », « Jean-Luc », « Laura », « British Columbia », « témoign », « paroles de riverains », « avis d'un éducateur » : aucun résultat attendu.
 
 ## Preuve
-Lot en cours : terminé, vérification à lancer par le chef.
-Fait : 6 articles réécrits sans personne ni étude inventée, « certifié » et « conforme aux normes » retirés du site, deux chiffres de marque retirés, consigne et contrôle du générateur, tests neufs (rouges sur main, verts), build et 92 tests verts, JSON-LD valides, captures.
+Lot en cours : tentative 2 terminée, vérification à lancer par le chef.
+Fait (t2) : 6 liens internes alignés sur les titres actuels, scan du dépôt élargi aux formes fléchies et comparaison texte de lien / titre, 93 tests et build verts.
+Fait (t1) : 6 articles réécrits sans personne ni étude inventée, « certifié » et « conforme aux normes » retirés du site, deux chiffres de marque retirés, consigne et contrôle du générateur, tests neufs (rouges sur main, verts), build et 92 tests verts, JSON-LD valides, captures.
 Reste : rien.
-Dernière preuve : 92 tests verts, captures docs/chantier/lots/027-captures/.
+Dernière preuve : 93 tests verts (t2), captures docs/chantier/lots/027-captures/.
 Demande de fusion : PR #32 https://github.com/antoineallaux/woof/pull/32
+
+### Tentative 2
+
+Tests neufs rouges sur la version refusée (worktree jetable à 333f6e0, test et générateur de la t2 copiés) : `node --test tests/blog-cron.test.ts`, extrait :
+```
+✖ dépôt : aucun article du blog avec personne, témoignage, étude ou « certifié » inventés (4.130417ms)
+✖ dépôt : tout lien interne vers un article retitré porte son titre actuel (3.347125ms)
+ℹ pass 25
+ℹ fail 2
+  +   'comparatif-des-revetements-de-sol-pour-un-parc-chien-collectivite-durable.mdx : témoignage : « Paroles de riverains »',
+  +   'creation-dun-parc-chien-collectivite-ce-que-dit-la-loi.mdx : témoignage : « témoign »',
+  +   "inclusion-comment-les-nouveaux-modeles-de-parc-pour-chien-sadaptent-desormais-aux-maitres-a-mobilite-reduite.mdx : avis d'expert inventé : « avis d'un éducat »",
+  +   "pourquoi-lagility-en-parc-canin-renforce-le-lien-maitre-chien.mdx : avis d'expert inventé : « avis d'un éducat »",
+  +   'pourquoi-le-parc-chien-collectivite-devient-un-critere-dattractivite.mdx : témoignage : « Paroles de riverains »'
+  +   "src/content/blog/creation-dun-parc-chien-collectivite-ce-que-dit-la-loi.mdx : « paroles de riverains » ≠ « L'impact du parc canin sur le quartier : ce que les riverains peuvent en attendre »",
+  +   "src/content/blog/pourquoi-lagility-en-parc-canin-renforce-le-lien-maitre-chien.mdx : « l'avis d'un éducateur canin » ≠ « Modules d'agility en libre accès : atouts, limites et bonnes pratiques »",
+  +   'src/content/blog/succes-damenagement-du-terrain-vague-au-parc-chien-collectivite.mdx : « bien-être des propriétaires » ≠ « Les bénéfices du parc canin pour la santé des propriétaires »'
+```
+code 1
+
+Build (`npm run build`), fin de sortie :
+```
+14:40:57 [@astrojs/vercel] Copying static files to .vercel/output/static
+14:40:57 [build] Server built in 4.23s
+14:40:57 [build] Complete!
+```
+code 0
+
+Tests (`npm test`) :
+```
+✔ validateur : personne, témoignage, citation, étude ou « certifié » inventés refusés (3.187417ms)
+✔ dépôt : aucun article du blog avec personne, témoignage, étude ou « certifié » inventés (10.52875ms)
+✔ dépôt : tout lien interne vers un article retitré porte son titre actuel (6.799333ms)
+ℹ tests 93
+ℹ pass 93
+ℹ fail 0
+```
+code 0
+
+Recherche des formes fléchies et anciens titres (sources, fichiers publics, vercel.json, site construit) :
+```
+$ P="témoign[a-zé]*|avis d['’]une? (vétérinaire|éducat|comportementaliste|expert)|paroles de riverains|étude de l['’]université|un éducateur donne|succès d'aménagement|métamorphos"
+$ git grep -nliE "$P" -- src public vercel.json ':!src/lib/blog-cron.ts'
+code 1
+$ grep -rliE "$P" dist/client --include='*.html' --include='*.txt' --include='*.xml'
+code 1
+```
+Aucun résultat (code 1 = rien trouvé). `dist/client/llms-full.txt` liste les 6 articles sous leurs nouveaux titres.
+
+### Tentative 1
 
 Tests neufs rouges avant (contenu de `origin/main` pour src/content/blog, src/pages, src/components ; tests et générateur du lot) : `node --test tests/chiffres.test.ts tests/blog-cron.test.ts`, extrait :
 ```
