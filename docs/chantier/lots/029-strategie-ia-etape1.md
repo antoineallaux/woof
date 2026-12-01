@@ -193,7 +193,8 @@ Contrôle de types (`npx astro check`) :
 - 0 warnings
 - 38 hints
 ```
-Identique à main (erreurs préexistantes de devis.astro, contact.astro, tests/mesure.test.ts, lot 027) ; aucune dans les fichiers du lot.
+code 1
+Identique à main : `npx astro check` relancé sur une copie détachée de origin/main (98e5d72) donne aussi 95 erreurs (branche : 95, main : 95). Erreurs préexistantes (devis.astro, contact.astro, tests/mesure.test.ts, lot 027) ; aucune dans les fichiers du lot.
 
 gitleaks protect --staged (code du lot) :
 ```
