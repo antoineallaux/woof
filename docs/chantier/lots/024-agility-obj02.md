@@ -103,3 +103,4 @@ gitleaks protect --staged :
 8:13AM INF no leaks found
 ```
 code 0
+~/Projects/atelier/livre.sh
