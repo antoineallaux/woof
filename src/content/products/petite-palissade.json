@@ -1,72 +1,87 @@
 {
   "name": "Petite Palissade - Parcours Agility Chien",
   "slug": "petite-palissade",
-  "category": "saut",
-  "description": "Petite palissade agility en acier pour parc canin. Robuste et durable, il développe l'équilibre du chien. L'équipement idéal pour les collectivités.",
-  "longDescription": "La petite Palissade est l'obstacle de franchissement idéal pour initier les chiens à l'équilibre sur votre parcours canin agility. Avec sa hauteur rassurante, il permet aux débutants et petites races de monter et descendre en confiance. Sa structure en acier galvanisé garantit une longévité exceptionnelle dans les espaces verts publics.",
-  "image": "/assets/products/AG01.webp",
-  "imageAlt": "Petite Palissade - Parcours Agility Chien",
+  "category": "contact",
+  "description": "Petite Palissade agility Woof! Agility Line : palissade en A de 988 mm de haut, rampes antidérapantes à lattes PEHD de 10 mm.",
+  "longDescription": "La Petite Palissade est une palissade en A : le chien monte une rampe et redescend par l'autre. Avec un sommet à 988 mm du sol, c'est la version basse de la palissade Agility Line. Ses panneaux en contreplaqué marine de 18 mm sont revêtus d'époxy antidérapant et équipés de lattes antidérapantes en PEHD de 10 mm d'épaisseur.",
+  "image": "/assets/products/FC-103.webp",
+  "imageAlt": "Petite Palissade de la gamme Woof! Agility Line, vue de trois quarts",
+  "imageFace": "/assets/products/FC-103-face.webp",
   "features": [
-    "Acier galvanisé thermolaqué",
-    "Garantie 5 ans",
-    "Installation possible sur devis"
+    "Montée et descente sur une palissade en A",
+    "Sommet à 988 mm du sol",
+    "Emprise de 2 652 × 1 000 mm",
+    "Lattes antidérapantes en PEHD de 10 mm",
+    "Zones de bas de rampe en jaune"
   ],
-  "ref": "AG01",
+  "ref": "FC-103",
+  "gamme": "Agility Line",
+  "prixHT": null,
+  "utilisation": [
+    "Placez le chien dans l'axe de la rampe de montée.",
+    "Accompagnez-le au pas pendant la montée, en laisse si besoin.",
+    "Laissez-le basculer au sommet puis descendre sans sauter.",
+    "Arrêtez-le en bas de rampe, sur la zone jaune, avant de le récompenser."
+  ],
+  "astuce": "Gardez un rythme lent au début pour que le chien pose les pattes sur chaque latte.",
+  "arguments": [
+    "Rampes en contreplaqué marine de 18 mm revêtues d'époxy antidérapant, avec lattes en PEHD de 10 mm.",
+    "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
+    "Structure en acier Q235 protégée par cataphorèse puis peinture poudre.",
+    "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
+    "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
+  ],
   "faq": [
     {
-      "question": "À quels types de chiens s'adresse ce petit pont pour aire canine ?",
-      "answer": "Ce module est spécifiquement conçu pour les chiens débutants, les chiots ou les races de petite taille. Moins impressionnant qu'une grande passerelle, ce Petit Bridge permet d'apprendre le franchissement en douceur dans votre parc canin municipal, rendant l'activité accessible à tous les usagers, même les moins expérimentés."
+      "question": "À quoi sert la Petite Palissade ?",
+      "answer": "Elle fait travailler la montée et la descente d'un plan incliné : le chien grimpe une rampe, passe le sommet et redescend par l'autre. Son sommet à 988 mm en fait une palissade d'initiation, à côté de la Grande Palissade qui monte à 1 594 mm."
     },
     {
-      "question": "La petite palissade convient-il à toutes les races de chiens ?",
-      "answer": "Oui, la petite palissade est conçu pour accueillir toutes les races de chiens dans votre parc canin. Sa hauteur réduite le rend particulièrement adapté aux chiens débutants, aux chiots et aux petites races."
+      "question": "Quelles sont les dimensions de la Petite Palissade ?",
+      "answer": "Selon la fiche technique FC-103 : dimensions hors sol : 2 652 × 1 000 mm ; hauteur hors sol : 988 mm. Toutes les cotes figurent sur le plan de la fiche technique PDF."
     },
     {
-      "question": "Quel est l'intérêt éducatif de cet agrès pour les chiens ?",
-      "answer": "Ce module de montée et descente développe la proprioception (conscience du corps) et la confiance du chien. En franchissant l'obstacle, l'animal apprend à gérer son équilibre et à se concentrer, renforçant ainsi sa complicité avec son maître au sein de votre aire d'ébats pour chiens."
+      "question": "En quels matériaux est fabriquée la Petite Palissade ?",
+      "answer": "Structure en acier Q235 protégée par cataphorèse puis peinture poudre ; panneaux : contreplaqué marine 18 mm ; revêtement : époxy antidérapant ; lattes antidérapantes : PEHD 10 mm ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-103."
     },
     {
-      "question": "Cet équipement nécessite-t-il un entretien particulier ?",
-      "answer": "Non, l'entretien est minimal. Une simple inspection visuelle régulière et un nettoyage à l'eau suffisent pour maintenir cet obstacle agility en parfait état. Sa conception robuste est pensée pour minimiser les interventions des services techniques municipaux sur le long terme."
+      "question": "Comment se compare-t-elle à la palissade de compétition ?",
+      "answer": "Le règlement d'agility de la FCI (en vigueur depuis le 1er juillet 2025) fixe le sommet de la palissade à 170 cm et des lattes de 0,5 à 1 cm d'épaisseur. La Petite Palissade est volontairement plus basse, à 988 mm, et ses lattes en PEHD mesurent 10 mm d'épaisseur."
+    },
+    {
+      "question": "Où trouver le plan coté de la Petite Palissade ?",
+      "answer": "La fiche technique PDF de la référence FC-103, téléchargeable sur cette page, donne le plan coté, les vues et les matériaux de l'équipement. Elle sert à préparer l'implantation avec les services techniques de la collectivité."
     }
   ],
-  "technicalSheet": "/fiches/AG01.pdf",
+  "technicalSheet": "/fiches/FC-103.pdf",
   "specs": [
     {
-      "label": "Emprise au sol",
-      "value": "1 638 × 865 mm"
+      "label": "Dimensions hors sol",
+      "value": "2 652 × 1 000 mm"
     },
     {
-      "label": "Hauteur",
-      "value": "722 mm"
+      "label": "Hauteur hors sol",
+      "value": "988 mm"
     },
     {
-      "label": "Matériaux",
-      "value": "Acier galvanisé, PEHD, aluminium, acier inoxydable"
+      "label": "Structure",
+      "value": "Acier Q235, cataphorèse et peinture poudre"
     },
     {
-      "label": "Finition",
-      "value": "Thermolaquage"
+      "label": "Panneaux",
+      "value": "Contreplaqué marine 18 mm"
     },
     {
-      "label": "Assemblage",
-      "value": "À assembler"
+      "label": "Revêtement",
+      "value": "Époxy antidérapant"
     },
     {
-      "label": "Scellement",
-      "value": "Scellement direct"
+      "label": "Lattes antidérapantes",
+      "value": "PEHD 10 mm"
     },
     {
-      "label": "Nombre de massifs",
-      "value": "6"
-    },
-    {
-      "label": "Massifs béton",
-      "value": "400 × 400 × 600 mm, 300 × 300 × 600 mm"
-    },
-    {
-      "label": "Profondeur d'ancrage",
-      "value": "600 mm"
+      "label": "Visserie",
+      "value": "Inox 304 anti-vol"
     }
   ]
 }

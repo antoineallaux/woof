@@ -1,60 +1,87 @@
 {
   "name": "Grande Palissade - Parcours Agility Chien",
   "slug": "grande-palissade",
-  "category": "saut",
-  "description": "Grande Palissade agility pour collectivités. Robuste en acier et antidérapant, cet équipement développe l'équilibre de tous les chiens en toute sécurité.",
-  "longDescription": "La grande palissade est l'agrès emblématique qui structure visuellement votre parcours canin agility. Avec ses dimensions généreuses, cet obstacle invite les chiens à travailler leur équilibre en hauteur. Sa conception en acier galvanisé garantit une sécurité totale et une résistance durable pour les aménagements de parcs publics.",
-  "image": "/assets/products/AG02.webp",
-  "imageAlt": "Grande Palissade - Parcours Agility Chien",
+  "category": "contact",
+  "description": "Grande Palissade agility Woof! Agility Line : palissade en A de 1 594 mm de haut et 1 000 mm de large, rampes à lattes antidérapantes.",
+  "longDescription": "La Grande Palissade est la version haute de la palissade en A : le chien monte une rampe, passe le sommet à 1 594 mm du sol et redescend par l'autre. Larges de 1 000 mm, ses panneaux en contreplaqué marine de 18 mm sont revêtus d'époxy antidérapant et équipés de lattes antidérapantes en PEHD. Les bas de rampe sont jaunes, le reste bleu.",
+  "image": "/assets/products/FC-104.webp",
+  "imageAlt": "Grande Palissade de la gamme Woof! Agility Line, vue de trois quarts",
+  "imageFace": "/assets/products/FC-104-face.webp",
   "features": [
-    "Acier galvanisé thermolaqué",
-    "Garantie 5 ans",
-    "Installation possible sur devis"
+    "Montée et descente sur une palissade en A haute",
+    "Sommet à 1 594 mm du sol",
+    "Rampes de 1 000 mm de large",
+    "Lattes antidérapantes en PEHD",
+    "Zones de bas de rampe en jaune"
   ],
-  "ref": "AG02",
+  "ref": "FC-104",
+  "gamme": "Agility Line",
+  "prixHT": null,
+  "utilisation": [
+    "Placez le chien dans l'axe de la rampe de montée, avec un peu d'élan.",
+    "Accompagnez-le pendant la montée en restant à sa hauteur.",
+    "Laissez-le passer le sommet puis descendre sans sauter.",
+    "Arrêtez-le en bas de rampe, sur la zone jaune, avant de le récompenser."
+  ],
+  "astuce": "Gardez la Petite Palissade pour les débuts et réservez la grande aux chiens à l'aise sur la montée.",
+  "arguments": [
+    "Rampes en contreplaqué marine de 18 mm revêtues d'époxy antidérapant, avec lattes en PEHD.",
+    "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
+    "Structure en acier Q235 protégée par cataphorèse puis peinture poudre.",
+    "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
+    "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
+  ],
   "faq": [
     {
-      "question": "Pour quels types de chiens la grande palissade est-elle adaptée ?",
-      "answer": "Contrairement aux petits modules, cette grande palissade pour parc canin est dimensionnée pour accueillir les chiens de moyenne et grande taille. C'est l'équipement roi pour les races sportives (Bergers, Labradors) qui peuvent y exercer leur motricité et leur concentration dans un espace dédié de votre commune."
+      "question": "À quoi sert la Grande Palissade ?",
+      "answer": "Elle fait travailler la montée et la descente d'un plan incliné haut : le chien grimpe une rampe, passe le sommet à 1 594 mm du sol et redescend par l'autre. Elle prend le relais de la Petite Palissade, haute de 988 mm."
     },
     {
-      "question": "Le revêtement est-il sécurisé pour éviter les chutes ?",
-      "answer": "La sécurité est notre priorité sur un parcours agility collectivité. La surface de marche de la grande palissade est intégralement recouverte d'un matériau antidérapant haute performance. Cela permet aux chiens d'évoluer en hauteur sans risquer de glisser, même si le matériel est mouillé par la pluie."
+      "question": "Quelles sont les dimensions de la Grande Palissade ?",
+      "answer": "Selon la fiche technique FC-104 : dimensions hors sol : 4 380 × 1 000 mm ; hauteur hors sol : 1 594 mm. Toutes les cotes figurent sur le plan de la fiche technique PDF."
     },
     {
-      "question": "Quels exercices peut-on faire avec la grande palissade ?",
-      "answer": "La grande palissade permet de travailler l'équilibre, la confiance et la coordination des chiens. Dans un parc canin, il peut être intégré à un parcours complet d'agility pour varier les exercices."
+      "question": "En quels matériaux est fabriquée la Grande Palissade ?",
+      "answer": "Structure en acier Q235 protégée par cataphorèse puis peinture poudre ; panneaux : contreplaqué marine 18 mm ; revêtement : époxy antidérapant ; lattes antidérapantes : PEHD ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-104."
     },
     {
-      "question": "La grande palissade nécessite-t-il un entretien particulier ?",
-      "answer": "Non, la grande palissade est conçu pour une maintenance minimale. Son revêtement thermolaqué le protège contre la corrosion. Un simple nettoyage occasionnel suffit pour conserver son aspect dans votre parc canin."
+      "question": "Comment se compare-t-elle à la palissade de compétition ?",
+      "answer": "Le règlement d'agility de la FCI (en vigueur depuis le 1er juillet 2025) place le sommet de la palissade à 170 cm et demande des rampes d'au moins 90 cm de large. La Grande Palissade a un sommet à 1 594 mm, soit environ 11 cm plus bas, et des rampes de 1 000 mm de large."
+    },
+    {
+      "question": "Où trouver le plan coté de la Grande Palissade ?",
+      "answer": "La fiche technique PDF de la référence FC-104, téléchargeable sur cette page, donne le plan coté, les vues et les matériaux de l'équipement. Elle sert à préparer l'implantation avec les services techniques de la collectivité."
     }
   ],
-  "technicalSheet": "/fiches/AG02.pdf",
+  "technicalSheet": "/fiches/FC-104.pdf",
   "specs": [
     {
-      "label": "Emprise au sol",
-      "value": "3 203 × 968 mm"
+      "label": "Dimensions hors sol",
+      "value": "4 380 × 1 000 mm"
     },
     {
-      "label": "Hauteur",
-      "value": "1 113 mm"
+      "label": "Hauteur hors sol",
+      "value": "1 594 mm"
     },
     {
-      "label": "Matériaux",
-      "value": "Acier galvanisé, aluminium, acier inoxydable"
+      "label": "Structure",
+      "value": "Acier Q235, cataphorèse et peinture poudre"
     },
     {
-      "label": "Finition",
-      "value": "Thermolaquage"
+      "label": "Panneaux",
+      "value": "Contreplaqué marine 18 mm"
     },
     {
-      "label": "Nombre de massifs",
-      "value": "6"
+      "label": "Revêtement",
+      "value": "Époxy antidérapant"
     },
     {
-      "label": "Massifs béton",
-      "value": "400 × 400 mm, 300 × 300 mm"
+      "label": "Lattes antidérapantes",
+      "value": "PEHD"
+    },
+    {
+      "label": "Visserie",
+      "value": "Inox 304 anti-vol"
     }
   ]
 }

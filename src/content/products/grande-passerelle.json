@@ -1,52 +1,87 @@
 {
   "name": "Grande Passerelle - Parcours Agility Chien",
   "slug": "grande-passerelle",
-  "category": "plateforme",
-  "description": "Grande Passerelle agility en acier. Double rampe antidérapante qui développe la montée, la descente et la confiance du chien. Idéale pour parcs et collectivités",
-  "longDescription": "La Grande Passerelle est l'obstacle agility le plus majestueux de notre catalogue. Avec ses pieds en bois massif, elle s'intègre parfaitement dans les environnements naturels. Elle offre un défi d'équilibre impressionnant pour les chiens, devenant la pièce maîtresse incontournable de tout grand parcours canin collectivité ou parc public.",
-  "image": "/assets/products/AG29.webp",
-  "imageAlt": "Grande Passerelle - Parcours Agility Chien",
+  "category": "contact",
+  "description": "Grande Passerelle agility Woof! Agility Line : planche haute à 1 318 mm, 300 mm de large, rampes à lattes antidérapantes PEHD.",
+  "longDescription": "La Grande Passerelle est une passerelle d'agility : une rampe de montée, une planche haute et une rampe de descente, sur 10 399 mm de long. La planche haute passe à 1 318 mm du sol. Larges de 300 mm, les planches en contreplaqué marine de 18 mm sont revêtues d'époxy antidérapant et équipées de lattes en PEHD de 10 mm.",
+  "image": "/assets/products/FC-105.webp",
+  "imageAlt": "Grande Passerelle de la gamme Woof! Agility Line, vue de trois quarts",
+  "imageFace": "/assets/products/FC-105-face.webp",
   "features": [
-    "Structure en bois naturel",
-    "Acier galvanisé",
-    "Garantie 5 ans"
+    "Équilibre sur une planche haute de 300 mm de large",
+    "Longueur hors sol de 10 399 mm",
+    "Planche haute à 1 318 mm du sol",
+    "Lattes antidérapantes en PEHD de 10 mm",
+    "Bas de rampes en jaune"
   ],
-  "ref": "AG29",
+  "ref": "FC-105",
+  "gamme": "Agility Line",
+  "prixHT": null,
+  "utilisation": [
+    "Placez le chien dans l'axe de la rampe de montée.",
+    "Accompagnez-le au pas, en restant à côté de lui sur toute la longueur.",
+    "Gardez une allure régulière sur la planche haute, sans le presser.",
+    "Arrêtez-le en bas de la rampe de descente, sur la zone jaune."
+  ],
+  "astuce": "Gardez la Passerelle basse pour les débuts et passez à la grande une fois l'équilibre acquis.",
+  "arguments": [
+    "Planches en contreplaqué marine de 18 mm revêtues d'époxy antidérapant, avec lattes en PEHD de 10 mm.",
+    "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
+    "Structure en acier Q235 protégée par cataphorèse puis peinture poudre.",
+    "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
+    "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
+  ],
   "faq": [
     {
-      "question": "Pourquoi choisir ce modèle XXL pour notre parc ?",
-      "answer": "En tant que plus grand modèle du catalogue, la Grande Passerelle sert de point d'orgue visuel à votre aménagement. Elle attire immédiatement l'attention et valorise votre parcours canin. C'est l'équipement idéal pour les grands espaces, offrant un défi à la hauteur des chiens sportifs de votre commune."
+      "question": "À quoi sert la Grande Passerelle ?",
+      "answer": "Elle fait travailler l'équilibre et la concentration : le chien monte une rampe, avance sur une planche haute de 300 mm de large puis redescend. C'est la version haute de la passerelle Agility Line, la Passerelle basse montant à 703 mm."
     },
     {
-      "question": "Quel est l'avantage des pieds en bois ?",
-      "answer": "Les pieds en bois confèrent à cet obstacle agility une esthétique naturelle et chaleureuse (« nature play »). Contrairement aux structures entièrement métalliques, elle s'harmonise avec la végétation d'un parc pour chien ou d'un sous-bois. C'est le choix privilégié des collectivités soucieuses de l'intégration paysagère de leur mobilier."
+      "question": "Quelles sont les dimensions de la Grande Passerelle ?",
+      "answer": "Selon la fiche technique FC-105 : dimensions hors sol : 10 399 × 300 mm ; hauteur hors sol : 1 318 mm. Toutes les cotes figurent sur le plan de la fiche technique PDF."
     },
     {
-      "question": "Le bois résiste-t-il bien en extérieur ?",
-      "answer": "Nous utilisons des essences de bois traitées autoclave ou naturellement imputrescibles, sélectionnées pour leur résistance aux intempéries et aux insectes. Cela garantit la longévité de la structure dans votre parc canin municipal. Le mariage du bois et des fixations métal assure une robustesse à toute épreuve."
+      "question": "En quels matériaux est fabriquée la Grande Passerelle ?",
+      "answer": "Structure en acier Q235 protégée par cataphorèse puis peinture poudre ; planches : contreplaqué marine 18 mm ; revêtement : époxy antidérapant ; lattes antidérapantes : PEHD 10 mm ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-105."
     },
     {
-      "question": "Est-ce un obstacle difficile pour les chiens ?",
-      "answer": "C'est un obstacle de niveau intermédiaire à confirmé. La hauteur et l'étroitesse relative de la planche demandent au chien de la concentration et une bonne proprioception. C'est un agrès valorisant qui permet aux chiens de progresser et de gagner en assurance sur votre parcours canin agility."
+      "question": "Comment se compare-t-elle à la passerelle de compétition ?",
+      "answer": "Le règlement d'agility de la FCI (en vigueur depuis le 1er juillet 2025) fixe la passerelle à 120 à 130 cm de haut, avec des planches de 30 cm de large et des lattes de 0,5 à 1 cm d'épaisseur. La Grande Passerelle passe à 1 318 mm, avec des planches de 300 mm et des lattes de 10 mm."
+    },
+    {
+      "question": "Où trouver le plan coté de la Grande Passerelle ?",
+      "answer": "La fiche technique PDF de la référence FC-105, téléchargeable sur cette page, donne le plan coté, les vues et les matériaux de l'équipement. Elle sert à préparer l'implantation avec les services techniques de la collectivité."
     }
   ],
-  "technicalSheet": "/fiches/AG29.pdf",
+  "technicalSheet": "/fiches/FC-105.pdf",
   "specs": [
     {
-      "label": "Emprise au sol",
-      "value": "5 060 × 300 mm"
+      "label": "Dimensions hors sol",
+      "value": "10 399 × 300 mm"
     },
     {
-      "label": "Hauteur",
-      "value": "1 067 mm"
+      "label": "Hauteur hors sol",
+      "value": "1 318 mm"
     },
     {
-      "label": "Nombre de massifs",
-      "value": "5"
+      "label": "Structure",
+      "value": "Acier Q235, cataphorèse et peinture poudre"
     },
     {
-      "label": "Massifs béton",
-      "value": "400 × 400 mm"
+      "label": "Planches",
+      "value": "Contreplaqué marine 18 mm"
+    },
+    {
+      "label": "Revêtement",
+      "value": "Époxy antidérapant"
+    },
+    {
+      "label": "Lattes antidérapantes",
+      "value": "PEHD 10 mm"
+    },
+    {
+      "label": "Visserie",
+      "value": "Inox 304 anti-vol"
     }
   ]
 }

@@ -97,7 +97,10 @@ test('aucune phrase ni ligne de tableau n\'associe un parcours d\'agility à plu
 });
 
 // Lot 020 (audit acheteurs) : fiches produit au niveau Herkules, sans prix
-const produits = readdirSync('src/content/products').map((f) => f.replace(/\.json$/, ''));
+// Gamme Agility Line exclue : ses fiches ne portent que les faits des fiches FC (D-20261201-28, tests/agility-line.test.ts)
+const produits = readdirSync('src/content/products')
+  .filter((f) => !JSON.parse(readFileSync(`src/content/products/${f}`, 'utf8')).gamme)
+  .map((f) => f.replace(/\.json$/, ''));
 
 test('fiches produit : caractéristiques techniques, garantie, délai, pose sur devis et FAQ, sans prix', () => {
   for (const slug of produits) {

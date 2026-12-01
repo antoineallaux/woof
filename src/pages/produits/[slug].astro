@@ -10,18 +10,19 @@ export async function getStaticPaths() {
 
 const { product } = Astro.props;
 const slug = product.id;
-const { name, category, description, longDescription, image, imageAlt, features, ref, technicalSheet, specs } = product.data;
+const { name, category, description, longDescription, image, imageAlt, features, ref, technicalSheet, specs, gamme, imageFace, utilisation, astuce, arguments: argumentsChoix, prixHT } = product.data;
 
 // Lot 020 : fiche au niveau Herkules, sans prix (délai exact demandé par Antoine, D-20261123-23)
 const DELAI = '3 à 4 semaines en coloris standard, 12 à 15 en coloris spécial';
 const spec = (label: string) => specs.find((s) => s.label === label)?.value;
-const caracteristiques = [
+// Gamme Agility Line : seulement les faits de la fiche technique FC (ni garantie, ni délai, ni prix non validé)
+const caracteristiques = gamme ? specs : [
   ...specs,
   { label: 'Garantie', value: '5 ans' },
   { label: 'Délai de fabrication', value: DELAI },
   { label: 'Transport et pose', value: 'En plus, sur devis' },
 ];
-const faq = [
+const faq = gamme ? product.data.faq : [
   ...product.data.faq,
   ...(spec('Emprise au sol') ? [{
     question: 'Quelles sont les dimensions de cet équipement ?',
@@ -34,7 +35,7 @@ const faq = [
 // 4 produits complémentaires (même catégorie, ou aléatoires si pas assez)
 const allProducts = await getCollection('products');
 const related = allProducts
-  .filter(p => p.id !== slug)
+  .filter(p => p.id !== slug && (!gamme || p.data.gamme === gamme))
   .sort(() => 0.5 - Math.random())
   .slice(0, 4);
 
@@ -64,12 +65,18 @@ const productSchema = {
   "image": `${siteUrl}${image}`,
   "brand": { "@type": "Brand", "name": "Woof!" },
   "manufacturer": { "@type": "Organization", "name": "Herkules Fitness" },
-  ...((spec('Matériaux') || materials.length > 0) && { "material": spec('Matériaux') ?? materials.join(', ') }),
+  ...(gamme
+    ? { "material": specs.filter((s) => !/dimensions|hauteur|réglage|nombre/i.test(s.label)).map((s) => s.value).join(', ') }
+    : (spec('Matériaux') || materials.length > 0) && { "material": spec('Matériaux') ?? materials.join(', ') }),
   "audience": { "@type": "Audience", "audienceType": "Collectivités, mairies, bailleurs, entreprises" },
   "offers": {
     "@type": "Offer",
     "availability": "https://schema.org/InStock",
     "priceCurrency": "EUR",
+    ...(prixHT != null && {
+      "price": prixHT,
+      "priceSpecification": { "@type": "UnitPriceSpecification", "price": prixHT, "priceCurrency": "EUR", "valueAddedTaxIncluded": false },
+    }),
     "url": `${siteUrl}/produits/${slug}/`,
     "seller": { "@type": "Organization", "name": "Woof!" }
   }
@@ -123,13 +130,18 @@ const schemas = [productSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : 
         <div class="aspect-square bg-surface rounded-2xl overflow-hidden flex items-center justify-center p-8">
           <img src={image} alt={imageAlt} class="w-full h-full object-contain" loading="eager" />
         </div>
+        {imageFace && (
+          <div class="mt-4 aspect-[4/3] bg-surface rounded-2xl overflow-hidden flex items-center justify-center p-6">
+            <img src={imageFace} alt={`${name.split(' - ')[0]}, vue de face`} class="w-full h-full object-contain" loading="lazy" />
+          </div>
+        )}
       </div>
 
       <!-- Info -->
       <div class="flex flex-col gap-6">
         <div>
           <span class="text-xs font-label font-bold uppercase tracking-widest text-primary mb-2 block">
-            {categoryLabels[category] ?? category}
+            {gamme ? `Woof! ${gamme} · ${categoryLabels[category] ?? category}` : categoryLabels[category] ?? category}
           </span>
           <h1 class="font-display font-extrabold text-4xl text-text leading-tight mb-4">{name}</h1>
           <p class="text-muted font-body text-base leading-relaxed">{longDescription}</p>
@@ -156,6 +168,10 @@ const schemas = [productSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : 
           </div>
         )}
 
+        {prixHT != null && (
+          <p class="font-display font-bold text-text text-lg" data-prix-ht>Prix indicatif : {prixHT.toLocaleString('fr-FR')} € HT</p>
+        )}
+
         <!-- CTA devis -->
         <div class="bg-surface border border-primary/20 rounded-xl p-5">
           <p class="font-display font-bold text-text text-base mb-1">Demandez un devis gratuit</p>
@@ -180,6 +196,16 @@ const schemas = [productSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : 
     </div>
   </section>
 
+  {utilisation.length > 0 && (
+    <section class="max-w-3xl mx-auto px-4 pt-12">
+      <h2 class="font-display font-extrabold text-3xl text-text text-center mb-8">Utilisation</h2>
+      <ol class="list-decimal pl-6 flex flex-col gap-2 text-muted font-body">
+        {utilisation.map((e) => <li>{e}</li>)}
+      </ol>
+      {astuce && <p class="text-muted font-body text-sm mt-4"><strong class="text-text">Astuce :</strong> {astuce}</p>}
+    </section>
+  )}
+
   <!-- Caractéristiques techniques -->
   <section class="max-w-3xl mx-auto px-4 pt-12">
     <h2 class="font-display font-extrabold text-3xl text-text text-center mb-8">Caractéristiques techniques</h2>
@@ -195,10 +221,23 @@ const schemas = [productSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : 
     </table>
     {technicalSheet && (
       <p class="text-center text-sm text-muted mt-4">
-        Plan coté et massifs : <a href={technicalSheet} target="_blank" rel="noopener noreferrer" class="text-primary font-semibold underline">télécharger la fiche technique (PDF)</a>
+        {gamme ? 'Plan coté et vues' : 'Plan coté et massifs'} : <a href={technicalSheet} target="_blank" rel="noopener noreferrer" class="text-primary font-semibold underline">télécharger la fiche technique (PDF)</a>
       </p>
     )}
   </section>
+
+  {argumentsChoix.length > 0 && (
+    <section class="max-w-3xl mx-auto px-4 pt-16">
+      <h2 class="font-display font-extrabold text-3xl text-text text-center mb-8">Pourquoi choisir ce modèle Agility Line ?</h2>
+      <ul class="flex flex-col gap-3">
+        {argumentsChoix.map((a) => (
+          <li class="flex gap-3 text-muted font-body text-sm leading-relaxed">
+            <span class="w-1.5 h-1.5 mt-2 rounded-full bg-primary flex-shrink-0"></span>{a}
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
 
   <!-- FAQ section -->
   {faq.length > 0 && (

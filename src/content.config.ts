@@ -34,6 +34,14 @@ const products = defineCollection({
     technicalSheet: z.string().nullable().optional(),
     // Caractéristiques de la fiche technique PDF (fiches-woof/data/fiches), jamais un prix
     specs: z.array(z.object({ label: z.string(), value: z.string() })).default([]),
+    // Gamme Woof! Agility Line (références FC, D-20261201-28)
+    gamme: z.string().optional(),
+    imageFace: z.string().optional(),
+    utilisation: z.array(z.string()).default([]),
+    astuce: z.string().optional(),
+    arguments: z.array(z.string()).default([]),
+    // Prix indicatif HT en euros : null tant que les prix ne sont pas validés ; rempli, il s'affiche et passe dans offers.price
+    prixHT: z.number().nullable().optional(),
   }),
 });
 

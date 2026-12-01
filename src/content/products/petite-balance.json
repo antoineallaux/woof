@@ -1,60 +1,91 @@
 {
   "name": "Petite Balance - Parcours Agility Chien",
   "slug": "petite-balance",
-  "category": "saut",
-  "description": "Petite Balance agility pour parc canin. En acier et PEHD, cet équipement robuste développe l'équilibre et la proprioception des petits et moyens chiens.",
-  "longDescription": "La Petite Balance est un agrès d'initiation au basculement pour votre parcours canin agility. Conçue pour les chiens débutants, elle permet de découvrir le mouvement de bascule en douceur et en toute sécurité. Sa structure en acier galvanisé garantit une robustesse à toute épreuve pour les parcs publics.",
-  "image": "/assets/products/AG03.webp",
-  "imageAlt": "Petite Balance - Parcours Agility Chien",
+  "category": "contact",
+  "description": "Petite Balance agility Woof! Agility Line : bascule de 2 720 mm, planche à 587 mm du sol, époxy antidérapant, paliers à roulements inox.",
+  "longDescription": "La Petite Balance est une bascule d'agility : la planche bascule quand le chien avance dessus. Longue de 2 720 mm, elle est à 587 mm du sol à l'horizontale. La planche en contreplaqué marine de 18 mm est revêtue d'époxy antidérapant ; elle pivote sur des roulements en inox 304 et s'arrête sur des butées en caoutchouc de 60 mm.",
+  "image": "/assets/products/FC-110.webp",
+  "imageAlt": "Petite Balance de la gamme Woof! Agility Line, vue de trois quarts",
+  "imageFace": "/assets/products/FC-110-face.webp",
   "features": [
-    "Acier galvanisé thermolaqué",
-    "Garantie 5 ans",
-    "Installation possible sur devis"
+    "Bascule d'une planche sous les pattes du chien",
+    "Planche de 2 720 mm de long",
+    "Hauteur de 587 mm à l'horizontale",
+    "Butées en caoutchouc de 60 mm",
+    "Paliers à roulements inox 304"
   ],
-  "ref": "AG03",
+  "ref": "FC-110",
+  "gamme": "Agility Line",
+  "prixHT": null,
+  "utilisation": [
+    "Placez le chien au bas de la planche, dans son axe.",
+    "Faites-le avancer au pas en le tenant près de vous.",
+    "Ralentissez avant le point de bascule et accompagnez la descente.",
+    "Arrêtez-le en bout de planche, sur la zone jaune, puis récompensez-le."
+  ],
+  "astuce": "Gardez la main sous la planche les premières fois pour adoucir la bascule.",
+  "arguments": [
+    "Planche en contreplaqué marine de 18 mm revêtue d'époxy antidérapant, sans lattes.",
+    "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
+    "Bascule sur roulements en inox 304, arrêtée par des butées en caoutchouc de 60 mm.",
+    "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
+    "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
+  ],
   "faq": [
     {
-      "question": "À quoi sert la Petite Balance dans un parc canin ?",
-      "answer": "La Petite Balance est un équipement d'agility essentiel pour développer l'équilibre, la proprioception et la confiance des chiens. Elle bascule légèrement, obligeant le chien à ajuster sa posture, ce qui renforce ses muscles stabilisateurs."
+      "question": "À quoi sert la Petite Balance ?",
+      "answer": "Elle apprend au chien à accepter un sol qui bouge : la planche bascule quand il passe le point de pivot. Longue de 2 720 mm, c'est la version courte de la balance Agility Line, à côté de la Grande Balance de 3 720 mm."
     },
     {
-      "question": "La Petite Balance est-elle sécurisée pour les chiens ?",
-      "answer": "Oui, la Petite Balance pour parc canin dispose d'un système de basculement contrôlé et progressif. La surface antidérapante assure une adhérence optimale pour éviter les glissades."
+      "question": "Quelles sont les dimensions de la Petite Balance ?",
+      "answer": "Selon la fiche technique FC-110 : dimensions hors sol : 2 720 × 537 mm ; hauteur hors sol : 587 mm. Toutes les cotes figurent sur le plan de la fiche technique PDF."
     },
     {
-      "question": "Cet obstacle convient-il aux petits chiens ?",
-      "answer": "Oui, ce modèle est parfaitement dimensionné pour les races de petite et moyenne taille ainsi que pour les chiots. La hauteur et l'amplitude de bascule sont réduites par rapport à la Grande Balance, rendant l'apprentissage moins intimidant pour les usagers de votre aire d'ébats canine."
+      "question": "En quels matériaux est fabriquée la Petite Balance ?",
+      "answer": "Structure en acier Q235 protégée par cataphorèse puis peinture poudre ; planche : contreplaqué marine 18 mm ; revêtement : époxy antidérapant ; butées : caoutchouc Ø 60 mm ; paliers : roulements inox 304 ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-110."
     },
     {
-      "question": "Faut-il sceller cet agrès au sol ?",
-      "answer": "Oui, pour garantir le bon fonctionnement du pivot et la sécurité des usagers, la Petite Balance doit être fixée sur une surface plane et stable (dalle béton ou plots). Un ancrage solide est impératif pour éviter tout déplacement du module lors des passages répétés des chiens."
+      "question": "Comment se compare-t-elle à la balance de compétition ?",
+      "answer": "Le règlement d'agility de la FCI (en vigueur depuis le 1er juillet 2025) demande une planche de 360 à 380 cm, à 60 cm du sol au pivot, sans lattes antidérapantes. La Petite Balance est plus courte, 2 720 mm, sa planche est à 587 mm du sol à l'horizontale et elle n'a pas de lattes : l'antidérapant vient de l'époxy."
+    },
+    {
+      "question": "Où trouver le plan coté de la Petite Balance ?",
+      "answer": "La fiche technique PDF de la référence FC-110, téléchargeable sur cette page, donne le plan coté, les vues et les matériaux de l'équipement. Elle sert à préparer l'implantation avec les services techniques de la collectivité."
     }
   ],
-  "technicalSheet": "/fiches/AG03.pdf",
+  "technicalSheet": "/fiches/FC-110.pdf",
   "specs": [
     {
-      "label": "Emprise au sol",
-      "value": "1 951 × 540 mm"
+      "label": "Dimensions hors sol",
+      "value": "2 720 × 537 mm"
     },
     {
-      "label": "Hauteur",
-      "value": "518 mm"
+      "label": "Hauteur hors sol",
+      "value": "587 mm"
     },
     {
-      "label": "Matériaux",
-      "value": "Acier galvanisé, PEHD, aluminium, acier inoxydable"
+      "label": "Structure",
+      "value": "Acier Q235, cataphorèse et peinture poudre"
     },
     {
-      "label": "Finition",
-      "value": "Thermolaquage"
+      "label": "Planche",
+      "value": "Contreplaqué marine 18 mm"
     },
     {
-      "label": "Nombre de massifs",
-      "value": "2"
+      "label": "Revêtement",
+      "value": "Époxy antidérapant"
     },
     {
-      "label": "Massifs béton",
-      "value": "400 × 400 mm"
+      "label": "Butées",
+      "value": "Caoutchouc Ø 60 mm"
+    },
+    {
+      "label": "Paliers",
+      "value": "Roulements inox 304"
+    },
+    {
+      "label": "Visserie",
+      "value": "Inox 304 anti-vol"
     }
   ]
 }
