@@ -51,7 +51,7 @@ Suite : aucune
 Lot en cours : terminé, vérification à lancer par le chef.
 Fait : 19 pages FC (16 adresses gardées, 3 neuves), images, 19 PDF, 4 articles sourcés, /agility/, /produits/, accueil, llms-full.txt, planning, test des mots interdits ; préprod locale contrôlée ; captures 1440 et 390.
 Reste : rien dans ce lot ; publication retenue (prix et date d'Antoine).
-Dernière preuve : 109 tests verts, recherche des mots interdits vide (code 1), captures docs/chantier/lots/028-captures/.
+Dernière preuve : 109 tests verts, recherche des mots interdits sans résultat, captures docs/chantier/lots/028-captures/.
 
 Demande de fusion : PR #33 https://github.com/antoineallaux/woof/pull/33 (ouverte, NON fusionnée : publication retenue).
 
