@@ -57,8 +57,7 @@ Suite : mise en service : Alfred cherche sur woof-parcs.fr en ligne (accueil, /a
 
 ## Preuve
 Lot en cours : tentative 2 terminée, vérification à lancer par le chef.
-Fait (t2) : 6 liens internes alignés sur les titres actuels, scan du dépôt élargi aux formes fléchies et comparaison texte de lien / titre, 93 tests et build verts.
-Fait (t1) : 6 articles réécrits sans personne ni étude inventée, « certifié » et « conforme aux normes » retirés du site, deux chiffres de marque retirés, consigne et contrôle du générateur, tests neufs (rouges sur main, verts), build et 92 tests verts, JSON-LD valides, captures.
+Fait : tentative 2 : 6 liens internes alignés sur les titres actuels, scan du dépôt élargi aux formes fléchies et comparaison texte de lien / titre, 93 tests et build verts ; tentative 1 : 6 articles réécrits sans personne ni étude inventée, « certifié » et « conforme aux normes » retirés du site, deux chiffres de marque retirés, consigne et contrôle du générateur, tests neufs (rouges sur main, verts), build et 92 tests verts, JSON-LD valides, captures.
 Reste : rien.
 Dernière preuve : 93 tests verts (t2), captures docs/chantier/lots/027-captures/.
 Demande de fusion : PR #32 https://github.com/antoineallaux/woof/pull/32
