@@ -33,8 +33,21 @@ Suite : aucune
 
 Dates : toutes des mardis, aucune en double. Mots-clés : 9 entrées, aucun doublon.
 
-Tests : `ℹ tests 83 / ℹ pass 83 / ℹ fail 0` code 0
-Build : `[build] Complete!` code 0
+Tests :
+
+```
+ℹ tests 83
+ℹ pass 83
+ℹ fail 0
+```
+code 0
+
+Build (`npm run build`) :
+
+```
+[build] Complete!
+```
+code 0
 
 Lot en cours: vérification à lancer par le chef
 Fait: 4 sujets de janvier, tests et build verts
