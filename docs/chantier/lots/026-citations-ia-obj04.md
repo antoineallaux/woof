@@ -64,6 +64,7 @@ Lot en cours : terminé, vérification à lancer par le chef.
 Fait : diagnostic (panel 29/10 et 01/12, code de mesure, articles), « Woof! » dans « À retenir » de 4 articles, test neuf, tests et build verts, JSON-LD valides, captures 1440 et 390.
 Reste : rien.
 Dernière preuve : 87 tests verts, captures docs/chantier/lots/026-captures/.
+Demande de fusion : PR #31 https://github.com/antoineallaux/woof/pull/31
 
 Test neuf rouge avant la correction (articles d'origin/main) :
 ```
