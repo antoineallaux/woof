@@ -6,6 +6,20 @@ import sitemap from '@astrojs/sitemap';
 import vercel from '@astrojs/vercel';
 import react from '@astrojs/react';
 import keystatic from '@keystatic/astro';
+import { readFileSync, readdirSync } from 'node:fs';
+import dates from './src/lib/dates.json' with { type: 'json' };
+
+// lastmod par page (D-20261201-50) : article = updatedDate ou pubDate ; autre page = src/lib/dates.json (npm run dates)
+const dateArticle = (slug) => {
+  const fm = readFileSync(`src/content/blog/${slug}.mdx`, 'utf8').split('---')[1];
+  return (fm.match(/^updatedDate:\s*['"]?([\d-]{10})/m) ?? fm.match(/^pubDate:\s*['"]?([\d-]{10})/m))[1];
+};
+const dernierArticle = () => readdirSync('src/content/blog').map((f) => dateArticle(f.replace(/\.mdx$/, ''))).sort().at(-1);
+const lastmod = (chemin) => {
+  if (chemin === '/blog/') return dernierArticle();
+  const article = chemin.match(/^\/blog\/([^/]+)\/$/);
+  return article ? dateArticle(article[1]) : dates[chemin]?.maj;
+};
 
 export default defineConfig({
   site: 'https://www.woof-parcs.fr',
@@ -22,7 +36,7 @@ export default defineConfig({
     sitemap({
       filter: (page) =>
         !['/cgv/', '/confidentialite/', '/mentions-legales/'].some((p) => page.endsWith(p)),
-      lastmod: new Date(),
+      serialize: (item) => ({ ...item, lastmod: lastmod(new URL(item.url).pathname) }),
     }),
   ],
   vite: {

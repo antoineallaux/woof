@@ -180,22 +180,19 @@ test('dépôt : aucun article du blog avec personne, témoignage, étude ou « c
 
 // Articles retitrés par le lot 027 : un lien interne vers eux reprend leur titre actuel, jamais l'ancien
 test('dépôt : tout lien interne vers un article retitré porte son titre actuel', () => {
-  const retitres = ['lavis-dun-veterinaire-sur-les-structures-dagility-du-parc-canin', 'un-educateur-donne-son-avis-sur-les-modules-dagility-en-libre-acces',
-    'temoignage-mon-chien-sest-metamorphose-grace-au-parc-canin', 'etude-les-benefices-du-parc-canin-sur-la-sante-des-proprietaires',
-    'paroles-de-riverains-limpact-positif-du-parc-canin-sur-le-quartier', 'succes-damenagement-du-terrain-vague-au-parc-chien-collectivite'];
+  // Les articles éducateur, riverains et terrain vague sont regroupés en 301 depuis le lot 029 (test dates.test.ts)
+  const retitres = ['lavis-dun-veterinaire-sur-les-structures-dagility-du-parc-canin',
+    'temoignage-mon-chien-sest-metamorphose-grace-au-parc-canin', 'etude-les-benefices-du-parc-canin-sur-la-sante-des-proprietaires'];
   const titre = (slug: string) => readFileSync(`src/content/blog/${slug}.mdx`, 'utf8').match(/^title: "(.*)"$/m)![1].replace(/\\"/g, '"').replace(/\.$/, '');
   const fichiers = ['src/content/blog', 'src/pages', 'src/components'].flatMap((d) => readdirSync(d, { recursive: true, encoding: 'utf8' }).map((f) => `${d}/${f}`)).filter((f) => /\.(mdx?|astro)$/.test(f));
   const ecarts: string[] = [];
-  let vus = 0;
   for (const f of fichiers) {
     for (const [, texte, slug] of readFileSync(f, 'utf8').matchAll(/\[([^\]]+)\]\((?:https:\/\/www\.woof-parcs\.fr)?\/blog\/([^/)#]+)\/?[^)]*\)/g)) {
       if (!retitres.includes(slug)) continue;
-      vus++;
       if (texte !== titre(slug)) ecarts.push(`${f} : « ${texte} » ≠ « ${titre(slug)} »`);
     }
   }
   assert.deepEqual(ecarts, []);
-  assert.ok(vus >= 6, `${vus} liens vus`);
 });
 
 test('validateur : titre SEO 20-65 caractères', () => {

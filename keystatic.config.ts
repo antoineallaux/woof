@@ -58,6 +58,8 @@ export default config({
           multiline: true,
         }),
         pubDate: fields.date({ label: 'Date de publication', validation: { isRequired: true } }),
+        // Rempli par `npm run dates` quand le texte change (D-20261201-50) ; à mettre à jour aussi en cas de modification à la main
+        updatedDate: fields.date({ label: 'Date de mise à jour du contenu', description: 'Seulement si le texte a changé. Vide = jamais modifié.' }),
         image: fields.text({
           label: 'Image de couverture',
           description: 'Chemin local (/assets/blog/...) ou URL complète',
