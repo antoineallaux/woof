@@ -1,0 +1,87 @@
+{
+  "name": "Champignons Agility Sport",
+  "gamme": "Agility Sport",
+  "category": "agility",
+  "seoTitle": "Champignons Agility Sport : parcours agility chien | Woof!",
+  "description": "Champignons Agility Sport de Woof! : 4 plots en PEHD de 225 à 525 mm, alignés sur 2 750 mm, à franchir en marche ou en petits sauts. Parc agility chien.",
+  "longDescription": "Les Champignons Agility Sport de Woof! sont quatre plots de hauteurs croissantes que le chien franchit de l'un à l'autre : 225, 325, 425 et 525 mm. Alignés sur 2 750 mm, ils forment un escalier à franchir en marche ou en petits sauts. Les marches sont en PEHD, sur une structure en acier Q235 protégée par cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
+  "image": "/assets/products/FC-109.webp",
+  "imageAlt": "Champignons Agility Sport de Woof!, structure vert sapin, vue de trois quarts",
+  "imageFace": "/assets/products/FC-109-face.webp",
+  "features": [
+    "Passage d'un plot à l'autre",
+    "Quatre hauteurs : 225, 325, 425 et 525 mm",
+    "Emprise de 2 750 × 575 mm",
+    "Marches en PEHD",
+    "Visserie inox 304 anti-vol"
+  ],
+  "ref": "FC-109",
+  "prixHT": null,
+  "utilisation": [
+    "Amenez le chien au pied du plot le plus bas.",
+    "Invitez-le à monter sur le premier plot, puis à passer au suivant.",
+    "Avancez à côté de lui jusqu'au plot le plus haut.",
+    "Faites-le redescendre calmement et récompensez-le au sol."
+  ],
+  "astuce": "Gardez une main près du chien au début pour l'aider à viser le plot suivant.",
+  "arguments": [
+    "Quatre hauteurs croissantes pour une progression visible d'un plot à l'autre.",
+    "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
+    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
+    "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
+    "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
+  ],
+  "faq": [
+    {
+      "question": "Pourquoi les Champignons sont-ils en bleu et jaune ?",
+      "answer": "Le chien a une vision dichromatique : il distingue surtout les bleus et les jaunes, et différencie mal les verts, les orangés et les rouges (Neitz, Geist et Jacobs, Visual Neuroscience, 1989). La gamme Agility Sport utilise donc le bleu et le jaune pour que l'équipement se détache bien pour le chien."
+    },
+    {
+      "question": "Les Champignons conviennent-ils à tous les chiens ?",
+      "answer": "Oui, si le maître adapte l'exercice à la taille, à l'âge et à la forme de son chien : au pas, sans vitesse, en laisse au début si besoin. Le chien peut les franchir en marche, de plot en plot, sans sauter."
+    },
+    {
+      "question": "Comment s'installent les Champignons Agility Sport ?",
+      "answer": "Les Champignons se fixent au sol par scellement direct dans des massifs en béton, selon le plan coté de la fiche technique PDF. Les services techniques peuvent préparer la pose ; l'installation est possible sur devis."
+    },
+    {
+      "question": "Quel entretien demandent les Champignons ?",
+      "answer": "Un contrôle régulier suffit : visserie inox 304 complète et sans jeu, surfaces balayées, éclats de peinture sur l'acier repris avant que la rouille ne s'installe."
+    },
+    {
+      "question": "Quel est le délai de fabrication des Champignons ?",
+      "answer": "Comptez 3 à 4 semaines de fabrication en coloris standard pour les Champignons. Le transport et l'installation sont chiffrés à part, sur devis."
+    },
+    {
+      "question": "Quel est le prix des Champignons Agility Sport ?",
+      "answer": "Les Champignons sont vendus sur devis gratuit, transport et installation en option. Ajoutez-les à votre sélection depuis cette page, puis demandez un devis pour l'ensemble du parc."
+    }
+  ],
+  "technicalSheet": "/fiches/FC-109.pdf",
+  "specs": [
+    {
+      "label": "Dimensions hors sol",
+      "value": "2 750 × 575 mm"
+    },
+    {
+      "label": "Hauteur hors sol",
+      "value": "525 mm"
+    },
+    {
+      "label": "Hauteurs des plots",
+      "value": "225 / 325 / 425 / 525 mm"
+    },
+    {
+      "label": "Structure",
+      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
+    },
+    {
+      "label": "Marches",
+      "value": "PEHD"
+    },
+    {
+      "label": "Visserie",
+      "value": "Inox 304 anti-vol"
+    }
+  ]
+}

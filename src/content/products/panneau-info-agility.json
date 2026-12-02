@@ -1,0 +1,91 @@
+{
+  "name": "Panneau info Agility Sport",
+  "gamme": "Agility Sport",
+  "category": "mobilier",
+  "seoTitle": "Panneau info Agility Sport : parc agility chien | Woof!",
+  "description": "Panneau info Agility Sport de Woof! : panneau d'information de 1 680 mm pour le règlement du parc, façade en PEHD bleu et jaune. Mobilier de parc agility chien.",
+  "longDescription": "Le Panneau info Agility Sport de Woof! est le panneau d'information du parc canin : il accueille le règlement et les consignes d'usage à l'entrée. Haut de 1 680 mm pour 750 mm de large, il associe un panneau en tôle d'acier de 3 mm, une façade en PEHD de 18 mm bleu et jaune et des barres en PEHD de 30 mm de diamètre.",
+  "image": "/assets/products/FC-117.webp",
+  "imageAlt": "Panneau info Agility Sport de Woof!, structure vert sapin, vue de trois quarts",
+  "imageFace": "/assets/products/FC-117-face.webp",
+  "features": [
+    "Affichage du règlement du parc",
+    "Hauteur hors sol de 1 680 mm",
+    "Largeur de 750 mm",
+    "Façade en PEHD de 18 mm bleu et jaune",
+    "Visserie inox 304 anti-vol"
+  ],
+  "ref": "FC-117",
+  "prixHT": null,
+  "utilisation": [
+    "Placez le panneau à l'entrée du parc, du côté du sas.",
+    "Affichez le règlement et les horaires sur le panneau.",
+    "Ajoutez les consignes de passage des obstacles.",
+    "Vérifiez la lisibilité de l'affichage à chaque visite d'entretien."
+  ],
+  "astuce": "Gardez un affichage court, lisible en quelques secondes depuis l'entrée.",
+  "arguments": [
+    "Façade en PEHD de 18 mm aux couleurs bleu et jaune du parcours.",
+    "Panneau en tôle d'acier de 3 mm pour l'affichage.",
+    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
+    "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
+    "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
+  ],
+  "faq": [
+    {
+      "question": "Pourquoi le Panneau info est-il en bleu et jaune ?",
+      "answer": "Le chien a une vision dichromatique : il distingue surtout les bleus et les jaunes, et différencie mal les verts, les orangés et les rouges (Neitz, Geist et Jacobs, Visual Neuroscience, 1989). La gamme Agility Sport utilise donc le bleu et le jaune pour que l'équipement se détache bien pour le chien."
+    },
+    {
+      "question": "À quoi sert le Panneau info ?",
+      "answer": "Il affiche à l'entrée du parc canin le règlement, les horaires et les consignes d'usage des obstacles. Haut de 1 680 mm, il reprend le bleu et le jaune de la gamme Agility Sport."
+    },
+    {
+      "question": "Comment s'installe le Panneau info Agility Sport ?",
+      "answer": "Le Panneau info se fixe au sol par scellement direct dans des massifs en béton, selon le plan coté de la fiche technique PDF. Les services techniques peuvent préparer la pose ; l'installation est possible sur devis."
+    },
+    {
+      "question": "Quel entretien demande le Panneau info ?",
+      "answer": "Un contrôle régulier suffit : visserie inox 304 complète et sans jeu, surfaces balayées, éclats de peinture sur l'acier repris avant que la rouille ne s'installe."
+    },
+    {
+      "question": "Quel est le délai de fabrication du Panneau info ?",
+      "answer": "Comptez 3 à 4 semaines de fabrication en coloris standard pour le Panneau info. Le transport et l'installation sont chiffrés à part, sur devis."
+    },
+    {
+      "question": "Quel est le prix du Panneau info Agility Sport ?",
+      "answer": "Le Panneau info est vendu sur devis gratuit, transport et installation en option. Ajoutez-le à votre sélection depuis cette page, puis demandez un devis pour l'ensemble du parc."
+    }
+  ],
+  "technicalSheet": "/fiches/FC-117.pdf",
+  "specs": [
+    {
+      "label": "Dimensions hors sol",
+      "value": "750 × 124 mm"
+    },
+    {
+      "label": "Hauteur hors sol",
+      "value": "1 680 mm"
+    },
+    {
+      "label": "Structure",
+      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
+    },
+    {
+      "label": "Panneau",
+      "value": "Tôle d'acier 3 mm"
+    },
+    {
+      "label": "Façade",
+      "value": "PEHD 18 mm bleu et jaune"
+    },
+    {
+      "label": "Barres",
+      "value": "PEHD Ø 30 mm"
+    },
+    {
+      "label": "Visserie",
+      "value": "Inox 304 anti-vol"
+    }
+  ]
+}

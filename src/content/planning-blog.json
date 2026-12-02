@@ -62,5 +62,37 @@
     "categorie": "Équipements",
     "motCle": "mobilier parc canin",
     "statut": "À publier"
+  },
+  {
+    "date": "01/12/2026",
+    "titre": "Bleu et jaune : les couleurs que voit le chien, et pourquoi la gamme Agility Sport les utilise",
+    "categorie": "Agility canine",
+    "motCle": "couleurs agility chien",
+    "image": "/assets/products/FC-104.webp",
+    "statut": "Écrit, publié avec la gamme Agility Sport (D-20261202-18)"
+  },
+  {
+    "date": "01/12/2026",
+    "titre": "Agility Sport : les dimensions des agrès comparées au règlement FCI",
+    "categorie": "Agility canine",
+    "motCle": "dimensions obstacles agility",
+    "image": "/assets/products/FC-105.webp",
+    "statut": "Écrit, publié avec la gamme Agility Sport (D-20261202-18)"
+  },
+  {
+    "date": "01/12/2026",
+    "titre": "Surfaces antidérapantes en agility : époxy et lattes sur la gamme Agility Sport",
+    "categorie": "Agility canine",
+    "motCle": "agility antidérapant",
+    "image": "/assets/products/FC-103.webp",
+    "statut": "Écrit, publié avec la gamme Agility Sport (D-20261202-18)"
+  },
+  {
+    "date": "01/12/2026",
+    "titre": "Acier Q235, inox 304, PEHD : matériaux, visserie anti-vol et entretien de la gamme Agility Sport",
+    "categorie": "Guide Pratique",
+    "motCle": "matériaux agrès agility",
+    "image": "/assets/products/FC-113.webp",
+    "statut": "Écrit, publié avec la gamme Agility Sport (D-20261202-18)"
   }
 ]

@@ -1,0 +1,83 @@
+{
+  "name": "Tunnel Maison XL Agility Sport",
+  "gamme": "Agility Sport",
+  "category": "tunnel",
+  "seoTitle": "Tunnel Maison XL Agility Sport : parc agility chien | Woof!",
+  "description": "Tunnel Maison XL Agility Sport de Woof! : version longue de 3 088 mm, façades en niche en PEHD de 18 mm. Matériel agility professionnel, prix sur devis.",
+  "longDescription": "Le Tunnel Maison XL Agility Sport de Woof! est la version longue du Tunnel Maison : un tunnel tendu entre deux façades en forme de niche, que le chien traverse. Il occupe 3 088 × 1 101 mm au sol pour 1 256 mm de haut. Les façades en PEHD de 18 mm reposent sur une structure en acier Q235 protégée par cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
+  "image": "/assets/products/FC-113-2.webp",
+  "imageAlt": "Tunnel Maison XL Agility Sport de Woof!, structure vert sapin, vue de trois quarts",
+  "imageFace": "/assets/products/FC-113-2-face.webp",
+  "features": [
+    "Traversée d'un tunnel long",
+    "Façades en forme de niche",
+    "Emprise de 3 088 × 1 101 mm",
+    "Hauteur hors sol de 1 256 mm",
+    "Façades en PEHD de 18 mm"
+  ],
+  "ref": "FC-113-2",
+  "prixHT": null,
+  "utilisation": [
+    "Placez le chien face à l'entrée du tunnel.",
+    "Placez-vous à la sortie pour qu'il voie où aller.",
+    "Appelez-le pour qu'il traverse toute la longueur.",
+    "Récompensez-le à la sortie, puis inversez le sens."
+  ],
+  "astuce": "Gardez le Tunnel Maison pour les premiers passages avant la version XL.",
+  "arguments": [
+    "Tunnel long pour un passage couvert plus exigeant que le Tunnel Maison.",
+    "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
+    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
+    "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
+    "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
+  ],
+  "faq": [
+    {
+      "question": "Pourquoi le Tunnel Maison XL est-il en bleu et jaune ?",
+      "answer": "Le chien a une vision dichromatique : il distingue surtout les bleus et les jaunes, et différencie mal les verts, les orangés et les rouges (Neitz, Geist et Jacobs, Visual Neuroscience, 1989). La gamme Agility Sport utilise donc le bleu et le jaune pour que l'équipement se détache bien pour le chien."
+    },
+    {
+      "question": "Le Tunnel Maison XL convient-il à tous les chiens ?",
+      "answer": "Oui, si le maître adapte l'exercice à la taille, à l'âge et à la forme de son chien : au pas, sans vitesse, en laisse au début si besoin. Le Tunnel Maison, plus court, sert aux premiers passages."
+    },
+    {
+      "question": "Comment s'installe le Tunnel Maison XL Agility Sport ?",
+      "answer": "Le Tunnel Maison XL se fixe au sol par scellement direct dans des massifs en béton, selon le plan coté de la fiche technique PDF. Les services techniques peuvent préparer la pose ; l'installation est possible sur devis."
+    },
+    {
+      "question": "Quel entretien demande le Tunnel Maison XL ?",
+      "answer": "Un contrôle régulier suffit : visserie inox 304 complète et sans jeu, surfaces balayées, éclats de peinture sur l'acier repris avant que la rouille ne s'installe."
+    },
+    {
+      "question": "Quel est le délai de fabrication du Tunnel Maison XL ?",
+      "answer": "Comptez 3 à 4 semaines de fabrication en coloris standard pour le Tunnel Maison XL. Le transport et l'installation sont chiffrés à part, sur devis."
+    },
+    {
+      "question": "Quel est le prix du Tunnel Maison XL Agility Sport ?",
+      "answer": "Le Tunnel Maison XL est vendu sur devis gratuit, transport et installation en option. Ajoutez-le à votre sélection depuis cette page, puis demandez un devis pour l'ensemble du parc."
+    }
+  ],
+  "technicalSheet": "/fiches/FC-113-2.pdf",
+  "specs": [
+    {
+      "label": "Dimensions hors sol",
+      "value": "3 088 × 1 101 mm"
+    },
+    {
+      "label": "Hauteur hors sol",
+      "value": "1 256 mm"
+    },
+    {
+      "label": "Structure",
+      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
+    },
+    {
+      "label": "Façades",
+      "value": "PEHD 18 mm"
+    },
+    {
+      "label": "Visserie",
+      "value": "Inox 304 anti-vol"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "name": "Borne urinoir Agility Sport",
+  "gamme": "Agility Sport",
+  "category": "mobilier",
+  "seoTitle": "Borne urinoir Agility Sport | matériel agility professionnel",
+  "description": "Borne urinoir Agility Sport de Woof! : point de marquage en forme de bouche d'incendie, 519 mm, PEHD rouge et noir. Mobilier de parc agility chien, sur devis.",
+  "longDescription": "La Borne urinoir Agility Sport de Woof! est un point de marquage pour les chiens, en forme de bouche d'incendie. Haute de 519 mm hors sol pour 220 × 153 mm au sol, elle a un habillage en PEHD de 18 mm rouge et noir. Sa structure en acier Q235 est protégée par cataphorèse et peinture poudre, coloris vert sapin RAL 6009, et sa visserie est en inox 304 anti-vol.",
+  "image": "/assets/products/FC-118.webp",
+  "imageAlt": "Borne urinoir Agility Sport de Woof!, structure vert sapin, vue de trois quarts",
+  "imageFace": "/assets/products/FC-118-face.webp",
+  "features": [
+    "Point de marquage pour les chiens",
+    "Forme de bouche d'incendie",
+    "Hauteur hors sol de 519 mm",
+    "Habillage en PEHD de 18 mm rouge et noir",
+    "Visserie inox 304 anti-vol"
+  ],
+  "ref": "FC-118",
+  "prixHT": null,
+  "utilisation": [
+    "Placez la borne à l'écart des obstacles et des bancs.",
+    "Choisissez un sol facile à rincer autour de la borne.",
+    "Signalez-la sur le Panneau info du parc.",
+    "Rincez la borne et son pied lors des passages d'entretien."
+  ],
+  "astuce": "Gardez la borne près de l'entrée, là où les chiens marquent en arrivant.",
+  "arguments": [
+    "Forme de bouche d'incendie, reconnaissable dès l'entrée du parc.",
+    "Habillage en PEHD de 18 mm rouge et noir.",
+    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
+    "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
+    "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
+  ],
+  "faq": [
+    {
+      "question": "Où placer la Borne urinoir ?",
+      "answer": "À l'écart des obstacles et des bancs, de préférence près de l'entrée du parc canin, là où les chiens marquent en arrivant. Un sol facile à rincer autour de la borne simplifie l'entretien courant."
+    },
+    {
+      "question": "À quoi sert la Borne urinoir ?",
+      "answer": "Elle offre aux chiens un point de marquage dédié, en forme de bouche d'incendie. Elle se place à l'écart des obstacles et du mobilier du parc canin."
+    },
+    {
+      "question": "Comment s'installe la Borne urinoir Agility Sport ?",
+      "answer": "La Borne urinoir se fixe au sol par scellement direct dans des massifs en béton, selon le plan coté de la fiche technique PDF. Les services techniques peuvent préparer la pose ; l'installation est possible sur devis."
+    },
+    {
+      "question": "Quel entretien demande la Borne urinoir ?",
+      "answer": "Un contrôle régulier suffit : visserie inox 304 complète et sans jeu, surfaces balayées, éclats de peinture sur l'acier repris avant que la rouille ne s'installe."
+    },
+    {
+      "question": "Quel est le délai de fabrication de la Borne urinoir ?",
+      "answer": "Comptez 3 à 4 semaines de fabrication en coloris standard pour la Borne urinoir. Le transport et l'installation sont chiffrés à part, sur devis."
+    },
+    {
+      "question": "Quel est le prix de la Borne urinoir Agility Sport ?",
+      "answer": "La Borne urinoir est vendue sur devis gratuit, transport et installation en option. Ajoutez-la à votre sélection depuis cette page, puis demandez un devis pour l'ensemble du parc."
+    }
+  ],
+  "technicalSheet": "/fiches/FC-118.pdf",
+  "specs": [
+    {
+      "label": "Dimensions hors sol",
+      "value": "220 × 153 mm"
+    },
+    {
+      "label": "Hauteur hors sol",
+      "value": "519 mm"
+    },
+    {
+      "label": "Structure",
+      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
+    },
+    {
+      "label": "Habillage",
+      "value": "PEHD 18 mm rouge et noir"
+    },
+    {
+      "label": "Visserie",
+      "value": "Inox 304 anti-vol"
+    }
+  ]
+}

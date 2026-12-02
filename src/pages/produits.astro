@@ -4,7 +4,9 @@ import { getCollection } from 'astro:content';
 import Button from '../components/ui/Button.astro';
 import CTAFinal from '../components/sections/CTAFinal.astro';
 
-const products = await getCollection('products');
+// Agility Sport en tête du catalogue, puis Agility Loisir (D-20261202-18)
+const rang = (g?: string) => (g === 'Agility Sport' ? 0 : g === 'Agility Loisir' ? 1 : 2);
+const products = (await getCollection('products')).sort((a, b) => rang(a.data.gamme) - rang(b.data.gamme));
 
 const categories = [
   { id: 'all', label: 'Tous les produits' },
@@ -14,6 +16,8 @@ const categories = [
   { id: 'plateforme', label: 'Plateformes' },
   { id: 'mobilier', label: 'Mobilier' },
   { id: 'agility', label: 'Agility' },
+  { id: 'Agility Sport', label: 'Gamme Agility Sport' },
+  { id: 'Agility Loisir', label: 'Gamme Agility Loisir' },
 ];
 ---
 
@@ -30,8 +34,13 @@ const categories = [
           Équipements d'agility canine pour collectivités
         </h1>
         <p class="text-muted text-base max-w-2xl">
-          Tous nos équipements sont fabriqués en Europe et garantis 5 ans.
-          Chaque obstacle est pensé pour un usage intensif en espace public.
+          Chaque obstacle est pensé pour un usage intensif en espace public, en deux gammes.
+        </p>
+        <p class="text-muted text-base max-w-2xl mt-3" data-gamme="Agility Sport">
+          Nouveau : la gamme <a href="/agility/#agility-sport" class="text-primary font-semibold underline">Woof! Agility Sport</a>, 19 agrès en bleu et jaune, deux couleurs que le chien distingue bien, aux dimensions comparées au règlement d'agility FCI. Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009, visserie inox 304 anti-vol, fiche technique PDF pour chaque référence, prix sur devis.
+        </p>
+        <p class="text-muted text-base max-w-2xl mt-3" data-gamme-loisir>
+          La gamme <a href="/jeux-pour-chien-exterieur/" class="text-primary font-semibold underline">Woof! Agility Loisir</a> réunit les jeux pour chien en extérieur aux formes ludiques et les parcours prêts à installer, fabriqués en Europe et garantis 5 ans.
         </p>
       </div>
 
@@ -59,6 +68,7 @@ const categories = [
           <article
             class="relative bg-white rounded-2xl overflow-hidden border border-primary-light hover:shadow-lg hover:-translate-y-1 transition-all duration-300 group"
             data-category={product.data.category}
+            data-gamme={product.data.gamme}
             id={product.id}
           >
             <button
@@ -82,7 +92,7 @@ const categories = [
                 />
               </div>
               <div class="p-6">
-                <span class="text-xs font-bold text-primary uppercase tracking-wider">{product.data.category}</span>
+                <span class="text-xs font-bold text-primary uppercase tracking-wider">{product.data.gamme ? `${product.data.gamme} · ` : ''}{product.data.category}</span>
                 <h2 class="font-display font-bold text-lg text-text mt-1 mb-2">{product.data.name}</h2>
                 <p class="text-muted text-sm leading-relaxed mb-4">{product.data.description}</p>
                 <div class="flex flex-wrap gap-1 mb-4">
@@ -128,7 +138,7 @@ const categories = [
 
       // Filter cards
       cards.forEach((card) => {
-        const show = cat === 'all' || card.dataset.category === cat;
+        const show = cat === 'all' || card.dataset.category === cat || card.dataset.gamme === cat;
         (card as HTMLElement).style.display = show ? '' : 'none';
       });
     });

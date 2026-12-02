@@ -1,0 +1,95 @@
+{
+  "name": "Grande Balance Agility Sport",
+  "gamme": "Agility Sport",
+  "category": "contact",
+  "seoTitle": "Grande Balance Agility Sport | parcours agility chien",
+  "description": "Grande Balance Agility Sport de Woof! : planche de 3 720 mm à 686 mm du sol, proche de la balance FCI. Matériel agility professionnel, prix sur devis.",
+  "longDescription": "La Grande Balance Agility Sport de Woof! est la version longue de la bascule d'agility : la planche de 3 720 mm bascule quand le chien avance dessus. À l'horizontale, elle est à 686 mm du sol. En contreplaqué marine de 18 mm revêtu d'époxy antidérapant, elle pivote sur des roulements en inox 304 et s'arrête sur des butées en caoutchouc de 60 mm.",
+  "image": "/assets/products/FC-111.webp",
+  "imageAlt": "Grande Balance Agility Sport de Woof!, structure vert sapin, vue de trois quarts",
+  "imageFace": "/assets/products/FC-111-face.webp",
+  "features": [
+    "Bascule d'une planche longue",
+    "Planche de 3 720 mm de long",
+    "Hauteur de 686 mm à l'horizontale",
+    "Butées en caoutchouc de 60 mm",
+    "Paliers à roulements inox 304"
+  ],
+  "ref": "FC-111",
+  "prixHT": null,
+  "utilisation": [
+    "Placez le chien au bas de la planche, dans son axe.",
+    "Faites-le avancer au pas en restant à côté de lui.",
+    "Ralentissez avant le point de bascule et accompagnez la descente.",
+    "Arrêtez-le en bout de planche, sur la zone jaune, puis récompensez-le."
+  ],
+  "astuce": "Gardez la Petite Balance pour les débuts et passez à la grande quand la bascule ne surprend plus le chien.",
+  "arguments": [
+    "Planche en contreplaqué marine de 18 mm revêtue d'époxy antidérapant, sans lattes.",
+    "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
+    "Bascule sur roulements en inox 304, arrêtée par des butées en caoutchouc de 60 mm.",
+    "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
+    "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
+  ],
+  "faq": [
+    {
+      "question": "Comment se compare-t-elle à la balance de compétition ?",
+      "answer": "Le règlement d'agility de la FCI (en vigueur depuis le 1er juillet 2025) demande une planche de 360 à 380 cm, à 60 cm du sol au pivot, sans lattes antidérapantes. La planche de la Grande Balance mesure 3 720 mm, dans cette plage ; elle est à 686 mm du sol à l'horizontale et sans lattes."
+    },
+    {
+      "question": "La Grande Balance convient-elle à tous les chiens ?",
+      "answer": "Oui, si le maître adapte l'exercice à la taille, à l'âge et à la forme de son chien : au pas, sans vitesse, en laisse au début si besoin. Les chiens débutants commencent sur la Petite Balance, plus courte."
+    },
+    {
+      "question": "Comment s'installe la Grande Balance Agility Sport ?",
+      "answer": "La Grande Balance se fixe au sol par scellement direct dans des massifs en béton, selon le plan coté de la fiche technique PDF. Les services techniques peuvent préparer la pose ; l'installation est possible sur devis."
+    },
+    {
+      "question": "Quel entretien demande la Grande Balance ?",
+      "answer": "Un contrôle régulier suffit : visserie inox 304 complète et sans jeu, surfaces balayées, éclats de peinture sur l'acier repris avant que la rouille ne s'installe. Sur une balance, vérifiez aussi que la planche bascule sans à-coup et que les butées sont en place."
+    },
+    {
+      "question": "Quel est le délai de fabrication de la Grande Balance ?",
+      "answer": "Comptez 3 à 4 semaines de fabrication en coloris standard pour la Grande Balance. Le transport et l'installation sont chiffrés à part, sur devis."
+    },
+    {
+      "question": "Quel est le prix de la Grande Balance Agility Sport ?",
+      "answer": "La Grande Balance est vendue sur devis gratuit, transport et installation en option. Ajoutez-la à votre sélection depuis cette page, puis demandez un devis pour l'ensemble du parc."
+    }
+  ],
+  "technicalSheet": "/fiches/FC-111.pdf",
+  "specs": [
+    {
+      "label": "Dimensions hors sol",
+      "value": "3 720 × 537 mm"
+    },
+    {
+      "label": "Hauteur hors sol",
+      "value": "686 mm"
+    },
+    {
+      "label": "Structure",
+      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
+    },
+    {
+      "label": "Planche",
+      "value": "Contreplaqué marine 18 mm"
+    },
+    {
+      "label": "Revêtement",
+      "value": "Époxy antidérapant"
+    },
+    {
+      "label": "Butées",
+      "value": "Caoutchouc Ø 60 mm"
+    },
+    {
+      "label": "Paliers",
+      "value": "Roulements inox 304"
+    },
+    {
+      "label": "Visserie",
+      "value": "Inox 304 anti-vol"
+    }
+  ]
+}
