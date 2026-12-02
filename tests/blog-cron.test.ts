@@ -1,12 +1,13 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import {
   dateDuJour,
   filtrerArticlesDuJour,
   publierDuJour,
   construireRequeteClaude,
   validerEtFormaterMdx,
+  inventions,
   statutErreur,
   controlerImage,
   requeteControleImage,
@@ -144,6 +145,54 @@ test('validateur : « fabricant français » refusé, consigne « fabricant euro
 test('validateur : mention EN 16630 refusée (corps, titre ou description)', () => {
   assert.throws(() => validerEtFormaterMdx(reponse({ article: corps(' Conforme à la norme EN16630.') }), sheet), /EN 16630/);
   assert.throws(() => validerEtFormaterMdx(reponse({ titre: 'Parc canin et norme EN 16630 : le guide' }), sheet), /EN 16630/);
+});
+
+// D-20261201-27 : phrases relevées dans les articles inventés retirés le 01/12/2026
+test('validateur : personne, témoignage, citation, étude ou « certifié » inventés refusés', () => {
+  assert.match(construireRequeteClaude(sheet, 2026).system, /INVENTIONS INTERDITES[^\n]*n'invente JAMAIS de personne[^\n]*témoignage[^\n]*citation[^\n]*étude/);
+  for (const phrase of [
+    "l'avis du Dr. Sophie Dubois, vétérinaire comportementaliste.",
+    'Madame Dubois, retraitée, partage son enthousiasme.',
+    'Jean-Luc Dubois, éducateur canin, nous répond.',
+    '— Sophie Dupont, membre fondatrice de l’association.',
+    'Le témoignage poignant de Laura.',
+    '« Un chien est fait pour bouger », explique-t-elle.',
+    "Une recherche de l'Université de British Columbia l'a montré.",
+    'Selon une étude, les propriétaires marchent plus.',
+    'Des équipements certifiés conformes aux normes.',
+    'Chaque livraison est accompagnée du certificat de conformité.',
+    'comme en témoignent les paroles de riverains.',
+    "Lisez l'avis d'un éducateur canin.",
+    "L’avis d’une vétérinaire compte.",
+    "Selon l'étude de l'Université de Lyon.",
+  ]) {
+    assert.throws(() => validerEtFormaterMdx(reponse({ article: corps(` ${phrase}`) }), sheet), /Invention détectée/, phrase);
+  }
+  assert.throws(() => validerEtFormaterMdx(reponse({ titre: 'Parc canin : le témoignage de Laura' }), sheet), /Invention détectée/);
+  assert.equal(inventions("Une étude de sol et une enquête publique s'imposent. Y a-t-il un sas ? Le maître et son chien."), null);
+});
+
+test('dépôt : aucun article du blog avec personne, témoignage, étude ou « certifié » inventés', () => {
+  const trouves = readdirSync('src/content/blog').filter((f) => f.endsWith('.mdx'))
+    .flatMap((f) => { const r = inventions(readFileSync(`src/content/blog/${f}`, 'utf8')); return r ? [`${f} : ${r}`] : []; });
+  assert.deepEqual(trouves, []);
+});
+
+// Articles retitrés par le lot 027 : un lien interne vers eux reprend leur titre actuel, jamais l'ancien
+test('dépôt : tout lien interne vers un article retitré porte son titre actuel', () => {
+  // Les articles éducateur, riverains et terrain vague sont regroupés en 301 depuis le lot 029 (test dates.test.ts)
+  const retitres = ['lavis-dun-veterinaire-sur-les-structures-dagility-du-parc-canin',
+    'temoignage-mon-chien-sest-metamorphose-grace-au-parc-canin', 'etude-les-benefices-du-parc-canin-sur-la-sante-des-proprietaires'];
+  const titre = (slug: string) => readFileSync(`src/content/blog/${slug}.mdx`, 'utf8').match(/^title: "(.*)"$/m)![1].replace(/\\"/g, '"').replace(/\.$/, '');
+  const fichiers = ['src/content/blog', 'src/pages', 'src/components'].flatMap((d) => readdirSync(d, { recursive: true, encoding: 'utf8' }).map((f) => `${d}/${f}`)).filter((f) => /\.(mdx?|astro)$/.test(f));
+  const ecarts: string[] = [];
+  for (const f of fichiers) {
+    for (const [, texte, slug] of readFileSync(f, 'utf8').matchAll(/\[([^\]]+)\]\((?:https:\/\/www\.woof-parcs\.fr)?\/blog\/([^/)#]+)\/?[^)]*\)/g)) {
+      if (!retitres.includes(slug)) continue;
+      if (texte !== titre(slug)) ecarts.push(`${f} : « ${texte} » ≠ « ${titre(slug)} »`);
+    }
+  }
+  assert.deepEqual(ecarts, []);
 });
 
 test('validateur : titre SEO 20-65 caractères', () => {

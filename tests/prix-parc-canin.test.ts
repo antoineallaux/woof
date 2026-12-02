@@ -30,7 +30,7 @@ test('/prix-parc-canin/ : liens vers caniparc, agility, produits, devis et artic
 });
 
 test('article budget : le résumé dit 45 000 € et renvoie vers la page prix', () => {
-  const resume = article.split('\n')[18];
+  const resume = article.split('\n').find((l) => l.startsWith('* Un parc canin complet coûte'))!;
   assert.match(resume, /\*\*8 000 € et 45 000 €\*\*/);
   assert.ok(resume.includes('](/prix-parc-canin/)'));
 });
