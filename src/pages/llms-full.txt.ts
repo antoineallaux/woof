@@ -5,7 +5,7 @@ const site = 'https://www.woof-parcs.fr';
 
 export const GET: APIRoute = async () => {
   const products = (await getCollection('products')).sort((a, b) => a.data.name.localeCompare(b.data.name, 'fr'));
-  const gamme = products.filter((p) => p.data.gamme === 'Agility Line').sort((a, b) => a.data.ref.localeCompare(b.data.ref, 'fr', { numeric: true }));
+  const gamme = products.filter((p) => p.data.gamme === 'Agility Sport').sort((a, b) => a.data.ref.localeCompare(b.data.ref, 'fr', { numeric: true }));
   const posts = (await getCollection('blog')).sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
 
   const lines = [
@@ -21,10 +21,11 @@ export const GET: APIRoute = async () => {
     `- [Qui sommes-nous](${site}/qui-sommes-nous/) : histoire et valeurs de la marque`,
     `- [Contact](${site}/contact/) : demande de devis gratuit (réponse en 48h)`,
     '',
-    // Gamme Woof! Agility Line (D-20261201-28) : faits des fiches techniques FC
-    `## Gamme Woof! Agility Line (${gamme.length} références)`,
+    // Gamme Woof! Agility Sport (D-20261201-28, D-20261202-18) : faits des fiches techniques FC
+    `## Gamme Woof! Agility Sport (${gamme.length} références)`,
     '',
     "Agrès d'agility et mobilier de parc canin en bleu et jaune, deux couleurs que le chien distingue bien (vision dichromatique : Neitz, Geist et Jacobs, Visual Neuroscience, 1989). Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009, visserie inox 304 anti-vol, surfaces en contreplaqué marine à revêtement époxy antidérapant ou en PEHD de 18 mm. Dimensions comparées au règlement d'agility de la FCI sur la page /agility/.",
+    `Autre gamme : Woof! Agility Loisir, jeux pour chien en extérieur (produits AG et parcours Dog Park) : ${site}/jeux-pour-chien-exterieur/`,
     '',
     ...gamme.map((p) => `- [${p.data.name.split(' - ')[0]}](${site}/produits/${p.id}/) — Réf. ${p.data.ref} : ${p.data.specs.filter((s) => /dimensions|hauteur|réglage|nombre/i.test(s.label)).map((s) => `${s.label.toLowerCase()} ${s.value}`).join(', ')}. Fiche technique : ${site}${p.data.technicalSheet}`),
     '',

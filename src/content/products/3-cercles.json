@@ -1,79 +1,61 @@
 {
   "name": "3 Cercles - Parcours Agility Chien",
   "slug": "3-cercles",
-  "category": "saut",
-  "description": "3 Cercles agility Woof! Agility Line : trois cercles côte à côte en PEHD de 18 mm à franchir en saut, sur 2 300 mm.",
-  "longDescription": "Les 3 Cercles sont trois cercles côte à côte que le chien franchit en saut, l'un après l'autre ou au choix. Ils s'alignent sur 2 300 mm pour 1 125 mm de haut. Les cercles en PEHD de 18 mm, bleus à décor jaune, sont tenus par une structure en acier Q235 protégée par cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
-  "image": "/assets/products/FC-115.webp",
-  "imageAlt": "3 Cercles de la gamme Woof! Agility Line, vue de trois quarts",
-  "imageFace": "/assets/products/FC-115-face.webp",
+  "category": "tunnel",
+  "description": "3 Cercles agility en acier pour parc canin. Ensemble de cerceaux robustes pour développer la souplesse. Idéal pour les collectivités et chiens de tous niveaux.",
+  "longDescription": "Le module 3 Cercles est un obstacle esthétique et ludique pour votre parcours canin agility. Fabriqué en PEHD bicolore, il comporte trois anneaux de hauteurs différentes ornés de gravures de pattes. C'est l'équipement idéal pour travailler le saut de précision dans un parc pour chien municipal durable et design.",
+  "image": "/assets/products/AG21.webp",
+  "imageAlt": "3 Cercles - Parcours Agility Chien",
   "features": [
-    "Saut à travers trois cercles",
-    "Longueur hors sol de 2 300 mm",
-    "Hauteur hors sol de 1 125 mm",
-    "Cercles en PEHD de 18 mm",
-    "Visserie inox 304 anti-vol"
+    "Polyéthylène haute densité",
+    "Acier galvanisé",
+    "Garantie 5 ans"
   ],
-  "ref": "FC-115",
-  "gamme": "Agility Line",
-  "prixHT": null,
-  "utilisation": [
-    "Placez le chien face au premier cercle, avec un peu d'élan.",
-    "Lancez-le à travers le cercle d'un mot ou d'un geste.",
-    "Enchaînez vers le cercle suivant en courant à côté de lui.",
-    "Récompensez-le après le dernier cercle."
-  ],
-  "astuce": "Gardez un seul cercle au début, puis enchaînez les trois.",
-  "arguments": [
-    "Trois cercles alignés pour enchaîner plusieurs sauts sur un seul module.",
-    "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
-    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
-    "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
-    "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
-  ],
+  "gamme": "Agility Loisir",
+  "ref": "AG21",
   "faq": [
     {
-      "question": "À quoi servent les 3 Cercles ?",
-      "answer": "Ils font travailler la précision et l'enchaînement des sauts : le chien franchit trois cercles alignés sur 2 300 mm. Un seul module offre ainsi plusieurs passages possibles dans un parcours canin."
+      "question": "Quel est l'objectif de cet obstacle à trois cercles ?",
+      "answer": "L'objectif est d'inciter le chien à traverser les anneaux en sautant. Les trois hauteurs distinctes permettent une progression adaptée au niveau de l'animal. Cet obstacle agility développe la visée et la confiance, rendant votre parcours canin collectivité attractif pour les maîtres débutants comme confirmés souhaitant s'amuser."
     },
     {
-      "question": "Quelles sont les dimensions des 3 Cercles ?",
-      "answer": "Selon la fiche technique FC-115 : dimensions hors sol : 2 300 × 142 mm ; hauteur hors sol : 1 125 mm. Toutes les cotes figurent sur le plan de la fiche technique PDF."
+      "question": "Les gravures de pattes sont-elles durables ?",
+      "answer": "Oui, sur le modèle 3 Cercles, les gravures de pattes de chien sont usinées dans la masse du panneau, révélant la couleur interne. Ce design thématique est inaltérable et renforce l'identité de votre parc pour chien, créant un environnement ludique et soigné immédiatement identifiable par les usagers."
     },
     {
-      "question": "En quels matériaux est fabriqués les 3 Cercles ?",
-      "answer": "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009 ; cercles : PEHD 18 mm ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-115."
+      "question": "Quel est l'intérêt pour l'éducation du chien ?",
+      "answer": "Sauter à travers un cercle demande plus de concentration que sauter une haie. Le chien doit apprendre à rassembler ses pattes. C'est un excellent exercice de proprioception qui valorise l'offre de votre aire d'ébats canine auprès des clubs d'éducation et des propriétaires soucieux du développement de leur animal."
     },
     {
-      "question": "Pourquoi les 3 Cercles sont-ils bleu et jaune ?",
-      "answer": "Le chien a une vision dichromatique : il distingue surtout les bleus et les jaunes, et différencie mal les verts, les orangés et les rouges (Neitz, Geist et Jacobs, Visual Neuroscience, 1989). La gamme Agility Line utilise donc le bleu et le jaune pour que l'équipement se détache bien pour le chien."
-    },
-    {
-      "question": "Où trouver le plan coté des 3 Cercles ?",
-      "answer": "La fiche technique PDF de la référence FC-115, téléchargeable sur cette page, donne le plan coté, les vues et les matériaux de l'équipement. Elle sert à préparer l'implantation avec les services techniques de la collectivité."
+      "question": "Quel entretien demande le PEHD en extérieur ?",
+      "answer": "L'entretien est quasi nul. Le PEHD ne nécessite ni peinture, ni lasure, ni traitement antirouille. Les graffitis s'enlèvent facilement avec un solvant adapté et la pluie suffit souvent à nettoyer les panneaux. C'est la solution idéale pour les services techniques gérant le mobilier urbain d'un parc canin."
     }
   ],
-  "technicalSheet": "/fiches/FC-115.pdf",
+  "technicalSheet": "/fiches/AG21-A.pdf",
   "specs": [
     {
-      "label": "Dimensions hors sol",
-      "value": "2 300 × 142 mm"
+      "label": "Emprise au sol",
+      "value": "1 718 × 123 mm"
     },
     {
-      "label": "Hauteur hors sol",
-      "value": "1 125 mm"
+      "label": "Hauteur",
+      "value": "1 021 mm"
     },
     {
-      "label": "Structure",
-      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
+      "label": "Matériaux",
+      "value": "Acier galvanisé, PEHD, aluminium, acier inoxydable"
     },
     {
-      "label": "Cercles",
-      "value": "PEHD 18 mm"
+      "label": "Finition",
+      "value": "Thermolaquage"
     },
     {
-      "label": "Visserie",
-      "value": "Inox 304 anti-vol"
+      "label": "Nombre de massifs",
+      "value": "4"
+    },
+    {
+      "label": "Massifs béton",
+      "value": "400 × 400 mm"
     }
   ]
 }

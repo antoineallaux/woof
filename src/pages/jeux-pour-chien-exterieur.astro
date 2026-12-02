@@ -1,0 +1,86 @@
+---
+// Gamme Woof! Agility Loisir : les produits AG, à leur adresse d'origine (D-20261202-18)
+import Layout from '../layouts/Layout.astro';
+import Badge from '../components/ui/Badge.astro';
+import Button from '../components/ui/Button.astro';
+import CTAFinal from '../components/sections/CTAFinal.astro';
+import { getCollection } from 'astro:content';
+
+const produits = await getCollection('products');
+const loisir = produits.filter((p) => p.data.gamme === 'Agility Loisir').sort((a, b) => a.data.ref.localeCompare(b.data.ref, 'fr', { numeric: true }));
+const sport = produits.filter((p) => p.data.gamme === 'Agility Sport').length;
+
+const differences = [
+  { critere: 'Usage', loisir: 'Jeux et parcours ludiques en accès libre, pour se dépenser et jouer avec son chien', sport: "Agrès de parcours d'agility aux dimensions comparées au règlement de la FCI" },
+  { critere: 'Formes', loisir: 'Os, pattes, triangles, tunnels, cerceaux, et 3 parcours Dog Park prêts à installer', sport: 'Plateformes, palissades, passerelles, balances, haies, slalom, tunnels, cerceaux et mobilier assorti' },
+  { critere: 'Couleurs', loisir: 'Selon le modèle, voir chaque fiche', sport: 'Bleu et jaune sur structure vert sapin RAL 6009' },
+  { critere: 'Délai de fabrication', loisir: '3 à 4 semaines en coloris standard, 12 à 15 en coloris spécial', sport: '3 à 4 semaines en coloris standard' },
+  { critere: 'Prix', loisir: 'Sur devis', sport: 'Sur devis' },
+];
+---
+
+<Layout
+  title="Jeux pour chien extérieur : gamme Agility Loisir | Woof!"
+  description="Jeux pour chien extérieur Woof! Agility Loisir : 38 agrès et parcours pour créer une aire de jeux pour chien en collectivité. Garantie 5 ans, devis gratuit."
+>
+  <section class="pt-28 pb-16 bg-bg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <Badge class="mb-4">Gamme Agility Loisir</Badge>
+        <h1 class="font-display font-extrabold text-4xl md:text-5xl text-text leading-tight mb-6">
+          Jeux pour chien en extérieur : la gamme Woof! Agility Loisir
+        </h1>
+        <p class="text-muted text-lg leading-relaxed mb-4">
+          La gamme Woof! Agility Loisir réunit {loisir.length} jeux pour chien en extérieur : sauts, tunnels, plateformes et cerceaux, dont des obstacles en forme d'os, de pattes ou de triangles, et trois parcours Dog Park prêts à installer. Ils servent à aménager une aire de jeux pour chien dans un parc public, un caniparc ou un espace d'accueil.
+        </p>
+        <p class="text-muted text-base leading-relaxed">
+          Les équipements Agility Loisir sont garantis 5 ans ; l'installation est possible sur devis. Pour des agrès aux dimensions de l'agility de compétition, voir la gamme <a href="/agility/#agility-sport" class="text-primary font-semibold underline">Woof! Agility Sport</a> ({sport} références).
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 mb-16">
+        {loisir.map((p) => (
+          <a href={`/produits/${p.id}/`} class="group bg-white rounded-2xl border border-primary-light overflow-hidden hover:shadow-lg transition-shadow no-underline">
+            <div class="aspect-square overflow-hidden bg-surface">
+              <img src={p.data.image} alt={p.data.imageAlt} class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+            </div>
+            <div class="p-3">
+              <p class="text-xs text-muted font-mono mb-1">{p.data.ref}</p>
+              <h2 class="font-display font-bold text-sm text-text">{p.data.name.split(' - ')[0]}</h2>
+            </div>
+          </a>
+        ))}
+      </div>
+
+      <h2 class="font-display font-extrabold text-3xl text-text text-center mb-3">Agility Loisir ou Agility Sport ?</h2>
+      <p class="text-muted text-sm text-center max-w-3xl mx-auto mb-6">Les deux gammes Woof! se combinent dans un même parc canin.</p>
+      <div class="overflow-x-auto max-w-4xl mx-auto mb-10">
+        <table class="w-full text-sm bg-white border border-primary-light rounded-xl overflow-hidden">
+          <thead>
+            <tr class="bg-surface text-left">
+              <th scope="col" class="px-4 py-3 font-semibold text-text"></th>
+              <th scope="col" class="px-4 py-3 font-semibold text-text">Agility Loisir</th>
+              <th scope="col" class="px-4 py-3 font-semibold text-text"><a href="/agility/#agility-sport" class="text-primary underline">Agility Sport</a></th>
+            </tr>
+          </thead>
+          <tbody>
+            {differences.map((d) => (
+              <tr class="border-t border-primary-light">
+                <th scope="row" class="px-4 py-3 text-left font-semibold text-text">{d.critere}</th>
+                <td class="px-4 py-3 text-muted">{d.loisir}</td>
+                <td class="px-4 py-3 text-muted">{d.sport}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-3">
+        <Button href="/devis/" size="lg">Composer ma sélection pour devis →</Button>
+        <Button href="/caniparc/" variant="outline" size="lg">Créer un caniparc complet →</Button>
+      </div>
+    </div>
+  </section>
+
+  <CTAFinal />
+</Layout>

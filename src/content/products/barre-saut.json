@@ -1,83 +1,77 @@
 {
-  "name": "Haie de Saut Réglable - Parcours Agility Chien",
+  "name": "Barre de Saut 5 Niveaux - Parcours Agility Chien",
   "slug": "barre-saut",
   "category": "saut",
-  "description": "Haie de saut agility réglable Woof! Agility Line : barre sur 4 hauteurs, 300, 400, 500 et 600 mm, montants en PEHD de 18 mm.",
-  "longDescription": "La Haie de Saut Réglable est une haie d'agility dont la barre se place sur quatre hauteurs : 300, 400, 500 et 600 mm. Chaque propriétaire règle le saut selon la taille de son chien. Les montants portent des panneaux en PEHD de 18 mm, sur une structure en acier Q235 protégée par cataphorèse et peinture poudre, coloris vert sapin RAL 6009, fixée par une visserie inox 304 anti-vol.",
-  "image": "/assets/products/FC-107.webp",
-  "imageAlt": "Haie de Saut Réglable de la gamme Woof! Agility Line, vue de trois quarts",
-  "imageFace": "/assets/products/FC-107-face.webp",
+  "description": "Barre de Saut agility en acier pour parc canin. Hauteur ajustable et structure robuste, cet obstacle essentiel s'adapte à tous les gabarits de chiens.",
+  "longDescription": "La Barre de Saut 5 Niveaux est l'obstacle le plus complet de notre gamme pour parcours canin agility. Avec ses cinq positions réglables, elle offre une précision d'entraînement inégalée, adaptée du chiot au chien athlète. Sa structure en acier galvanisé assure robustesse et simplicité d'utilisation pour les parcs publics exigeants.",
+  "image": "/assets/products/AG17.webp",
+  "imageAlt": "Barre de Saut 5 Niveaux - Parcours Agility Chien",
   "features": [
-    "Saut d'une barre réglable",
-    "Quatre hauteurs : 300, 400, 500 et 600 mm",
-    "Emprise de 1 474 × 232 mm",
-    "Panneaux en PEHD de 18 mm",
-    "Visserie inox 304 anti-vol"
+    "Acier galvanisé thermolaqué",
+    "Hauteur réglable",
+    "Garantie 5 ans"
   ],
-  "ref": "FC-107",
-  "gamme": "Agility Line",
-  "prixHT": null,
-  "utilisation": [
-    "Réglez la barre à la hauteur la plus basse pour commencer.",
-    "Placez le chien face à la haie, avec quelques pas d'élan.",
-    "Lancez-le d'un mot ou d'un geste et accompagnez le saut.",
-    "Montez la barre d'un cran seulement quand le saut est franchi sans hésiter."
-  ],
-  "astuce": "Gardez la hauteur de 300 mm pour les petits chiens et les débutants.",
-  "arguments": [
-    "Quatre hauteurs de barre pour adapter le saut à chaque chien.",
-    "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
-    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
-    "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
-    "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
-  ],
+  "gamme": "Agility Loisir",
+  "ref": "AG17",
   "faq": [
     {
-      "question": "À quoi sert la Haie de Saut Réglable ?",
-      "answer": "Elle fait travailler le saut : le chien franchit une barre placée à 300, 400, 500 ou 600 mm. Le réglage permet à des chiens de tailles différentes d'utiliser le même obstacle dans un parcours canin en accès libre."
+      "question": "Pourquoi choisir une barre réglable pour un parc canin ?",
+      "answer": "La Barre de Saut 5 Niveaux permet d'accueillir tous les usagers, du petit chien débutant au chien sportif confirmé. Cette modularité rend votre parcours canin collectivité beaucoup plus attractif, car chaque propriétaire peut adapter la difficulté de l'obstacle aux capacités de son animal, favorisant une utilisation inclusive."
     },
     {
-      "question": "Quelles sont les dimensions de la Haie de Saut Réglable ?",
-      "answer": "Selon la fiche technique FC-107 : dimensions hors sol : 1 474 × 232 mm ; hauteur hors sol : 703 mm ; hauteurs de saut : 300 / 400 / 500 / 600 mm. Toutes les cotes figurent sur le plan de la fiche technique PDF."
+      "question": "Le système de réglage est-il solide pour un usage public ?",
+      "answer": "Oui, le mécanisme de changement de hauteur est conçu pour résister à une utilisation intensive en milieu urbain. Il est simple, intuitif et sécurisé pour éviter tout pincement de doigt. Contrairement aux équipements de club fragiles, cette barre de saut pour parcours canin agility est pensée \"anti-vandalisme\" et durabilité."
     },
     {
-      "question": "En quels matériaux est fabriquée la Haie de Saut Réglable ?",
-      "answer": "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009 ; panneaux : PEHD 18 mm ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-107."
+      "question": "Que se passe-t-il si le chien heurte la barre ?",
+      "answer": "La sécurité est primordiale. La barre est conçue pour être suffisamment légère pour ne pas blesser l'animal en cas d'impact, mais attachée de manière sécurisée pour ne pas être volée. Sur ce modèle pour parc canin collectivité, nous privilégions des matériaux absorbant les chocs et des formes arrondies sans arêtes vives."
     },
     {
-      "question": "Comment se comparent ses hauteurs à celles de la compétition ?",
-      "answer": "Le règlement d'agility de la FCI (en vigueur depuis le 1er juillet 2025) fixe la haie à 25 à 30 cm pour les petits chiens (S), 35 à 40 cm (M), 45 à 50 cm (I) et 55 à 60 cm (L). Les quatre hauteurs de la Haie de Saut Réglable, 30, 40, 50 et 60 cm, tombent chacune dans une de ces plages."
-    },
-    {
-      "question": "Où trouver le plan coté de la Haie de Saut Réglable ?",
-      "answer": "La fiche technique PDF de la référence FC-107, téléchargeable sur cette page, donne le plan coté, les vues et les matériaux de l'équipement. Elle sert à préparer l'implantation avec les services techniques de la collectivité."
+      "question": "Ce matériel résiste-t-il à la corrosion ?",
+      "answer": "Fabriquée en acier galvanisé thermolaqué, la structure de la Barre de Saut 3 Niveaux est totalement insensible à la rouille et aux intempéries. C'est un point crucial pour les mairies, car cela garantit que le mécanisme de réglage ne grippera pas avec le temps, même après des années d'exposition à la pluie."
     }
   ],
-  "technicalSheet": "/fiches/FC-107.pdf",
+  "technicalSheet": "/fiches/AG17.pdf",
   "specs": [
     {
-      "label": "Dimensions hors sol",
-      "value": "1 474 × 232 mm"
+      "label": "Emprise au sol",
+      "value": "1 450 × 234 mm"
     },
     {
-      "label": "Hauteur hors sol",
-      "value": "703 mm"
+      "label": "Hauteur",
+      "value": "930 mm"
     },
     {
-      "label": "Hauteurs de saut",
-      "value": "300 / 400 / 500 / 600 mm"
+      "label": "Matériaux",
+      "value": "Acier galvanisé, PEHD, aluminium, acier inoxydable"
     },
     {
-      "label": "Structure",
-      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
+      "label": "Finition",
+      "value": "Thermolaquage"
     },
     {
-      "label": "Panneaux",
-      "value": "PEHD 18 mm"
+      "label": "Assemblage",
+      "value": "À assembler"
     },
     {
-      "label": "Visserie",
-      "value": "Inox 304 anti-vol"
+      "label": "Scellement",
+      "value": "Scellement direct"
+    },
+    {
+      "label": "Nombre de massifs",
+      "value": "2"
+    },
+    {
+      "label": "Massifs béton",
+      "value": "400 × 400 × 600 mm"
+    },
+    {
+      "label": "Profondeur d'ancrage",
+      "value": "600 mm"
+    },
+    {
+      "label": "Volume de béton",
+      "value": "0,19 m³"
     }
   ]
 }

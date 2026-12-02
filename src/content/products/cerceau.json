@@ -1,83 +1,62 @@
 {
   "name": "Cerceau - Parcours Agility Chien",
   "slug": "cerceau",
-  "category": "saut",
-  "description": "Cerceau agility Woof! Agility Line : saut à travers un panneau percé en PEHD de 18 mm, réglable à 55, 70 ou 80 cm.",
-  "longDescription": "Le Cerceau est un saut à travers un panneau percé, réglable en hauteur sur trois positions : 55, 70 et 80 cm. Le panneau et son cadre sont en PEHD de 18 mm, bleus à décor jaune. L'ensemble mesure 1 026 × 260 mm au sol pour 1 314 mm de haut, sur une structure en acier Q235 protégée par cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
-  "image": "/assets/products/FC-114.webp",
-  "imageAlt": "Cerceau de la gamme Woof! Agility Line, vue de trois quarts",
-  "imageFace": "/assets/products/FC-114-face.webp",
+  "category": "plateforme",
+  "description": "Cerceau agility en acier pour parc canin. Anneau robuste pour développer la précision du saut et la coordination du chien de manière ludique et durable.",
+  "longDescription": "Le Cerceau sur cadre bois est l'obstacle agility idéal pour les parcours nature. Il associe la chaleur d'une structure en bois massif à la durabilité d'un anneau en PEHD gravé de pattes. Cet équipement esthétique s'intègre parfaitement dans les parcs arborés, offrant un saut sécurisé et élégant pour les chiens.",
+  "image": "/assets/products/AG30.webp",
+  "imageAlt": "Cerceau - Parcours Agility Chien",
   "features": [
-    "Saut à travers une ouverture",
-    "Réglage en hauteur : 55, 70 ou 80 cm",
-    "Emprise de 1 026 × 260 mm",
-    "Hauteur hors sol de 1 314 mm",
-    "Panneau et cadre en PEHD de 18 mm"
+    "Structure en bois naturel",
+    "Polyéthylène haute densité",
+    "Acier galvanisé",
+    "Garantie 5 ans"
   ],
-  "ref": "FC-114",
-  "gamme": "Agility Line",
-  "prixHT": null,
-  "utilisation": [
-    "Réglez le panneau sur la position la plus basse.",
-    "Placez le chien face à l'ouverture, avec quelques pas d'élan.",
-    "Lancez-le d'un mot et accompagnez le saut.",
-    "Récompensez-le après la réception, puis montez d'un cran si besoin."
-  ],
-  "astuce": "Gardez la position à 55 cm tant que le chien hésite devant l'ouverture.",
-  "arguments": [
-    "Trois réglages en hauteur pour adapter le saut à la taille du chien.",
-    "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
-    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
-    "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
-    "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
-  ],
+  "gamme": "Agility Loisir",
+  "ref": "AG30",
   "faq": [
     {
-      "question": "À quoi sert le Cerceau ?",
-      "answer": "Il fait travailler la précision du saut : le chien doit viser une ouverture et la franchir sans toucher le panneau. Le réglage à 55, 70 ou 80 cm permet d'adapter l'obstacle aux chiens de tailles différentes."
+      "question": "Pourquoi choisir ce modèle avec cadre en bois ?",
+      "answer": "Ce modèle est conçu pour s'intégrer harmonieusement dans les espaces verts, les forêts ou les campings \"nature\". Le bois offre une esthétique douce qui ne dénature pas le paysage, contrairement au métal industriel. C'est le choix privilégié pour créer un parcours canin collectivité chaleureux et respectueux de l'environnement."
     },
     {
-      "question": "Quelles sont les dimensions du Cerceau ?",
-      "answer": "Selon la fiche technique FC-114 : dimensions hors sol : 1 026 × 260 mm ; hauteur hors sol : 1 314 mm ; réglage en hauteur : 55 / 70 / 80 cm. Toutes les cotes figurent sur le plan de la fiche technique PDF."
+      "question": "Quel est l'avantage d'associer le bois et le PEHD ?",
+      "answer": "L'association est stratégique : le bois apporte la solidité structurelle et l'esthétique, tandis que le PEHD (l'anneau central) garantit une zone de passage imputrescible et sans échardes. Cet obstacle agility combine ainsi durabilité technique et intégration paysagère, répondant aux exigences esthétiques et fonctionnelles des mairies."
     },
     {
-      "question": "En quels matériaux est fabriqué le Cerceau ?",
-      "answer": "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009 ; panneau et cadre : PEHD 18 mm ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-114."
+      "question": "Cet obstacle est-il difficile pour les chiens ?",
+      "answer": "Le saut dans un cerceau demande un peu plus de technique qu'une haie simple, car le chien doit viser. Cependant, la taille de l'ouverture est standardisée pour faciliter le passage. C'est un obstacle de niveau intermédiaire qui enrichit l'expérience sportive au sein de votre parc canin municipal."
     },
     {
-      "question": "Comment se compare-t-il au pneu de compétition ?",
-      "answer": "Le règlement d'agility de la FCI (en vigueur depuis le 1er juillet 2025) place le centre du pneu à 55 cm pour les catégories S et M, 70 cm pour la catégorie I et 80 cm pour la catégorie L. Le Cerceau Agility Line se règle sur ces trois mêmes valeurs : 55, 70 et 80 cm."
-    },
-    {
-      "question": "Où trouver le plan coté du Cerceau ?",
-      "answer": "La fiche technique PDF de la référence FC-114, téléchargeable sur cette page, donne le plan coté, les vues et les matériaux de l'équipement. Elle sert à préparer l'implantation avec les services techniques de la collectivité."
+      "question": "L'entretien est-il plus lourd que pour du métal ?",
+      "answer": "Le PEHD ne demande aucun entretien. Le bois peut griser avec le temps, ce qui est un processus naturel n'altérant pas sa solidité. Si vous souhaitez conserver la teinte d'origine, une simple application de lasure tous les quelques années suffit à maintenir l'éclat de votre parcours sportif canin."
     }
   ],
-  "technicalSheet": "/fiches/FC-114.pdf",
+  "technicalSheet": "/fiches/AG30.pdf",
   "specs": [
     {
-      "label": "Dimensions hors sol",
-      "value": "1 026 × 260 mm"
+      "label": "Emprise au sol",
+      "value": "1 444 × 96 mm"
     },
     {
-      "label": "Hauteur hors sol",
-      "value": "1 314 mm"
+      "label": "Hauteur",
+      "value": "1 820 mm"
     },
     {
-      "label": "Réglage en hauteur",
-      "value": "55 / 70 / 80 cm"
+      "label": "Matériaux",
+      "value": "Mélèze, PEHD, aluminium, acier inoxydable"
     },
     {
-      "label": "Structure",
-      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
+      "label": "Finition",
+      "value": "Thermolaquage"
     },
     {
-      "label": "Panneau et cadre",
-      "value": "PEHD 18 mm"
+      "label": "Nombre de massifs",
+      "value": "2"
     },
     {
-      "label": "Visserie",
-      "value": "Inox 304 anti-vol"
+      "label": "Massifs béton",
+      "value": "500 × 500 mm"
     }
   ]
 }

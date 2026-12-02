@@ -1,0 +1,83 @@
+{
+  "name": "3 Cercles Agility Sport",
+  "gamme": "Agility Sport",
+  "category": "saut",
+  "seoTitle": "3 Cercles Agility Sport : parcours agility chien | Woof!",
+  "description": "3 Cercles Agility Sport de Woof! : trois cercles de saut en PEHD bleu à décor jaune sur 2 300 mm, 1 125 mm de haut. Parc agility chien, prix sur devis.",
+  "longDescription": "Les 3 Cercles Agility Sport de Woof! sont trois cercles côte à côte que le chien franchit en saut, l'un après l'autre ou au choix. Ils s'alignent sur 2 300 mm pour 1 125 mm de haut. Les cercles en PEHD de 18 mm, bleus à décor jaune, sont tenus par une structure en acier Q235 protégée par cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
+  "image": "/assets/products/FC-115.webp",
+  "imageAlt": "3 Cercles Agility Sport de Woof!, structure vert sapin, vue de trois quarts",
+  "imageFace": "/assets/products/FC-115-face.webp",
+  "features": [
+    "Saut à travers trois cercles",
+    "Longueur hors sol de 2 300 mm",
+    "Hauteur hors sol de 1 125 mm",
+    "Cercles en PEHD de 18 mm",
+    "Visserie inox 304 anti-vol"
+  ],
+  "ref": "FC-115",
+  "prixHT": null,
+  "utilisation": [
+    "Placez le chien face au premier cercle, avec un peu d'élan.",
+    "Lancez-le à travers le cercle d'un mot ou d'un geste.",
+    "Enchaînez vers le cercle suivant en courant à côté de lui.",
+    "Récompensez-le après le dernier cercle."
+  ],
+  "astuce": "Gardez un seul cercle au début, puis enchaînez les trois.",
+  "arguments": [
+    "Trois cercles alignés pour enchaîner plusieurs sauts sur un seul module.",
+    "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
+    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
+    "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
+    "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
+  ],
+  "faq": [
+    {
+      "question": "Pourquoi les 3 Cercles sont-ils en bleu et jaune ?",
+      "answer": "Le chien a une vision dichromatique : il distingue surtout les bleus et les jaunes, et différencie mal les verts, les orangés et les rouges (Neitz, Geist et Jacobs, Visual Neuroscience, 1989). La gamme Agility Sport utilise donc le bleu et le jaune pour que l'équipement se détache bien pour le chien."
+    },
+    {
+      "question": "Les 3 Cercles conviennent-ils à tous les chiens ?",
+      "answer": "Oui, si le maître adapte l'exercice à la taille, à l'âge et à la forme de son chien : au pas, sans vitesse, en laisse au début si besoin. Le chien choisit son cercle et le franchit au pas les premières fois."
+    },
+    {
+      "question": "Comment s'installent les 3 Cercles Agility Sport ?",
+      "answer": "Les 3 Cercles se fixent au sol par scellement direct dans des massifs en béton, selon le plan coté de la fiche technique PDF. Les services techniques peuvent préparer la pose ; l'installation est possible sur devis."
+    },
+    {
+      "question": "Quel entretien demandent les 3 Cercles ?",
+      "answer": "Un contrôle régulier suffit : visserie inox 304 complète et sans jeu, surfaces balayées, éclats de peinture sur l'acier repris avant que la rouille ne s'installe."
+    },
+    {
+      "question": "Quel est le délai de fabrication des 3 Cercles ?",
+      "answer": "Comptez 3 à 4 semaines de fabrication en coloris standard pour les 3 Cercles. Le transport et l'installation sont chiffrés à part, sur devis."
+    },
+    {
+      "question": "Quel est le prix des 3 Cercles Agility Sport ?",
+      "answer": "Les 3 Cercles sont vendus sur devis gratuit, transport et installation en option. Ajoutez-les à votre sélection depuis cette page, puis demandez un devis pour l'ensemble du parc."
+    }
+  ],
+  "technicalSheet": "/fiches/FC-115.pdf",
+  "specs": [
+    {
+      "label": "Dimensions hors sol",
+      "value": "2 300 × 142 mm"
+    },
+    {
+      "label": "Hauteur hors sol",
+      "value": "1 125 mm"
+    },
+    {
+      "label": "Structure",
+      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
+    },
+    {
+      "label": "Cercles",
+      "value": "PEHD 18 mm"
+    },
+    {
+      "label": "Visserie",
+      "value": "Inox 304 anti-vol"
+    }
+  ]
+}

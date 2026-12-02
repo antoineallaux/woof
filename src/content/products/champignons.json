@@ -2,82 +2,60 @@
   "name": "Champignons - Parcours Agility Chien",
   "slug": "champignons",
   "category": "agility",
-  "description": "Champignons agility Woof! Agility Line : 4 plots en PEHD de 225, 325, 425 et 525 mm de haut, sur 2 750 mm de long.",
-  "longDescription": "Les Champignons sont quatre plots de hauteurs croissantes que le chien franchit de l'un à l'autre : 225, 325, 425 et 525 mm. Alignés sur 2 750 mm, ils forment un escalier à franchir en marche ou en petits sauts. Les marches sont en PEHD, sur une structure en acier Q235 protégée par cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
-  "image": "/assets/products/FC-109.webp",
-  "imageAlt": "Champignons de la gamme Woof! Agility Line, vue de trois quarts",
-  "imageFace": "/assets/products/FC-109-face.webp",
+  "description": "Champignons agility pour parc canin. Agrès ludique en acier et PEHD qui développe l'équilibre et la proprioception des chiens de façon amusante.",
+  "longDescription": "Champignon est un obstacle d'agilité dynamique composé de cinq plateformes alignées et espacées. Ce module invite le chien à effectuer une série de bonds rythmés en ligne droite. Idéal pour les parcs canins sportifs, il développe la détente et la précision des sauts dans un environnement sécurisé et ludique.",
+  "image": "/assets/products/AG11.webp",
+  "imageAlt": "Champignons - Parcours Agility Chien",
   "features": [
-    "Passage d'un plot à l'autre",
-    "Quatre hauteurs : 225, 325, 425 et 525 mm",
-    "Emprise de 2 750 × 575 mm",
-    "Marches en PEHD",
-    "Visserie inox 304 anti-vol"
+    "Acier galvanisé",
+    "Garantie 5 ans",
+    "Installation possible sur devis"
   ],
-  "ref": "FC-109",
-  "gamme": "Agility Line",
-  "prixHT": null,
-  "utilisation": [
-    "Amenez le chien au pied du plot le plus bas.",
-    "Invitez-le à monter sur le premier plot, puis à passer au suivant.",
-    "Avancez à côté de lui jusqu'au plot le plus haut.",
-    "Faites-le redescendre calmement et récompensez-le au sol."
-  ],
-  "astuce": "Gardez une main près du chien au début pour l'aider à viser le plot suivant.",
-  "arguments": [
-    "Quatre hauteurs croissantes pour une progression visible d'un plot à l'autre.",
-    "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
-    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
-    "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
-    "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
-  ],
+  "gamme": "Agility Loisir",
+  "ref": "AG11",
   "faq": [
     {
-      "question": "À quoi servent les Champignons ?",
-      "answer": "Ils font travailler l'équilibre et la proprioception : le chien passe d'un plot à l'autre, de 225 à 525 mm de haut. Ils se pratiquent au pas, ce qui en fait un module accessible dans un parcours canin."
+      "question": "En quoi consiste l'exercice du Champignon sur un parcours canin ?",
+      "answer": "L'exercice demande au chien de sauter de plateforme en plateforme sans toucher le sol. Contrairement à un simple saut, cet enchaînement de cinq bonds sollicite l'endurance, la coordination et l'évaluation des distances. C'est un défi physique stimulant pour les chiens actifs fréquentant votre aire d'ébats canine municipale."
     },
     {
-      "question": "Quelles sont les dimensions des Champignons ?",
-      "answer": "Selon la fiche technique FC-109 : dimensions hors sol : 2 750 × 575 mm ; hauteur hors sol : 525 mm ; hauteurs des plots : 225 / 325 / 425 / 525 mm. Toutes les cotes figurent sur le plan de la fiche technique PDF."
+      "question": "Quelle est la différence entre le Champignon et le Triple Stand ?",
+      "answer": "Le Champignon comporte cinq plateformes au lieu de trois, et elles sont généralement plus écartées. Cela crée un parcours de saut en ligne droite plus long et plus intense. C'est un obstacle de niveau intermédiaire qui complète parfaitement les modules d'initiation dans un grand parcours canin collectivité."
     },
     {
-      "question": "En quels matériaux est fabriqués les Champignons ?",
-      "answer": "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009 ; marches : PEHD ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-109."
+      "question": "Ce module est-il conçu pour durer en extérieur ?",
+      "answer": "Oui, la structure est fabriquée en acier galvanisé thermolaqué, garantissant une résistance totale à la corrosion et aux intempéries. Les plateformes sont conçues pour supporter les chocs répétés. C'est un investissement pérenne pour les mairies, ne nécessitant pas de remplacement fréquent contrairement aux équipements en bois."
     },
     {
-      "question": "Pourquoi les Champignons sont-ils bleu et jaune ?",
-      "answer": "Le chien a une vision dichromatique : il distingue surtout les bleus et les jaunes, et différencie mal les verts, les orangés et les rouges (Neitz, Geist et Jacobs, Visual Neuroscience, 1989). La gamme Agility Line utilise donc le bleu et le jaune pour que l'équipement se détache bien pour le chien."
-    },
-    {
-      "question": "Où trouver le plan coté des Champignons ?",
-      "answer": "La fiche technique PDF de la référence FC-109, téléchargeable sur cette page, donne le plan coté, les vues et les matériaux de l'équipement. Elle sert à préparer l'implantation avec les services techniques de la collectivité."
+      "question": "Quels chiens peuvent utiliser cet obstacle de saut ?",
+      "answer": "En raison de l'écartement entre les plateformes, le Champignon s'adresse plutôt aux chiens de taille moyenne à grande (Border Collie, Berger, Labrador). Les petits chiens peuvent l'utiliser comme slalom au sol ou sauter sur les plateformes les plus basses si la configuration le permet dans votre parc public."
     }
   ],
-  "technicalSheet": "/fiches/FC-109.pdf",
+  "technicalSheet": "/fiches/AG11.pdf",
   "specs": [
     {
-      "label": "Dimensions hors sol",
-      "value": "2 750 × 575 mm"
+      "label": "Emprise au sol",
+      "value": "3 900 × 392 mm"
     },
     {
-      "label": "Hauteur hors sol",
-      "value": "525 mm"
+      "label": "Hauteur",
+      "value": "383 mm"
     },
     {
-      "label": "Hauteurs des plots",
-      "value": "225 / 325 / 425 / 525 mm"
+      "label": "Matériaux",
+      "value": "Acier galvanisé, PEHD, aluminium, acier inoxydable"
     },
     {
-      "label": "Structure",
-      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
+      "label": "Finition",
+      "value": "Thermolaquage"
     },
     {
-      "label": "Marches",
-      "value": "PEHD"
+      "label": "Nombre de massifs",
+      "value": "5"
     },
     {
-      "label": "Visserie",
-      "value": "Inox 304 anti-vol"
+      "label": "Massifs béton",
+      "value": "500 × 500 mm"
     }
   ]
 }

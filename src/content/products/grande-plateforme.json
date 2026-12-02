@@ -1,83 +1,61 @@
 {
   "name": "Grande Plateforme - Parcours Agility Chien",
   "slug": "grande-plateforme",
-  "category": "plateforme",
-  "description": "Grande Plateforme agility Woof! Agility Line : table de pause de 516 mm de haut, plateau en contreplaqué marine et époxy antidérapant.",
-  "longDescription": "La Grande Plateforme est la version haute de la table de pause d'agility : le chien y monte et y marque l'arrêt, à 516 mm du sol. Son plateau de 1 082 × 920 mm, en contreplaqué marine de 18 mm revêtu d'époxy antidérapant, repose sur une structure en acier Q235 protégée par cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
-  "image": "/assets/products/FC-102.webp",
-  "imageAlt": "Grande Plateforme de la gamme Woof! Agility Line, vue de trois quarts",
-  "imageFace": "/assets/products/FC-102-face.webp",
+  "category": "saut",
+  "description": "Grande Plateforme agility en acier pour collectivités. Robuste et antidérapante, elle permet aux chiens de travailler arrêt et concentration.",
+  "longDescription": "La Grande Plateforme de dressage est un élément central pour tout parcours canin agility destiné aux grands chiens. Plus large et robuste, elle permet de travailler le statique et la concentration des grands gabarits. Sa structure en acier galvanisé garantit une durabilité exceptionnelle pour les équipements de parcs publics et campings.",
+  "image": "/assets/products/AG07.webp",
+  "imageAlt": "Grande Plateforme - Parcours Agility Chien",
   "features": [
-    "Arrêt et position du chien sur une table haute",
-    "Plateau de 1 082 × 920 mm",
-    "Hauteur hors sol de 516 mm",
-    "Revêtement époxy antidérapant",
-    "Visserie inox 304 anti-vol"
+    "Acier galvanisé thermolaqué",
+    "Garantie 5 ans",
+    "Installation possible sur devis"
   ],
-  "ref": "FC-102",
-  "gamme": "Agility Line",
-  "prixHT": null,
-  "utilisation": [
-    "Amenez le chien face à la plateforme, avec un peu d'élan.",
-    "Invitez-le à monter d'un geste et d'un mot toujours identiques.",
-    "Demandez un assis ou un couché de quelques secondes sur le plateau.",
-    "Libérez-le par un mot de fin et laissez-le redescendre calmement."
-  ],
-  "astuce": "Gardez la Petite Plateforme pour les débuts et passez à la grande quand la montée est acquise.",
-  "arguments": [
-    "Surfaces de passage en contreplaqué marine de 18 mm, revêtues d'époxy antidérapant.",
-    "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
-    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
-    "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
-    "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
-  ],
+  "gamme": "Agility Loisir",
+  "ref": "AG07",
   "faq": [
     {
-      "question": "À quoi sert la Grande Plateforme ?",
-      "answer": "Elle sert de table de pause dans un parcours d'agility : le chien y monte, s'y arrête et attend le signal de départ. Avec 516 mm de hauteur hors sol, elle complète la Petite Plateforme, haute de 300 mm, pour varier la difficulté."
+      "question": "Cet équipement agility est-il résistant pour un usage intensif en collectivité ?",
+      "answer": "Conçue en acier galvanisé thermolaqué, la Grande Plateforme de dressage est fabriquée pour résister à l'usage intensif des parcs publics ouverts 24h/24. Elle ne craint ni les griffures répétées, ni les intempéries, ni l'urine. C'est un investissement pérenne pour les collectivités cherchant du mobilier urbain canin sans entretien."
     },
     {
-      "question": "Quelles sont les dimensions de la Grande Plateforme ?",
-      "answer": "Selon la fiche technique FC-102 : dimensions hors sol : 1 082 × 920 mm ; hauteur hors sol : 516 mm. Toutes les cotes figurent sur le plan de la fiche technique PDF."
+      "question": "Le revêtement est-il adapté pour éviter les glissades sous la pluie ?",
+      "answer": "Oui, la sécurité est notre priorité absolue. Le plateau de la Grande Plateforme de dressage est recouvert d'un matériau antidérapant haute performance. Cela assure une adhérence parfaite pour les coussinets du chien, même par temps de pluie, évitant tout risque de chute accidentelle sur le parcours sportif canin."
     },
     {
-      "question": "En quels matériaux est fabriquée la Grande Plateforme ?",
-      "answer": "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009 ; plateau : contreplaqué marine 18 mm ; revêtement : époxy antidérapant ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-102."
+      "question": "Peut-on utiliser ce module pour le toilettage en extérieur ?",
+      "answer": "Absolument. De nombreux propriétaires utilisent la Grande Plateforme de dressage comme table de toilettage d'appoint pour brosser leur chien après une session de jeu dans la boue. Sa hauteur permet au maître de s'occuper de son animal sans se baisser, ajoutant une fonctionnalité pratique à votre espace canin."
     },
     {
-      "question": "Pourquoi la Grande Plateforme est-elle bleu et jaune ?",
-      "answer": "Le chien a une vision dichromatique : il distingue surtout les bleus et les jaunes, et différencie mal les verts, les orangés et les rouges (Neitz, Geist et Jacobs, Visual Neuroscience, 1989). La gamme Agility Line utilise donc le bleu et le jaune pour que l'équipement se détache bien pour le chien."
-    },
-    {
-      "question": "Où trouver le plan coté de la Grande Plateforme ?",
-      "answer": "La fiche technique PDF de la référence FC-102, téléchargeable sur cette page, donne le plan coté, les vues et les matériaux de l'équipement. Elle sert à préparer l'implantation avec les services techniques de la collectivité."
+      "question": "Peut-on personnaliser la couleur de la structure métallique ?",
+      "answer": "En tant que fabricant, nous proposons la personnalisation des coloris de la Grande Plateforme de dressage. Vous pouvez choisir une teinte qui s'intègre à l'environnement paysager de votre commune ou qui respecte le code couleur de votre camping, pour un aménagement harmonieux, esthétique et unique."
     }
   ],
-  "technicalSheet": "/fiches/FC-102.pdf",
+  "technicalSheet": "/fiches/AG07.pdf",
   "specs": [
     {
-      "label": "Dimensions hors sol",
-      "value": "1 082 × 920 mm"
+      "label": "Emprise au sol",
+      "value": "1 076 × 916 mm"
     },
     {
-      "label": "Hauteur hors sol",
-      "value": "516 mm"
+      "label": "Hauteur",
+      "value": "715 mm"
     },
     {
-      "label": "Structure",
-      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
+      "label": "Matériaux",
+      "value": "Acier galvanisé, PEHD, aluminium, acier inoxydable"
     },
     {
-      "label": "Plateau",
-      "value": "Contreplaqué marine 18 mm"
+      "label": "Finition",
+      "value": "Thermolaquage"
     },
     {
-      "label": "Revêtement",
-      "value": "Époxy antidérapant"
+      "label": "Nombre de massifs",
+      "value": "4"
     },
     {
-      "label": "Visserie",
-      "value": "Inox 304 anti-vol"
+      "label": "Massifs béton",
+      "value": "400 × 400 mm"
     }
   ]
 }

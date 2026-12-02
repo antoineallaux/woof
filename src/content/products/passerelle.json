@@ -2,86 +2,60 @@
   "name": "Passerelle - Parcours Agility Chien",
   "slug": "passerelle",
   "category": "contact",
-  "description": "Passerelle agility basse Woof! Agility Line : planche haute à 703 mm, 300 mm de large, rampes à lattes antidérapantes PEHD de 10 mm.",
-  "longDescription": "La Passerelle est une passerelle d'agility basse : une rampe de montée, une planche haute et une rampe de descente, sur 5 310 mm de long. La planche haute passe à 703 mm du sol, ce qui en fait une passerelle d'initiation. Les planches de 300 mm de large, en contreplaqué marine de 18 mm revêtu d'époxy antidérapant, portent des lattes en PEHD de 10 mm.",
-  "image": "/assets/products/FC-106.webp",
-  "imageAlt": "Passerelle de la gamme Woof! Agility Line, vue de trois quarts",
-  "imageFace": "/assets/products/FC-106-face.webp",
+  "description": "Passerelle agility en acier pour collectivités. Robuste et sécurisée, elle développe la confiance et la motricité du chien en extérieur.",
+  "longDescription": "La Passerelle est l'obstacle roi du parcours canin agility. Composée d'une montée, d'un plat et d'une descente, elle demande au chien concentration et équilibre. Sa structure en acier galvanisé et son revêtement antidérapant en font un équipement sécurisé et durable, idéal pour les parcs publics et les clubs canins.",
+  "image": "/assets/products/AG05.webp",
+  "imageAlt": "Passerelle - Parcours Agility Chien",
   "features": [
-    "Équilibre sur une planche de 300 mm de large",
-    "Longueur hors sol de 5 310 mm",
-    "Planche haute à 703 mm du sol",
-    "Lattes antidérapantes en PEHD de 10 mm",
-    "Bas de rampes en jaune"
+    "Surface antidérapante",
+    "Acier galvanisé thermolaqué",
+    "Garantie 5 ans"
   ],
-  "ref": "FC-106",
-  "gamme": "Agility Line",
-  "prixHT": null,
-  "utilisation": [
-    "Placez le chien dans l'axe de la rampe de montée, en laisse.",
-    "Accompagnez-le au pas en restant à côté de lui.",
-    "Laissez-le traverser la planche haute à son rythme.",
-    "Arrêtez-le en bas de la rampe de descente, sur la zone jaune."
-  ],
-  "astuce": "Gardez une friandise à hauteur de truffe pour guider le chien au centre de la planche.",
-  "arguments": [
-    "Planches en contreplaqué marine de 18 mm revêtues d'époxy antidérapant, avec lattes en PEHD de 10 mm.",
-    "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
-    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
-    "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
-    "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
-  ],
+  "gamme": "Agility Loisir",
+  "ref": "AG05",
   "faq": [
     {
-      "question": "À quoi sert la Passerelle ?",
-      "answer": "Elle fait travailler l'équilibre à faible hauteur : le chien monte une rampe, avance sur une planche de 300 mm de large à 703 mm du sol puis redescend. Elle prépare au passage de la Grande Passerelle, dont la planche haute est à 1 318 mm."
+      "question": "En quoi consiste l'exercice de la passerelle agility ?",
+      "answer": "Le chien doit emprunter la rampe de montée, traverser la partie horizontale en hauteur sans se précipiter, puis redescendre jusqu'au sol. C'est un exercice complet qui sollicite la proprioception et l'obéissance, parfait pour canaliser l'énergie des animaux dans votre aire d'ébats canine."
     },
     {
-      "question": "Quelles sont les dimensions de la Passerelle ?",
-      "answer": "Selon la fiche technique FC-106 : dimensions hors sol : 5 310 × 300 mm ; hauteur hors sol : 703 mm. Toutes les cotes figurent sur le plan de la fiche technique PDF."
+      "question": "Le revêtement est-il sûr pour les coussinets ?",
+      "answer": "La sécurité est notre priorité. Toute la surface de marche est recouverte d'un granulé de caoutchouc ou d'une texture antidérapante haute performance. Cela garantit une adhérence maximale pour le chien, même en cas de pluie ou d'humidité matinale sur le parcours sportif canin."
     },
     {
-      "question": "En quels matériaux est fabriquée la Passerelle ?",
-      "answer": "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009 ; planches : contreplaqué marine 18 mm ; revêtement : époxy antidérapant ; lattes antidérapantes : PEHD 10 mm ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-106."
+      "question": "La passerelle bouge-t-elle quand un gros chien passe dessus ?",
+      "answer": "Absolument pas. Conçue pour les collectivités, cette structure est massive et doit être scellée au sol (béton). Elle ne vibre pas et ne oscille pas, même lors du passage rapide d'un chien de grand gabarit, assurant une expérience rassurante pour l'animal et son propriétaire."
     },
     {
-      "question": "Pourquoi la Passerelle est-elle bleu et jaune ?",
-      "answer": "Le chien a une vision dichromatique : il distingue surtout les bleus et les jaunes, et différencie mal les verts, les orangés et les rouges (Neitz, Geist et Jacobs, Visual Neuroscience, 1989). La gamme Agility Line utilise donc le bleu et le jaune pour que l'équipement se détache bien pour le chien."
-    },
-    {
-      "question": "Où trouver le plan coté de la Passerelle ?",
-      "answer": "La fiche technique PDF de la référence FC-106, téléchargeable sur cette page, donne le plan coté, les vues et les matériaux de l'équipement. Elle sert à préparer l'implantation avec les services techniques de la collectivité."
+      "question": "Peut-on adapter les couleurs de l'obstacle ?",
+      "answer": "Oui, en tant que fabricant pour les collectivités, nous pouvons personnaliser les coloris de la structure métallique et des zones de contact. Cela vous permet d'harmoniser votre parcours agility avec l'identité visuelle de votre ville ou la charte graphique de votre camping."
     }
   ],
-  "technicalSheet": "/fiches/FC-106.pdf",
+  "technicalSheet": "/fiches/AG05-A.pdf",
   "specs": [
     {
-      "label": "Dimensions hors sol",
-      "value": "5 310 × 300 mm"
+      "label": "Emprise au sol",
+      "value": "5 923 × 964 mm"
     },
     {
-      "label": "Hauteur hors sol",
-      "value": "703 mm"
+      "label": "Hauteur",
+      "value": "964 mm"
     },
     {
-      "label": "Structure",
-      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
+      "label": "Matériaux",
+      "value": "Acier galvanisé, aluminium, acier inoxydable"
     },
     {
-      "label": "Planches",
-      "value": "Contreplaqué marine 18 mm"
+      "label": "Finition",
+      "value": "Thermolaquage"
     },
     {
-      "label": "Revêtement",
-      "value": "Époxy antidérapant"
+      "label": "Nombre de massifs",
+      "value": "8"
     },
     {
-      "label": "Lattes antidérapantes",
-      "value": "PEHD 10 mm"
-    },
-    {
-      "label": "Visserie",
-      "value": "Inox 304 anti-vol"
+      "label": "Massifs béton",
+      "value": "400 × 400 mm"
     }
   ]
 }

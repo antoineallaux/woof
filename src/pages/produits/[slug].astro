@@ -10,19 +10,25 @@ export async function getStaticPaths() {
 
 const { product } = Astro.props;
 const slug = product.id;
-const { name, category, description, longDescription, image, imageAlt, features, ref, technicalSheet, specs, gamme, imageFace, utilisation, astuce, arguments: argumentsChoix, prixHT } = product.data;
+const { name, category, description, longDescription, image, imageAlt, features, ref, technicalSheet, specs, gamme, imageFace, utilisation, astuce, arguments: argumentsChoix, prixHT, seoTitle } = product.data;
+// Deux gammes (D-20261202-18) : Agility Sport (références FC, faits des fiches FC) et Agility Loisir (produits AG, gabarit commun)
+const sport = gamme === 'Agility Sport';
 
 // Lot 020 : fiche au niveau Herkules, sans prix (délai exact demandé par Antoine, D-20261123-23)
 const DELAI = '3 à 4 semaines en coloris standard, 12 à 15 en coloris spécial';
 const spec = (label: string) => specs.find((s) => s.label === label)?.value;
-// Gamme Agility Line : seulement les faits de la fiche technique FC (ni garantie, ni délai, ni prix non validé)
-const caracteristiques = gamme ? specs : [
+// Agility Sport : faits de la fiche technique FC et délai donné par Antoine, sans garantie ni prix
+const caracteristiques = sport ? [
+  ...specs,
+  { label: 'Délai de fabrication', value: '3 à 4 semaines en coloris standard' },
+  { label: 'Prix, transport et pose', value: 'Sur devis' },
+] : [
   ...specs,
   { label: 'Garantie', value: '5 ans' },
   { label: 'Délai de fabrication', value: DELAI },
   { label: 'Transport et pose', value: 'En plus, sur devis' },
 ];
-const faq = gamme ? product.data.faq : [
+const faq = sport ? product.data.faq : [
   ...product.data.faq,
   ...(spec('Emprise au sol') ? [{
     question: 'Quelles sont les dimensions de cet équipement ?',
@@ -38,6 +44,16 @@ const related = allProducts
   .filter(p => p.id !== slug && (!gamme || p.data.gamme === gamme))
   .sort(() => 0.5 - Math.random())
   .slice(0, 4);
+
+// Liens croisés entre gammes : même nom de vente, sauf la haie réglable (AG17 Barre de Saut 5 Niveaux)
+const pagesGamme: Record<string, { href: string; texte: string }> = {
+  'Agility Sport': { href: '/agility/#agility-sport', texte: 'Woof! Agility Sport : agrès aux dimensions comparées au règlement FCI, fiche technique PDF' },
+  'Agility Loisir': { href: '/jeux-pour-chien-exterieur/', texte: 'Woof! Agility Loisir : jeux pour chien en extérieur, formes ludiques et parcours prêts à installer' },
+};
+const autreGamme = gamme === 'Agility Sport' ? 'Agility Loisir' : gamme === 'Agility Loisir' ? 'Agility Sport' : undefined;
+const equivalents: Record<string, string> = { 'barre-saut': 'haie-de-saut-reglable-agility', 'haie-de-saut-reglable-agility': 'barre-saut' };
+const idEquivalent = equivalents[slug] ?? (sport ? slug.replace(/-agility$/, '') : `${slug}-agility`);
+const equivalent = autreGamme && allProducts.find((p) => p.id === idEquivalent && p.data.gamme === autreGamme);
 
 // Category label display
 const categoryLabels: Record<string, string> = {
@@ -65,7 +81,7 @@ const productSchema = {
   "image": `${siteUrl}${image}`,
   "brand": { "@type": "Brand", "name": "Woof!" },
   "manufacturer": { "@type": "Organization", "name": "Herkules Fitness" },
-  ...(gamme
+  ...(sport
     ? { "material": specs.filter((s) => !/dimensions|hauteur|réglage|nombre/i.test(s.label)).map((s) => s.value).join(', ') }
     : (spec('Matériaux') || materials.length > 0) && { "material": spec('Matériaux') ?? materials.join(', ') }),
   "audience": { "@type": "Audience", "audienceType": "Collectivités, mairies, bailleurs, entreprises" },
@@ -107,7 +123,7 @@ const faqSchema = faq.length > 0 ? {
 const schemas = [productSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : [])];
 ---
 
-<Layout title={`${name} | Woof!`} description={description} ogImage={image} schema={schemas}>
+<Layout title={seoTitle ?? `${name} | Woof!`} description={description} ogImage={image} schema={schemas}>
   <!-- Breadcrumb -->
   <nav class="max-w-6xl mx-auto px-4 pt-28 pb-4 text-sm text-muted font-body" aria-label="Fil d'Ariane">
     <ol class="flex items-center gap-2">
@@ -192,6 +208,13 @@ const schemas = [productSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : 
             </a>
           </div>
         </div>
+
+        {gamme && autreGamme && (
+          <div class="text-sm text-muted font-body flex flex-col gap-1" data-gammes>
+            <p>Gamme <a href={pagesGamme[gamme].href} class="text-primary font-semibold underline">{pagesGamme[gamme].texte}</a>.</p>
+            <p>Autre gamme : <a href={pagesGamme[autreGamme].href} class="text-primary font-semibold underline">{pagesGamme[autreGamme].texte}</a>{equivalent && <>, dont <a href={`/produits/${equivalent.id}/`} class="text-primary font-semibold underline">{equivalent.data.name.split(' - ')[0]}</a></>}.</p>
+          </div>
+        )}
       </div>
     </div>
   </section>
@@ -221,14 +244,14 @@ const schemas = [productSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : 
     </table>
     {technicalSheet && (
       <p class="text-center text-sm text-muted mt-4">
-        {gamme ? 'Plan coté et vues' : 'Plan coté et massifs'} : <a href={technicalSheet} target="_blank" rel="noopener noreferrer" class="text-primary font-semibold underline">télécharger la fiche technique (PDF)</a>
+        {sport ? 'Plan coté et vues' : 'Plan coté et massifs'} : <a href={technicalSheet} target="_blank" rel="noopener noreferrer" class="text-primary font-semibold underline">télécharger la fiche technique (PDF)</a>
       </p>
     )}
   </section>
 
   {argumentsChoix.length > 0 && (
     <section class="max-w-3xl mx-auto px-4 pt-16">
-      <h2 class="font-display font-extrabold text-3xl text-text text-center mb-8">Pourquoi choisir ce modèle Agility Line ?</h2>
+      <h2 class="font-display font-extrabold text-3xl text-text text-center mb-8">Pourquoi choisir ce modèle {gamme} ?</h2>
       <ul class="flex flex-col gap-3">
         {argumentsChoix.map((a) => (
           <li class="flex gap-3 text-muted font-body text-sm leading-relaxed">

@@ -1,0 +1,87 @@
+{
+  "name": "Haie de Saut Réglable Agility Sport",
+  "gamme": "Agility Sport",
+  "category": "saut",
+  "seoTitle": "Haie de Saut Réglable Agility Sport | parcours agility chien",
+  "description": "Haie de Saut Réglable Agility Sport de Woof! : barre à 30, 40, 50 ou 60 cm, une hauteur par catégorie FCI. Matériel agility professionnel, prix sur devis.",
+  "longDescription": "La Haie de Saut Réglable Agility Sport de Woof! est une haie d'agility dont la barre se place sur quatre hauteurs : 300, 400, 500 et 600 mm. Les montants portent des panneaux en PEHD de 18 mm, sur une structure en acier Q235 protégée par cataphorèse et peinture poudre, coloris vert sapin RAL 6009, fixée par une visserie inox 304 anti-vol.",
+  "image": "/assets/products/FC-107.webp",
+  "imageAlt": "Haie de Saut Réglable Agility Sport de Woof!, structure vert sapin, vue de trois quarts",
+  "imageFace": "/assets/products/FC-107-face.webp",
+  "features": [
+    "Saut d'une barre réglable",
+    "Quatre hauteurs : 300, 400, 500 et 600 mm",
+    "Emprise de 1 474 × 232 mm",
+    "Panneaux en PEHD de 18 mm",
+    "Visserie inox 304 anti-vol"
+  ],
+  "ref": "FC-107",
+  "prixHT": null,
+  "utilisation": [
+    "Réglez la barre à la hauteur la plus basse pour commencer.",
+    "Placez le chien face à la haie, avec quelques pas d'élan.",
+    "Lancez-le d'un mot ou d'un geste et accompagnez le saut.",
+    "Montez la barre d'un cran seulement quand le saut est franchi sans hésiter."
+  ],
+  "astuce": "Gardez la hauteur de 300 mm pour les petits chiens et les débutants.",
+  "arguments": [
+    "Quatre hauteurs de barre pour adapter le saut à chaque chien.",
+    "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
+    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
+    "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
+    "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
+  ],
+  "faq": [
+    {
+      "question": "Comment se comparent ses hauteurs à celles de la compétition ?",
+      "answer": "Le règlement d'agility de la FCI (en vigueur depuis le 1er juillet 2025) fixe la haie à 25 à 30 cm pour les petits chiens (S), 35 à 40 cm (M), 45 à 50 cm (I) et 55 à 60 cm (L). Les quatre hauteurs de la Haie de Saut Réglable, 30, 40, 50 et 60 cm, tombent chacune dans une de ces plages."
+    },
+    {
+      "question": "La Haie de Saut Réglable convient-elle à tous les chiens ?",
+      "answer": "Oui, si le maître adapte l'exercice à la taille, à l'âge et à la forme de son chien : au pas, sans vitesse, en laisse au début si besoin. La barre se règle à 30, 40, 50 ou 60 cm selon la taille du chien."
+    },
+    {
+      "question": "Comment s'installe la Haie de Saut Réglable Agility Sport ?",
+      "answer": "La Haie de Saut Réglable se fixe au sol par scellement direct dans des massifs en béton, selon le plan coté de la fiche technique PDF. Les services techniques peuvent préparer la pose ; l'installation est possible sur devis."
+    },
+    {
+      "question": "Quel entretien demande la Haie de Saut Réglable ?",
+      "answer": "Un contrôle régulier suffit : visserie inox 304 complète et sans jeu, surfaces balayées, éclats de peinture sur l'acier repris avant que la rouille ne s'installe."
+    },
+    {
+      "question": "Quel est le délai de fabrication de la Haie de Saut Réglable ?",
+      "answer": "Comptez 3 à 4 semaines de fabrication en coloris standard pour la Haie de Saut Réglable. Le transport et l'installation sont chiffrés à part, sur devis."
+    },
+    {
+      "question": "Quel est le prix de la Haie de Saut Réglable Agility Sport ?",
+      "answer": "La Haie de Saut Réglable est vendue sur devis gratuit, transport et installation en option. Ajoutez-la à votre sélection depuis cette page, puis demandez un devis pour l'ensemble du parc."
+    }
+  ],
+  "technicalSheet": "/fiches/FC-107.pdf",
+  "specs": [
+    {
+      "label": "Dimensions hors sol",
+      "value": "1 474 × 232 mm"
+    },
+    {
+      "label": "Hauteur hors sol",
+      "value": "703 mm"
+    },
+    {
+      "label": "Hauteurs de saut",
+      "value": "300 / 400 / 500 / 600 mm"
+    },
+    {
+      "label": "Structure",
+      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
+    },
+    {
+      "label": "Panneaux",
+      "value": "PEHD 18 mm"
+    },
+    {
+      "label": "Visserie",
+      "value": "Inox 304 anti-vol"
+    }
+  ]
+}

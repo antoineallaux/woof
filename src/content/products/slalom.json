@@ -1,83 +1,61 @@
 {
   "name": "Slalom - Parcours Agility Chien",
   "slug": "slalom",
-  "category": "agility",
-  "description": "Slalom agility Woof! Agility Line : 12 piquets en ligne de 830 mm de haut, en tube d'acier de 76 mm, sur 7 226 mm de long.",
-  "longDescription": "Le Slalom est une ligne de 12 piquets que le chien franchit en zigzag. Les piquets en tube d'acier de 76 mm de diamètre dépassent de 830 mm du sol, sur une longueur totale de 7 226 mm. Ils alternent le bleu et le jaune. La structure en acier Q235 est protégée par cataphorèse et peinture poudre.",
-  "image": "/assets/products/FC-108.webp",
-  "imageAlt": "Slalom de la gamme Woof! Agility Line, vue de trois quarts",
-  "imageFace": "/assets/products/FC-108-face.webp",
+  "category": "saut",
+  "description": "Slalom agility en acier pour parc canin. Piquets robustes pour travailler la souplesse et le rythme. L'équipement essentiel des parcours collectifs.",
+  "longDescription": "Le Slalom est l'exercice technique par excellence pour tout parcours canin agility. Composé de 6 poteaux alignés, il invite le chien à onduler rapidement entre les barres. Robuste et sécurisé, cet équipement en acier galvanisé est conçu pour résister à l'usage intensif des parcs publics et campings.",
+  "image": "/assets/products/AG16A.webp",
+  "imageAlt": "Slalom - Parcours Agility Chien",
   "features": [
-    "Zigzag entre 12 piquets",
-    "Longueur hors sol de 7 226 mm",
-    "Piquets de 830 mm de haut",
-    "Tube d'acier de 76 mm de diamètre",
-    "Piquets alternés bleu et jaune"
+    "Acier galvanisé thermolaqué",
+    "Garantie 5 ans",
+    "Installation possible sur devis"
   ],
-  "ref": "FC-108",
-  "gamme": "Agility Line",
-  "prixHT": null,
-  "utilisation": [
-    "Placez le chien à l'entrée du slalom, le premier piquet à sa gauche.",
-    "Guidez-le au pas entre les piquets, une friandise à hauteur de truffe.",
-    "Gardez la même allure jusqu'au dernier piquet.",
-    "Récompensez-le à la sortie, puis recommencez dans le même sens."
-  ],
-  "astuce": "Gardez des passages lents tant que le chien n'enchaîne pas les 12 piquets seul.",
-  "arguments": [
-    "12 piquets en ligne, alternés bleu et jaune, pour lire le passage d'un coup d'œil.",
-    "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
-    "Structure en acier Q235 protégée par cataphorèse puis peinture poudre.",
-    "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
-    "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
-  ],
+  "gamme": "Agility Loisir",
+  "ref": "AG16/A",
   "faq": [
     {
-      "question": "À quoi sert le Slalom ?",
-      "answer": "Il fait travailler la coordination et la souplesse : le chien passe en zigzag entre 12 piquets alignés. C'est l'un des obstacles les plus techniques d'un parcours d'agility, à pratiquer d'abord au pas."
+      "question": "Est-ce un obstacle difficile pour les chiens débutants ?",
+      "answer": "Le slalom parcours canin est un obstacle technique qui demande un apprentissage. Cependant, avec seulement 6 poteaux, cette version pour parc public reste accessible pour l'initiation. C'est un excellent défi ludique qui fidélise les usagers, les incitant à revenir s'entraîner régulièrement dans votre aire canine."
     },
     {
-      "question": "Quelles sont les dimensions du Slalom ?",
-      "answer": "Selon la fiche technique FC-108 : dimensions hors sol : 7 226 × 76 mm ; hauteur hors sol : 830 mm ; nombre de piquets : 12. Toutes les cotes figurent sur le plan de la fiche technique PDF."
+      "question": "Quel est le matériau des poteaux de slalom ?",
+      "answer": "Nous utilisons de l'acier galvanisé thermolaqué pour la structure. Cela garantit une résistance totale à la corrosion et à l'urine canine. Contrairement aux poteaux en PVC qui peuvent casser et devenir coupants avec le temps, notre slalom parc pour chien est un investissement durable et anti-vandalisme."
     },
     {
-      "question": "En quels matériaux est fabriqué le Slalom ?",
-      "answer": "Structure en acier Q235 protégée par cataphorèse puis peinture poudre ; piquets : tube d’acier Ø 76 mm ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-108."
+      "question": "Les poteaux présentent-ils un risque si le chien les percute ?",
+      "answer": "La sécurité est notre priorité pour l'agility collectivités. Les poteaux sont lisses et de diamètre adapté pour ne pas blesser l'animal. Ils sont solidement fixés pour résister aux chocs, mais conçus pour ne pas traumatiser le chien lors de son passage rapide en zigzag à travers l'obstacle."
     },
     {
-      "question": "Comment se compare-t-il au slalom de compétition ?",
-      "answer": "Le règlement d'agility de la FCI (en vigueur depuis le 1er juillet 2025) prévoit 12 piquets de 100 à 120 cm de haut. Le Slalom Agility Line compte aussi 12 piquets, plus bas : 830 mm hors sol."
-    },
-    {
-      "question": "Où trouver le plan coté du Slalom ?",
-      "answer": "La fiche technique PDF de la référence FC-108, téléchargeable sur cette page, donne le plan coté, les vues et les matériaux de l'équipement. Elle sert à préparer l'implantation avec les services techniques de la collectivité."
+      "question": "À quoi sert le slalom pour l'éducation du chien ?",
+      "answer": "Cet obstacle agility développe la souplesse latérale et l'obéissance. Le chien doit suivre les indications du maître sans sauter de porte. C'est l'exercice roi pour renforcer la complicité et la connexion maître-chien au sein de votre espace canin public ou de votre terrain de camping."
     }
   ],
-  "technicalSheet": "/fiches/FC-108.pdf",
+  "technicalSheet": "/fiches/AG16-A.pdf",
   "specs": [
     {
-      "label": "Dimensions hors sol",
-      "value": "7 226 × 76 mm"
+      "label": "Emprise au sol",
+      "value": "3 062 × 60 mm"
     },
     {
-      "label": "Hauteur hors sol",
-      "value": "830 mm"
+      "label": "Hauteur",
+      "value": "820 mm"
     },
     {
-      "label": "Nombre de piquets",
-      "value": "12"
+      "label": "Matériaux",
+      "value": "Acier galvanisé, PEHD, aluminium, acier inoxydable"
     },
     {
-      "label": "Structure",
-      "value": "Acier Q235, cataphorèse et peinture poudre"
+      "label": "Finition",
+      "value": "Thermolaquage"
     },
     {
-      "label": "Piquets",
-      "value": "Tube d’acier Ø 76 mm"
+      "label": "Nombre de massifs",
+      "value": "6"
     },
     {
-      "label": "Visserie",
-      "value": "Inox 304 anti-vol"
+      "label": "Massifs béton",
+      "value": "400 × 400 mm"
     }
   ]
 }

@@ -1,0 +1,91 @@
+{
+  "name": "Grande Palissade Agility Sport",
+  "gamme": "Agility Sport",
+  "category": "contact",
+  "seoTitle": "Grande Palissade Agility Sport | parcours agility chien",
+  "description": "Grande Palissade Agility Sport de Woof! : sommet à 1 594 mm, rampes à lattes antidérapantes, proche du règlement FCI. Matériel agility professionnel.",
+  "longDescription": "La Grande Palissade Agility Sport de Woof! est la version haute de la palissade en A : le chien monte une rampe, passe le sommet à 1 594 mm du sol et redescend par l'autre. Larges de 1 000 mm, ses panneaux en contreplaqué marine de 18 mm sont revêtus d'époxy antidérapant et équipés de lattes antidérapantes en PEHD. Les bas de rampe sont jaunes, le reste bleu.",
+  "image": "/assets/products/FC-104.webp",
+  "imageAlt": "Grande Palissade Agility Sport de Woof!, structure vert sapin, vue de trois quarts",
+  "imageFace": "/assets/products/FC-104-face.webp",
+  "features": [
+    "Montée et descente sur une palissade en A haute",
+    "Sommet à 1 594 mm du sol",
+    "Rampes de 1 000 mm de large",
+    "Lattes antidérapantes en PEHD",
+    "Zones de bas de rampe en jaune"
+  ],
+  "ref": "FC-104",
+  "prixHT": null,
+  "utilisation": [
+    "Placez le chien dans l'axe de la rampe de montée, avec un peu d'élan.",
+    "Accompagnez-le pendant la montée en restant à sa hauteur.",
+    "Laissez-le passer le sommet puis descendre sans sauter.",
+    "Arrêtez-le en bas de rampe, sur la zone jaune, avant de le récompenser."
+  ],
+  "astuce": "Gardez la Petite Palissade pour les débuts et réservez la grande aux chiens à l'aise sur la montée.",
+  "arguments": [
+    "Rampes en contreplaqué marine de 18 mm revêtues d'époxy antidérapant, avec lattes en PEHD.",
+    "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
+    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
+    "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
+    "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
+  ],
+  "faq": [
+    {
+      "question": "Comment se compare-t-elle à la palissade de compétition ?",
+      "answer": "Le règlement d'agility de la FCI (en vigueur depuis le 1er juillet 2025) place le sommet de la palissade à 170 cm et demande des rampes d'au moins 90 cm de large. La Grande Palissade a un sommet à 1 594 mm, soit environ 11 cm plus bas, et des rampes de 1 000 mm de large."
+    },
+    {
+      "question": "La Grande Palissade convient-elle à tous les chiens ?",
+      "answer": "Oui, si le maître adapte l'exercice à la taille, à l'âge et à la forme de son chien : au pas, sans vitesse, en laisse au début si besoin. Les chiens débutants commencent sur la Petite Palissade, à 988 mm."
+    },
+    {
+      "question": "Comment s'installe la Grande Palissade Agility Sport ?",
+      "answer": "La Grande Palissade se fixe au sol par scellement direct dans des massifs en béton, selon le plan coté de la fiche technique PDF. Les services techniques peuvent préparer la pose ; l'installation est possible sur devis."
+    },
+    {
+      "question": "Quel entretien demande la Grande Palissade ?",
+      "answer": "Un contrôle régulier suffit : visserie inox 304 complète et sans jeu, surfaces balayées, éclats de peinture sur l'acier repris avant que la rouille ne s'installe."
+    },
+    {
+      "question": "Quel est le délai de fabrication de la Grande Palissade ?",
+      "answer": "Comptez 3 à 4 semaines de fabrication en coloris standard pour la Grande Palissade. Le transport et l'installation sont chiffrés à part, sur devis."
+    },
+    {
+      "question": "Quel est le prix de la Grande Palissade Agility Sport ?",
+      "answer": "La Grande Palissade est vendue sur devis gratuit, transport et installation en option. Ajoutez-la à votre sélection depuis cette page, puis demandez un devis pour l'ensemble du parc."
+    }
+  ],
+  "technicalSheet": "/fiches/FC-104.pdf",
+  "specs": [
+    {
+      "label": "Dimensions hors sol",
+      "value": "4 380 × 1 000 mm"
+    },
+    {
+      "label": "Hauteur hors sol",
+      "value": "1 594 mm"
+    },
+    {
+      "label": "Structure",
+      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
+    },
+    {
+      "label": "Panneaux",
+      "value": "Contreplaqué marine 18 mm"
+    },
+    {
+      "label": "Revêtement",
+      "value": "Époxy antidérapant"
+    },
+    {
+      "label": "Lattes antidérapantes",
+      "value": "PEHD"
+    },
+    {
+      "label": "Visserie",
+      "value": "Inox 304 anti-vol"
+    }
+  ]
+}

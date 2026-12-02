@@ -1,0 +1,87 @@
+{
+  "name": "Cerceau Agility Sport",
+  "gamme": "Agility Sport",
+  "category": "saut",
+  "seoTitle": "Cerceau Agility Sport | matériel agility professionnel",
+  "description": "Cerceau Agility Sport de Woof! : saut à travers un panneau réglable à 55, 70 ou 80 cm, en PEHD bleu à décor jaune. Parcours agility chien, prix sur devis.",
+  "longDescription": "Le Cerceau Agility Sport de Woof! est un saut à travers un panneau percé, réglable en hauteur sur trois positions : 55, 70 et 80 cm. Le panneau et son cadre sont en PEHD de 18 mm, bleus à décor jaune. L'ensemble mesure 1 026 × 260 mm au sol pour 1 314 mm de haut, sur une structure en acier Q235 protégée par cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
+  "image": "/assets/products/FC-114.webp",
+  "imageAlt": "Cerceau Agility Sport de Woof!, structure vert sapin, vue de trois quarts",
+  "imageFace": "/assets/products/FC-114-face.webp",
+  "features": [
+    "Saut à travers une ouverture",
+    "Réglage en hauteur : 55, 70 ou 80 cm",
+    "Emprise de 1 026 × 260 mm",
+    "Hauteur hors sol de 1 314 mm",
+    "Panneau et cadre en PEHD de 18 mm"
+  ],
+  "ref": "FC-114",
+  "prixHT": null,
+  "utilisation": [
+    "Réglez le panneau sur la position la plus basse.",
+    "Placez le chien face à l'ouverture, avec quelques pas d'élan.",
+    "Lancez-le d'un mot et accompagnez le saut.",
+    "Récompensez-le après la réception, puis montez d'un cran si besoin."
+  ],
+  "astuce": "Gardez la position à 55 cm tant que le chien hésite devant l'ouverture.",
+  "arguments": [
+    "Trois réglages en hauteur pour adapter le saut à la taille du chien.",
+    "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
+    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
+    "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
+    "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
+  ],
+  "faq": [
+    {
+      "question": "Comment se compare-t-il au pneu de compétition ?",
+      "answer": "Le règlement d'agility de la FCI (en vigueur depuis le 1er juillet 2025) place le centre du pneu à 55 cm pour les catégories S et M, 70 cm pour la catégorie I et 80 cm pour la catégorie L. Le Cerceau Agility Sport se règle sur ces trois mêmes valeurs : 55, 70 et 80 cm."
+    },
+    {
+      "question": "Le Cerceau convient-il à tous les chiens ?",
+      "answer": "Oui, si le maître adapte l'exercice à la taille, à l'âge et à la forme de son chien : au pas, sans vitesse, en laisse au début si besoin. Le panneau se règle à 55, 70 ou 80 cm selon la taille du chien."
+    },
+    {
+      "question": "Comment s'installe le Cerceau Agility Sport ?",
+      "answer": "Le Cerceau se fixe au sol par scellement direct dans des massifs en béton, selon le plan coté de la fiche technique PDF. Les services techniques peuvent préparer la pose ; l'installation est possible sur devis."
+    },
+    {
+      "question": "Quel entretien demande le Cerceau ?",
+      "answer": "Un contrôle régulier suffit : visserie inox 304 complète et sans jeu, surfaces balayées, éclats de peinture sur l'acier repris avant que la rouille ne s'installe."
+    },
+    {
+      "question": "Quel est le délai de fabrication du Cerceau ?",
+      "answer": "Comptez 3 à 4 semaines de fabrication en coloris standard pour le Cerceau. Le transport et l'installation sont chiffrés à part, sur devis."
+    },
+    {
+      "question": "Quel est le prix du Cerceau Agility Sport ?",
+      "answer": "Le Cerceau est vendu sur devis gratuit, transport et installation en option. Ajoutez-le à votre sélection depuis cette page, puis demandez un devis pour l'ensemble du parc."
+    }
+  ],
+  "technicalSheet": "/fiches/FC-114.pdf",
+  "specs": [
+    {
+      "label": "Dimensions hors sol",
+      "value": "1 026 × 260 mm"
+    },
+    {
+      "label": "Hauteur hors sol",
+      "value": "1 314 mm"
+    },
+    {
+      "label": "Réglage en hauteur",
+      "value": "55 / 70 / 80 cm"
+    },
+    {
+      "label": "Structure",
+      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
+    },
+    {
+      "label": "Panneau et cadre",
+      "value": "PEHD 18 mm"
+    },
+    {
+      "label": "Visserie",
+      "value": "Inox 304 anti-vol"
+    }
+  ]
+}

@@ -1,91 +1,62 @@
 {
-  "name": "Grande Balance - Parcours Agility Chien",
+  "name": "Grande Balance",
   "slug": "grande-balance",
   "category": "contact",
-  "description": "Grande Balance agility Woof! Agility Line : bascule de 3 720 mm, planche à 686 mm du sol, époxy antidérapant, paliers inox 304.",
-  "longDescription": "La Grande Balance est la version longue de la bascule d'agility : la planche de 3 720 mm bascule quand le chien avance dessus. À l'horizontale, elle est à 686 mm du sol. En contreplaqué marine de 18 mm revêtu d'époxy antidérapant, elle pivote sur des roulements en inox 304 et s'arrête sur des butées en caoutchouc de 60 mm.",
-  "image": "/assets/products/FC-111.webp",
-  "imageAlt": "Grande Balance de la gamme Woof! Agility Line, vue de trois quarts",
-  "imageFace": "/assets/products/FC-111-face.webp",
+  "description": "Planche basculante professionnelle pour parcours d'agility canin en collectivité.",
+  "longDescription": "La Grande Balance Woof! est conçue pour les parcours d'agility professionnels en espace public. Sa structure en acier galvanisé thermolaqué résiste aux intempéries et au vandalisme. Les zones de contact colorées guident naturellement le chien.",
+  "image": "/assets/AG04.webp",
+  "imageAlt": "Grande Balance pour parcours agility chien - Woof!",
   "features": [
-    "Bascule d'une planche longue",
-    "Planche de 3 720 mm de long",
-    "Hauteur de 686 mm à l'horizontale",
-    "Butées en caoutchouc de 60 mm",
-    "Paliers à roulements inox 304"
+    "Acier galvanisé thermolaqué",
+    "Surface antidérapante",
+    "Garantie 5 ans",
+    "Hauteur réglable"
   ],
-  "ref": "FC-111",
-  "gamme": "Agility Line",
-  "prixHT": null,
-  "utilisation": [
-    "Placez le chien au bas de la planche, dans son axe.",
-    "Faites-le avancer au pas en restant à côté de lui.",
-    "Ralentissez avant le point de bascule et accompagnez la descente.",
-    "Arrêtez-le en bout de planche, sur la zone jaune, puis récompensez-le."
-  ],
-  "astuce": "Gardez la Petite Balance pour les débuts et passez à la grande quand la bascule ne surprend plus le chien.",
-  "arguments": [
-    "Planche en contreplaqué marine de 18 mm revêtue d'époxy antidérapant, sans lattes.",
-    "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
-    "Bascule sur roulements en inox 304, arrêtée par des butées en caoutchouc de 60 mm.",
-    "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
-    "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
-  ],
+  "gamme": "Agility Loisir",
+  "ref": "AG04",
   "faq": [
     {
-      "question": "À quoi sert la Grande Balance ?",
-      "answer": "Elle apprend au chien à gérer un sol qui bascule sur une planche longue de 3 720 mm. Elle prend le relais de la Petite Balance, plus courte, quand le chien accepte le mouvement de la planche."
+      "question": "Le basculement est-il dangereux pour le chien ?",
+      "answer": "Non, le mécanisme est conçu pour un basculement fluide et progressif. Des butées en caoutchouc amortissent la fin de course pour éviter un choc violent qui pourrait effrayer l'animal ou provoquer des blessures, garantissant une pratique sereine sur le terrain d'agility."
     },
     {
-      "question": "Quelles sont les dimensions de la Grande Balance ?",
-      "answer": "Selon la fiche technique FC-111 : dimensions hors sol : 3 720 × 537 mm ; hauteur hors sol : 686 mm. Toutes les cotes figurent sur le plan de la fiche technique PDF."
+      "question": "La Grande Balance supporte-t-elle les grands chiens ?",
+      "answer": "Oui, la Grande Balance est conçue pour supporter des chiens de toutes tailles. Sa structure renforcée en acier galvanisé garantit stabilité et durabilité dans les parcs canins à forte fréquentation."
     },
     {
-      "question": "En quels matériaux est fabriquée la Grande Balance ?",
-      "answer": "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009 ; planche : contreplaqué marine 18 mm ; revêtement : époxy antidérapant ; butées : caoutchouc Ø 60 mm ; paliers : roulements inox 304 ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-111."
+      "question": "Quel est l'intérêt pédagogique de la balance ?",
+      "answer": "C'est un excellent exercice de confiance et de maîtrise de soi. Le chien doit apprendre à avancer doucement jusqu'au point de bascule et attendre que la planche touche le sol, renforçant ainsi le lien d'écoute avec son maître au sein de l'aire d'ébats."
     },
     {
-      "question": "Comment se compare-t-elle à la balance de compétition ?",
-      "answer": "Le règlement d'agility de la FCI (en vigueur depuis le 1er juillet 2025) demande une planche de 360 à 380 cm, à 60 cm du sol au pivot, sans lattes antidérapantes. La planche de la Grande Balance mesure 3 720 mm, dans cette plage ; elle est à 686 mm du sol à l'horizontale et sans lattes."
-    },
-    {
-      "question": "Où trouver le plan coté de la Grande Balance ?",
-      "answer": "La fiche technique PDF de la référence FC-111, téléchargeable sur cette page, donne le plan coté, les vues et les matériaux de l'équipement. Elle sert à préparer l'implantation avec les services techniques de la collectivité."
+      "question": "Quelle surface de sécurité faut-il prévoir ?",
+      "answer": "Compte tenu du mouvement de la planche et de l'envergure du module, il est nécessaire de prévoir une zone de dégagement libre d'obstacles tout autour de la Grande Balance. Cela permet au chien de descendre en toute sécurité et aux maîtres de circuler sans risque."
     }
   ],
-  "technicalSheet": "/fiches/FC-111.pdf",
+  "technicalSheet": "/fiches/AG04.pdf",
   "specs": [
     {
-      "label": "Dimensions hors sol",
-      "value": "3 720 × 537 mm"
+      "label": "Emprise au sol",
+      "value": "2 994 × 594 mm"
     },
     {
-      "label": "Hauteur hors sol",
-      "value": "686 mm"
+      "label": "Hauteur",
+      "value": "782 mm"
     },
     {
-      "label": "Structure",
-      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
+      "label": "Matériaux",
+      "value": "Acier galvanisé, PEHD, aluminium, acier inoxydable"
     },
     {
-      "label": "Planche",
-      "value": "Contreplaqué marine 18 mm"
+      "label": "Finition",
+      "value": "Thermolaquage"
     },
     {
-      "label": "Revêtement",
-      "value": "Époxy antidérapant"
+      "label": "Nombre de massifs",
+      "value": "2"
     },
     {
-      "label": "Butées",
-      "value": "Caoutchouc Ø 60 mm"
-    },
-    {
-      "label": "Paliers",
-      "value": "Roulements inox 304"
-    },
-    {
-      "label": "Visserie",
-      "value": "Inox 304 anti-vol"
+      "label": "Massifs béton",
+      "value": "400 × 400 mm"
     }
   ]
 }

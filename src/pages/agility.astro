@@ -21,17 +21,17 @@ const packs = await Promise.all(
   packDetails.map(async (d) => ({ ...d, product: (await getEntry('products', d.slug))! })),
 );
 
-// Gamme Woof! Agility Line (D-20261201-28) : cotes des fiches FC, règlement d'agility FCI en vigueur au 1er juillet 2025
-const gammeAgilityLine = allProducts
-  .filter((p) => p.data.gamme === 'Agility Line')
+// Gamme Woof! Agility Sport (D-20261202-18) : cotes des fiches FC, règlement d'agility FCI en vigueur au 1er juillet 2025
+const gammeAgilitySport = allProducts
+  .filter((p) => p.data.gamme === 'Agility Sport')
   .sort((a, b) => a.data.ref.localeCompare(b.data.ref, 'fr', { numeric: true }));
 const comparaisonFci = [
-  { obstacle: 'Palissade', fci: 'sommet à 170 cm, rampes d\'au moins 90 cm de large', woof: 'Grande Palissade : sommet à 1 594 mm, rampes de 1 000 mm', slug: 'grande-palissade' },
-  { obstacle: 'Passerelle', fci: '120 à 130 cm de haut, planches de 30 cm', woof: 'Grande Passerelle : 1 318 mm, planches de 300 mm', slug: 'grande-passerelle' },
-  { obstacle: 'Balance', fci: 'planche de 360 à 380 cm, 60 cm au pivot', woof: 'Grande Balance : planche de 3 720 mm, 686 mm à l\'horizontale', slug: 'grande-balance' },
-  { obstacle: 'Haie', fci: 'S 25-30, M 35-40, I 45-50, L 55-60 cm', woof: 'Haie de Saut Réglable : 30, 40, 50 et 60 cm', slug: 'barre-saut' },
-  { obstacle: 'Pneu', fci: 'centre à 55 (S, M), 70 (I) ou 80 cm (L)', woof: 'Cerceau : réglage à 55, 70 ou 80 cm', slug: 'cerceau' },
-  { obstacle: 'Slalom', fci: '12 piquets de 100 à 120 cm', woof: 'Slalom : 12 piquets de 830 mm', slug: 'slalom' },
+  { obstacle: 'Palissade', fci: 'sommet à 170 cm, rampes d\'au moins 90 cm de large', woof: 'Grande Palissade : sommet à 1 594 mm, rampes de 1 000 mm', slug: 'grande-palissade-agility' },
+  { obstacle: 'Passerelle', fci: '120 à 130 cm de haut, planches de 30 cm', woof: 'Grande Passerelle : 1 318 mm, planches de 300 mm', slug: 'grande-passerelle-agility' },
+  { obstacle: 'Balance', fci: 'planche de 360 à 380 cm, 60 cm au pivot', woof: 'Grande Balance : planche de 3 720 mm, 686 mm à l\'horizontale', slug: 'grande-balance-agility' },
+  { obstacle: 'Haie', fci: 'S 25-30, M 35-40, I 45-50, L 55-60 cm', woof: 'Haie de Saut Réglable : 30, 40, 50 et 60 cm', slug: 'haie-de-saut-reglable-agility' },
+  { obstacle: 'Pneu', fci: 'centre à 55 (S, M), 70 (I) ou 80 cm (L)', woof: 'Cerceau : réglage à 55, 70 ou 80 cm', slug: 'cerceau-agility' },
+  { obstacle: 'Slalom', fci: '12 piquets de 100 à 120 cm', woof: 'Slalom : 12 piquets de 830 mm', slug: 'slalom-agility' },
 ];
 
 const photos = [
@@ -231,6 +231,9 @@ const communeCards = [
         <p class="text-muted text-base max-w-2xl mx-auto">
           Plusieurs agrès réunis en une seule structure en acier galvanisé : la solution la plus simple pour un premier projet.
         </p>
+        <p class="text-muted text-sm max-w-2xl mx-auto mt-2">
+          Les Dog Park font partie de la gamme <a href="/jeux-pour-chien-exterieur/" class="text-primary font-semibold underline">Agility Loisir</a>, avec les jeux pour chien à l'unité.
+        </p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -269,21 +272,24 @@ const communeCards = [
     </div>
   </section>
 
-  <!-- ===== GAMME WOOF! AGILITY LINE ===== -->
-  <section id="agility-line" class="py-20 bg-bg" data-gamme="Agility Line">
+  <!-- ===== GAMME WOOF! AGILITY SPORT ===== -->
+  <section id="agility-sport" class="py-20 bg-bg" data-gamme="Agility Sport">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-12">
         <Badge class="mb-4">Nouvelle gamme</Badge>
         <h2 class="font-display font-extrabold text-3xl md:text-4xl text-text leading-tight mb-4">
-          Woof! Agility Line : 19 agrès en bleu et jaune sur structure vert sapin
+          Woof! Agility Sport : 19 agrès de parcours agility chien professionnel
         </h2>
         <p class="text-muted text-base max-w-3xl mx-auto">
-          Le chien a une vision dichromatique : il distingue surtout les bleus et les jaunes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989). La gamme Agility Line utilise ces deux couleurs, avec les bas de rampe en jaune. Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009, contreplaqué marine à revêtement époxy antidérapant ou PEHD de 18 mm, visserie inox 304 anti-vol. Chaque référence a sa fiche technique PDF.
+          Le chien a une vision dichromatique : il distingue surtout les bleus et les jaunes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989). La gamme Agility Sport utilise ces deux couleurs, avec les bas de rampe en jaune, sur une structure vert sapin. Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009, contreplaqué marine à revêtement époxy antidérapant ou PEHD de 18 mm, visserie inox 304 anti-vol. Chaque référence a sa fiche technique PDF ; prix sur devis.
+        </p>
+        <p class="text-muted text-sm max-w-3xl mx-auto mt-4">
+          Pour des jeux plus ludiques, aux formes d'os, de pattes ou de triangles, et les parcours Dog Park prêts à installer, voir la gamme <a href="/jeux-pour-chien-exterieur/" class="text-primary font-semibold underline">Woof! Agility Loisir, jeux pour chien en extérieur</a>.
         </p>
       </div>
 
       <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 mb-14">
-        {gammeAgilityLine.map((product) => (
+        {gammeAgilitySport.map((product) => (
           <a href={`/produits/${product.id}/`} class="group bg-white rounded-2xl border border-primary-light overflow-hidden hover:shadow-lg transition-shadow no-underline">
             <div class="aspect-[4/3] overflow-hidden bg-surface">
               <img src={product.data.image} alt={product.data.imageAlt} width="1600" height="1200" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-300" loading="lazy" />
@@ -298,7 +304,7 @@ const communeCards = [
 
       <h3 class="font-display font-bold text-2xl text-text text-center mb-3">Des dimensions proches de l'agility de compétition</h3>
       <p class="text-muted text-sm text-center max-w-3xl mx-auto mb-6">
-        Comparaison avec le règlement d'agility de la FCI (Fédération cynologique internationale), en vigueur depuis le 1er juillet 2025. Les agrès Agility Line sont conçus pour un parc canin en accès libre, pas pour les concours.
+        Comparaison avec le règlement d'agility de la FCI (Fédération cynologique internationale), en vigueur depuis le 1er juillet 2025. Les agrès Agility Sport sont conçus pour un parc canin en accès libre, pas pour les concours.
       </p>
       <div class="overflow-x-auto max-w-4xl mx-auto">
         <table class="w-full text-sm bg-white border border-primary-light rounded-xl overflow-hidden">
@@ -306,7 +312,7 @@ const communeCards = [
             <tr class="bg-surface text-left">
               <th scope="col" class="px-4 py-3 font-semibold text-text">Obstacle</th>
               <th scope="col" class="px-4 py-3 font-semibold text-text">Règlement FCI</th>
-              <th scope="col" class="px-4 py-3 font-semibold text-text">Woof! Agility Line</th>
+              <th scope="col" class="px-4 py-3 font-semibold text-text">Woof! Agility Sport</th>
             </tr>
           </thead>
           <tbody>
@@ -321,7 +327,7 @@ const communeCards = [
         </table>
       </div>
       <p class="text-center text-sm mt-6">
-        <a href="/blog/agility-line-dimensions-comparees-au-reglement-fci/" class="text-primary font-semibold underline">Le détail obstacle par obstacle</a>
+        <a href="/blog/agility-sport-dimensions-comparees-au-reglement-fci/" class="text-primary font-semibold underline">Le détail obstacle par obstacle</a>
       </p>
     </div>
   </section>

@@ -2,78 +2,60 @@
   "name": "Tunnel Maison - Parcours Agility Chien",
   "slug": "tunnel-maison",
   "category": "tunnel",
-  "description": "Tunnel Maison agility Woof! Agility Line : tunnel entre deux façades en forme de niche en PEHD de 18 mm, 1 256 mm de haut.",
-  "longDescription": "Le Tunnel Maison est un tunnel d'agility tendu entre deux façades en forme de niche, que le chien traverse. Les façades sont en PEHD de 18 mm, bleues à décor jaune. L'ensemble occupe 1 544 × 1 102 mm au sol pour 1 256 mm de haut, sur une structure en acier Q235 protégée par cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
-  "image": "/assets/products/FC-113.webp",
-  "imageAlt": "Tunnel Maison de la gamme Woof! Agility Line, vue de trois quarts",
-  "imageFace": "/assets/products/FC-113-face.webp",
+  "description": "Tube Maison agility en PEHD et acier. Tunnel ludique qui développe l'exploration et la confiance des chiens. Idéal pour parcs canins et collectivités.",
+  "longDescription": "Le Tunnel maison est un obstacle ludique incontournable pour votre parcours canin agility. Doté de façades en forme de petite maison à chaque extrémité, il transforme l'exercice du tunnel en jeu amusant. Robuste et sécurisé, il est conçu pour résister aux intempéries dans les parcs publics et campings.",
+  "image": "/assets/products/AG25.webp",
+  "imageAlt": "Tunnel Maison - Parcours Agility Chien",
   "features": [
-    "Traversée d'un tunnel entre deux façades",
-    "Façades en forme de niche",
-    "Emprise de 1 544 × 1 102 mm",
-    "Hauteur hors sol de 1 256 mm",
-    "Façades en PEHD de 18 mm"
+    "Acier galvanisé",
+    "Tissu résistant aux UV",
+    "Garantie 5 ans"
   ],
-  "ref": "FC-113",
-  "gamme": "Agility Line",
-  "prixHT": null,
-  "utilisation": [
-    "Placez le chien face à l'entrée du tunnel.",
-    "Montrez-lui l'autre extrémité en vous y plaçant, accroupi.",
-    "Appelez-le pour qu'il traverse jusqu'à vous.",
-    "Récompensez-le à la sortie, puis inversez le sens."
-  ],
-  "astuce": "Gardez le premier passage très court en vous montrant à la sortie.",
-  "arguments": [
-    "Façades en forme de niche, faciles à repérer pour le chien et pour le maître.",
-    "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
-    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
-    "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
-    "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
-  ],
+  "gamme": "Agility Loisir",
+  "ref": "AG25",
   "faq": [
     {
-      "question": "À quoi sert le Tunnel Maison ?",
-      "answer": "Il apprend au chien à traverser un passage couvert avec confiance : il entre par une façade en forme de niche et ressort par l'autre. Le Tunnel Maison XL propose la même idée en version longue."
+      "question": "Pourquoi choisir un tunnel maison pour un parc canin ?",
+      "answer": "Ce design original rend le parcours canin collectivité plus attractif et moins austère qu'un tunnel de compétition standard. L'aspect petite maison rassure les chiens débutants et plaît beaucoup aux familles, créant une ambiance conviviale et ludique au sein de votre aire d'ébats municipale."
     },
     {
-      "question": "Quelles sont les dimensions du Tunnel Maison ?",
-      "answer": "Selon la fiche technique FC-113 : dimensions hors sol : 1 544 × 1 102 mm ; hauteur hors sol : 1 256 mm. Toutes les cotes figurent sur le plan de la fiche technique PDF."
+      "question": "Quels matériaux composent ce tunnel pour parcours canin ?",
+      "answer": "Les façades sont en PEHD (Polyéthylène Haute Densité), un matériau imputrescible et résistant aux UV. Le corps du tunnel est en matériau souple ou rigide renforcé. Cet assemblage garantit une durabilité maximale pour cet obstacle agility installé en permanence dans les espaces verts publics."
     },
     {
-      "question": "En quels matériaux est fabriqué le Tunnel Maison ?",
-      "answer": "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009 ; façades : PEHD 18 mm ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-113."
+      "question": "Ce tunnel est-il adapté aux grands chiens ?",
+      "answer": "Oui, le diamètre du tube est standardisé (60 cm) pour laisser passer confortablement les chiens de taille moyenne et grande. Les façades du Tunnel maison sont découpées pour ne pas entraver l'entrée ou la sortie, assurant une fluidité parfaite sur votre terrain d'agility public."
     },
     {
-      "question": "Pourquoi le Tunnel Maison est-il bleu et jaune ?",
-      "answer": "Le chien a une vision dichromatique : il distingue surtout les bleus et les jaunes, et différencie mal les verts, les orangés et les rouges (Neitz, Geist et Jacobs, Visual Neuroscience, 1989). La gamme Agility Line utilise donc le bleu et le jaune pour que l'équipement se détache bien pour le chien."
-    },
-    {
-      "question": "Où trouver le plan coté du Tunnel Maison ?",
-      "answer": "La fiche technique PDF de la référence FC-113, téléchargeable sur cette page, donne le plan coté, les vues et les matériaux de l'équipement. Elle sert à préparer l'implantation avec les services techniques de la collectivité."
+      "question": "Comment installer ce tunnel maison au sol ?",
+      "answer": "Pour garantir la stabilité face au vent et aux passages répétés, les façades doivent être scellées sur des plots en béton. Une fixation rigide est indispensable pour que le Tunnel maison reste en place et sécurisé, répondant aux exigences des aménagements de parcs canins collectivités."
     }
   ],
-  "technicalSheet": "/fiches/FC-113.pdf",
+  "technicalSheet": "/fiches/AG25.pdf",
   "specs": [
     {
-      "label": "Dimensions hors sol",
-      "value": "1 544 × 1 102 mm"
+      "label": "Emprise au sol",
+      "value": "1 200 × 1 145 mm"
     },
     {
-      "label": "Hauteur hors sol",
-      "value": "1 256 mm"
+      "label": "Hauteur",
+      "value": "1 260 mm"
     },
     {
-      "label": "Structure",
-      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
+      "label": "Matériaux",
+      "value": "Acier galvanisé, PEHD, aluminium, acier inoxydable"
     },
     {
-      "label": "Façades",
-      "value": "PEHD 18 mm"
+      "label": "Finition",
+      "value": "Thermolaquage"
     },
     {
-      "label": "Visserie",
-      "value": "Inox 304 anti-vol"
+      "label": "Nombre de massifs",
+      "value": "4"
+    },
+    {
+      "label": "Massifs béton",
+      "value": "400 × 400 mm"
     }
   ]
 }

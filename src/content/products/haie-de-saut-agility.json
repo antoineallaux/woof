@@ -1,0 +1,83 @@
+{
+  "name": "Haie de Saut Agility Sport",
+  "gamme": "Agility Sport",
+  "category": "saut",
+  "seoTitle": "Haie de Saut Agility Sport : parcours agility chien | Woof!",
+  "description": "Haie de Saut Agility Sport de Woof! : haie à planche fixe de 1 362 mm, 554 mm hors sol, en PEHD bleu et jaune. Parcours agility chien professionnel, sur devis.",
+  "longDescription": "La Haie de Saut Agility Sport de Woof! est une haie d'agility à planche fixe : le chien la franchit d'un saut. Large de 1 362 mm et haute de 554 mm hors sol, elle porte une planche en PEHD de 18 mm aux couleurs de la gamme. Les deux poteaux en acier Q235 sont protégés par cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
+  "image": "/assets/products/FC-112.webp",
+  "imageAlt": "Haie de Saut Agility Sport de Woof!, structure vert sapin, vue de trois quarts",
+  "imageFace": "/assets/products/FC-112-face.webp",
+  "features": [
+    "Saut d'une planche fixe",
+    "Largeur hors sol de 1 362 mm",
+    "Hauteur hors sol de 554 mm",
+    "Planche en PEHD de 18 mm",
+    "Visserie inox 304 anti-vol"
+  ],
+  "ref": "FC-112",
+  "prixHT": null,
+  "utilisation": [
+    "Placez le chien face à la haie, avec quelques pas d'élan.",
+    "Lancez-le d'un mot ou d'un geste toujours identique.",
+    "Accompagnez le saut en courant à côté de la haie.",
+    "Récompensez-le juste après la réception."
+  ],
+  "astuce": "Gardez la Haie de Saut Réglable pour les chiens qui ont besoin d'une barre plus basse.",
+  "arguments": [
+    "Planche pleine en PEHD de 18 mm, bien visible pour le chien.",
+    "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
+    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
+    "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
+    "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
+  ],
+  "faq": [
+    {
+      "question": "Pourquoi la Haie de Saut est-elle en bleu et jaune ?",
+      "answer": "Le chien a une vision dichromatique : il distingue surtout les bleus et les jaunes, et différencie mal les verts, les orangés et les rouges (Neitz, Geist et Jacobs, Visual Neuroscience, 1989). La gamme Agility Sport utilise donc le bleu et le jaune pour que l'équipement se détache bien pour le chien."
+    },
+    {
+      "question": "La Haie de Saut convient-elle à tous les chiens ?",
+      "answer": "Oui, si le maître adapte l'exercice à la taille, à l'âge et à la forme de son chien : au pas, sans vitesse, en laisse au début si besoin. Pour un saut plus bas, la Haie de Saut Réglable descend à 30 cm."
+    },
+    {
+      "question": "Comment s'installe la Haie de Saut Agility Sport ?",
+      "answer": "La Haie de Saut se fixe au sol par scellement direct dans des massifs en béton, selon le plan coté de la fiche technique PDF. Les services techniques peuvent préparer la pose ; l'installation est possible sur devis."
+    },
+    {
+      "question": "Quel entretien demande la Haie de Saut ?",
+      "answer": "Un contrôle régulier suffit : visserie inox 304 complète et sans jeu, surfaces balayées, éclats de peinture sur l'acier repris avant que la rouille ne s'installe."
+    },
+    {
+      "question": "Quel est le délai de fabrication de la Haie de Saut ?",
+      "answer": "Comptez 3 à 4 semaines de fabrication en coloris standard pour la Haie de Saut. Le transport et l'installation sont chiffrés à part, sur devis."
+    },
+    {
+      "question": "Quel est le prix de la Haie de Saut Agility Sport ?",
+      "answer": "La Haie de Saut est vendue sur devis gratuit, transport et installation en option. Ajoutez-la à votre sélection depuis cette page, puis demandez un devis pour l'ensemble du parc."
+    }
+  ],
+  "technicalSheet": "/fiches/FC-112.pdf",
+  "specs": [
+    {
+      "label": "Dimensions hors sol",
+      "value": "1 362 × 112 mm"
+    },
+    {
+      "label": "Hauteur hors sol",
+      "value": "554 mm"
+    },
+    {
+      "label": "Structure",
+      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
+    },
+    {
+      "label": "Planche",
+      "value": "PEHD 18 mm"
+    },
+    {
+      "label": "Visserie",
+      "value": "Inox 304 anti-vol"
+    }
+  ]
+}

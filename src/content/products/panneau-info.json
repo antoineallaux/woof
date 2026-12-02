@@ -2,86 +2,43 @@
   "name": "Panneau info - Mobilier Parc Canin",
   "slug": "panneau-info",
   "category": "mobilier",
-  "description": "Panneau d'information pour parc canin Woof! Agility Line : 1 680 mm de haut, façade en PEHD de 18 mm bleu et jaune.",
-  "longDescription": "Le Panneau info est le panneau d'information du parc canin : il accueille le règlement et les consignes d'usage à l'entrée. Haut de 1 680 mm pour 750 mm de large, il associe un panneau en tôle d'acier de 3 mm, une façade en PEHD de 18 mm bleu et jaune et des barres en PEHD de 30 mm de diamètre.",
-  "image": "/assets/products/FC-117.webp",
-  "imageAlt": "Panneau info de la gamme Woof! Agility Line, vue de trois quarts",
-  "imageFace": "/assets/products/FC-117-face.webp",
+  "description": "Panneau d'Information pour parc canin en acier et PEHD. Signalétique robuste et résistante aux UV pour afficher règlements et conseils aux propriétaires de chie",
+  "longDescription": "Le Panneau info est l'élément indispensable pour sécuriser l'entrée de votre parc canin agility. Il affiche clairement le règlement intérieur, les horaires et les numéros d'urgence. Robuste et lisible, il garantit la bonne information des usagers et la conformité de votre parcours canin collectivité aux normes en vigueur.",
+  "image": "/assets/products/PN.webp",
+  "imageAlt": "Panneau info - Mobilier Parc Canin",
   "features": [
-    "Affichage du règlement du parc",
-    "Hauteur hors sol de 1 680 mm",
-    "Largeur de 750 mm",
-    "Façade en PEHD de 18 mm bleu et jaune",
-    "Visserie inox 304 anti-vol"
+    "Mobilier urbain durable",
+    "Impression UV résistante",
+    "Garantie 5 ans"
   ],
-  "ref": "FC-117",
-  "gamme": "Agility Line",
-  "prixHT": null,
-  "utilisation": [
-    "Placez le panneau à l'entrée du parc, du côté du sas.",
-    "Affichez le règlement et les horaires sur le panneau.",
-    "Ajoutez les consignes de passage des obstacles.",
-    "Vérifiez la lisibilité de l'affichage à chaque visite d'entretien."
-  ],
-  "astuce": "Gardez un affichage court, lisible en quelques secondes depuis l'entrée.",
-  "arguments": [
-    "Façade en PEHD de 18 mm aux couleurs bleu et jaune du parcours.",
-    "Panneau en tôle d'acier de 3 mm pour l'affichage.",
-    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
-    "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
-    "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
-  ],
+  "ref": "PI",
   "faq": [
     {
-      "question": "À quoi sert le Panneau info ?",
-      "answer": "Il affiche à l'entrée du parc canin le règlement, les horaires et les consignes d'usage des obstacles. Haut de 1 680 mm, il reprend le bleu et le jaune de la gamme Agility Line."
+      "question": "Pourquoi installer un panneau d'information à l'entrée ?",
+      "answer": "Installer un Panneau info est crucial pour définir les règles du jeu dès l'arrivée. Il informe les propriétaires sur le comportement attendu (ramassage des déjections, surveillance des chiens). C'est un outil de prévention essentiel qui décharge la responsabilité de la mairie en cas d'incident sur le parcours canin collectivité."
     },
     {
-      "question": "Quelles sont les dimensions du Panneau info ?",
-      "answer": "Selon la fiche technique FC-117 : dimensions hors sol : 750 × 124 mm ; hauteur hors sol : 1 680 mm. Toutes les cotes figurent sur le plan de la fiche technique PDF."
+      "question": "Ce panneau résiste-t-il aux intempéries et au soleil ?",
+      "answer": "Oui, conçu pour l'affichage urbain permanent, le Panneau info est fabriqué en matériaux résistants aux UV et à la corrosion (aluminium, HPL ou stratifié). L'impression est protégée pour ne pas décolorer, assurant que les consignes de votre aire d'agility collectivités restent lisibles des années durant."
     },
     {
-      "question": "En quels matériaux est fabriqué le Panneau info ?",
-      "answer": "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009 ; panneau : tôle d'acier 3 mm ; façade : PEHD 18 mm bleu et jaune ; barres : PEHD Ø 30 mm ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-117."
+      "question": "Peut-on personnaliser le texte et le logo ?",
+      "answer": "Tout à fait. Vous pouvez adapter le texte au règlement spécifique de votre commune et ajouter le logo de la ville. Une signalétique personnalisée renforce l'identité de votre parcours canin collectivité et montre l'implication de la municipalité dans le bien-être animal et la gestion des espaces publics."
     },
     {
-      "question": "Pourquoi le Panneau info est-il bleu et jaune ?",
-      "answer": "Le chien a une vision dichromatique : il distingue surtout les bleus et les jaunes, et différencie mal les verts, les orangés et les rouges (Neitz, Geist et Jacobs, Visual Neuroscience, 1989). La gamme Agility Line utilise donc le bleu et le jaune pour que l'équipement se détache bien pour le chien."
-    },
-    {
-      "question": "Où trouver le plan coté du Panneau info ?",
-      "answer": "La fiche technique PDF de la référence FC-117, téléchargeable sur cette page, donne le plan coté, les vues et les matériaux de l'équipement. Elle sert à préparer l'implantation avec les services techniques de la collectivité."
+      "question": "Faut-il entretenir ce panneau régulièrement ?",
+      "answer": "L'entretien est très léger. Il suffit de nettoyer la surface une fois par an pour retirer la poussière ou la mousse. Les matériaux sont souvent traités anti-graffitis pour faciliter le nettoyage. C'est un équipement de parcours canin collectivité durable qui demande peu d'intervention des services techniques."
     }
   ],
-  "technicalSheet": "/fiches/FC-117.pdf",
+  "technicalSheet": "/fiches/AG50.pdf",
   "specs": [
     {
-      "label": "Dimensions hors sol",
-      "value": "750 × 124 mm"
+      "label": "Emprise au sol",
+      "value": "564 × 77 mm"
     },
     {
-      "label": "Hauteur hors sol",
-      "value": "1 680 mm"
-    },
-    {
-      "label": "Structure",
-      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
-    },
-    {
-      "label": "Panneau",
-      "value": "Tôle d'acier 3 mm"
-    },
-    {
-      "label": "Façade",
-      "value": "PEHD 18 mm bleu et jaune"
-    },
-    {
-      "label": "Barres",
-      "value": "PEHD Ø 30 mm"
-    },
-    {
-      "label": "Visserie",
-      "value": "Inox 304 anti-vol"
+      "label": "Hauteur",
+      "value": "1 800 mm"
     }
   ]
 }

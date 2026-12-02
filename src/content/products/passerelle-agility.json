@@ -1,0 +1,91 @@
+{
+  "name": "Passerelle Agility Sport",
+  "gamme": "Agility Sport",
+  "category": "contact",
+  "seoTitle": "Passerelle Agility Sport : parc agility chien | Woof!",
+  "description": "Passerelle Agility Sport de Woof! : passerelle d'initiation de 5 310 mm, planche haute à 703 mm, lattes antidérapantes. Parc agility chien, prix sur devis.",
+  "longDescription": "La Passerelle Agility Sport de Woof! est une passerelle d'agility basse : une rampe de montée, une planche haute et une rampe de descente, sur 5 310 mm de long. La planche haute passe à 703 mm du sol, ce qui en fait une passerelle d'initiation. Les planches de 300 mm de large, en contreplaqué marine de 18 mm revêtu d'époxy antidérapant, portent des lattes en PEHD de 10 mm.",
+  "image": "/assets/products/FC-106.webp",
+  "imageAlt": "Passerelle Agility Sport de Woof!, structure vert sapin, vue de trois quarts",
+  "imageFace": "/assets/products/FC-106-face.webp",
+  "features": [
+    "Équilibre sur une planche de 300 mm de large",
+    "Longueur hors sol de 5 310 mm",
+    "Planche haute à 703 mm du sol",
+    "Lattes antidérapantes en PEHD de 10 mm",
+    "Bas de rampes en jaune"
+  ],
+  "ref": "FC-106",
+  "prixHT": null,
+  "utilisation": [
+    "Placez le chien dans l'axe de la rampe de montée, en laisse.",
+    "Accompagnez-le au pas en restant à côté de lui.",
+    "Laissez-le traverser la planche haute à son rythme.",
+    "Arrêtez-le en bas de la rampe de descente, sur la zone jaune."
+  ],
+  "astuce": "Gardez une friandise à hauteur de truffe pour guider le chien au centre de la planche.",
+  "arguments": [
+    "Planches en contreplaqué marine de 18 mm revêtues d'époxy antidérapant, avec lattes en PEHD de 10 mm.",
+    "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
+    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
+    "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
+    "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
+  ],
+  "faq": [
+    {
+      "question": "Pourquoi la Passerelle est-elle en bleu et jaune ?",
+      "answer": "Le chien a une vision dichromatique : il distingue surtout les bleus et les jaunes, et différencie mal les verts, les orangés et les rouges (Neitz, Geist et Jacobs, Visual Neuroscience, 1989). La gamme Agility Sport utilise donc le bleu et le jaune pour que l'équipement se détache bien pour le chien."
+    },
+    {
+      "question": "La Passerelle convient-elle à tous les chiens ?",
+      "answer": "Oui, si le maître adapte l'exercice à la taille, à l'âge et à la forme de son chien : au pas, sans vitesse, en laisse au début si besoin. Sa planche haute à 703 mm en fait une passerelle d'initiation."
+    },
+    {
+      "question": "Comment s'installe la Passerelle Agility Sport ?",
+      "answer": "La Passerelle se fixe au sol par scellement direct dans des massifs en béton, selon le plan coté de la fiche technique PDF. Les services techniques peuvent préparer la pose ; l'installation est possible sur devis."
+    },
+    {
+      "question": "Quel entretien demande la Passerelle ?",
+      "answer": "Un contrôle régulier suffit : visserie inox 304 complète et sans jeu, surfaces balayées, éclats de peinture sur l'acier repris avant que la rouille ne s'installe."
+    },
+    {
+      "question": "Quel est le délai de fabrication de la Passerelle ?",
+      "answer": "Comptez 3 à 4 semaines de fabrication en coloris standard pour la Passerelle. Le transport et l'installation sont chiffrés à part, sur devis."
+    },
+    {
+      "question": "Quel est le prix de la Passerelle Agility Sport ?",
+      "answer": "La Passerelle est vendue sur devis gratuit, transport et installation en option. Ajoutez-la à votre sélection depuis cette page, puis demandez un devis pour l'ensemble du parc."
+    }
+  ],
+  "technicalSheet": "/fiches/FC-106.pdf",
+  "specs": [
+    {
+      "label": "Dimensions hors sol",
+      "value": "5 310 × 300 mm"
+    },
+    {
+      "label": "Hauteur hors sol",
+      "value": "703 mm"
+    },
+    {
+      "label": "Structure",
+      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
+    },
+    {
+      "label": "Planches",
+      "value": "Contreplaqué marine 18 mm"
+    },
+    {
+      "label": "Revêtement",
+      "value": "Époxy antidérapant"
+    },
+    {
+      "label": "Lattes antidérapantes",
+      "value": "PEHD 10 mm"
+    },
+    {
+      "label": "Visserie",
+      "value": "Inox 304 anti-vol"
+    }
+  ]
+}
