@@ -3,7 +3,7 @@
   "slug": "haie-de-saut",
   "category": "saut",
   "description": "Haie de Saut agility Woof! Agility Line : haie à planche fixe en PEHD de 18 mm, 1 362 mm de large et 554 mm de haut.",
-  "longDescription": "La Haie de Saut est une haie d'agility à planche fixe : le chien la franchit d'un saut. Large de 1 362 mm et haute de 554 mm hors sol, elle porte une planche en PEHD de 18 mm aux couleurs de la gamme. Les deux poteaux en acier Q235 sont protégés par cataphorèse et peinture poudre.",
+  "longDescription": "La Haie de Saut est une haie d'agility à planche fixe : le chien la franchit d'un saut. Large de 1 362 mm et haute de 554 mm hors sol, elle porte une planche en PEHD de 18 mm aux couleurs de la gamme. Les deux poteaux en acier Q235 sont protégés par cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
   "image": "/assets/products/FC-112.webp",
   "imageAlt": "Haie de Saut de la gamme Woof! Agility Line, vue de trois quarts",
   "imageFace": "/assets/products/FC-112-face.webp",
@@ -27,7 +27,7 @@
   "arguments": [
     "Planche pleine en PEHD de 18 mm, bien visible pour le chien.",
     "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
-    "Structure en acier Q235 protégée par cataphorèse puis peinture poudre.",
+    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
     "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
     "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
   ],
@@ -42,7 +42,7 @@
     },
     {
       "question": "En quels matériaux est fabriquée la Haie de Saut ?",
-      "answer": "Structure en acier Q235 protégée par cataphorèse puis peinture poudre ; planche : PEHD 18 mm ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-112."
+      "answer": "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009 ; planche : PEHD 18 mm ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-112."
     },
     {
       "question": "Pourquoi la Haie de Saut est-elle bleu et jaune ?",
@@ -65,7 +65,7 @@
     },
     {
       "label": "Structure",
-      "value": "Acier Q235, cataphorèse et peinture poudre"
+      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
     },
     {
       "label": "Planche",

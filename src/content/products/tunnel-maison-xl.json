@@ -3,7 +3,7 @@
   "slug": "tunnel-maison-xl",
   "category": "tunnel",
   "description": "Tunnel Maison XL agility Woof! Agility Line : tunnel long entre deux façades en PEHD de 18 mm, 3 088 mm de long et 1 256 mm de haut.",
-  "longDescription": "Le Tunnel Maison XL est la version longue du Tunnel Maison : un tunnel tendu entre deux façades en forme de niche, que le chien traverse. Il occupe 3 088 × 1 101 mm au sol pour 1 256 mm de haut. Les façades en PEHD de 18 mm reposent sur une structure en acier Q235 protégée par cataphorèse et peinture poudre.",
+  "longDescription": "Le Tunnel Maison XL est la version longue du Tunnel Maison : un tunnel tendu entre deux façades en forme de niche, que le chien traverse. Il occupe 3 088 × 1 101 mm au sol pour 1 256 mm de haut. Les façades en PEHD de 18 mm reposent sur une structure en acier Q235 protégée par cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
   "image": "/assets/products/FC-113-2.webp",
   "imageAlt": "Tunnel Maison XL de la gamme Woof! Agility Line, vue de trois quarts",
   "imageFace": "/assets/products/FC-113-2-face.webp",
@@ -27,7 +27,7 @@
   "arguments": [
     "Tunnel long pour un passage couvert plus exigeant que le Tunnel Maison.",
     "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
-    "Structure en acier Q235 protégée par cataphorèse puis peinture poudre.",
+    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
     "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
     "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
   ],
@@ -42,7 +42,7 @@
     },
     {
       "question": "En quels matériaux est fabriqué le Tunnel Maison XL ?",
-      "answer": "Structure en acier Q235 protégée par cataphorèse puis peinture poudre ; façades : PEHD 18 mm ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-113-2."
+      "answer": "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009 ; façades : PEHD 18 mm ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-113-2."
     },
     {
       "question": "Pourquoi le Tunnel Maison XL est-il bleu et jaune ?",
@@ -65,7 +65,7 @@
     },
     {
       "label": "Structure",
-      "value": "Acier Q235, cataphorèse et peinture poudre"
+      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
     },
     {
       "label": "Façades",

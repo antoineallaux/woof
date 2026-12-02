@@ -3,7 +3,7 @@
   "slug": "3-cercles",
   "category": "saut",
   "description": "3 Cercles agility Woof! Agility Line : trois cercles côte à côte en PEHD de 18 mm à franchir en saut, sur 2 300 mm.",
-  "longDescription": "Les 3 Cercles sont trois cercles côte à côte que le chien franchit en saut, l'un après l'autre ou au choix. Ils s'alignent sur 2 300 mm pour 1 125 mm de haut. Les cercles en PEHD de 18 mm, bleus à décor jaune, sont tenus par une structure en acier Q235 protégée par cataphorèse et peinture poudre.",
+  "longDescription": "Les 3 Cercles sont trois cercles côte à côte que le chien franchit en saut, l'un après l'autre ou au choix. Ils s'alignent sur 2 300 mm pour 1 125 mm de haut. Les cercles en PEHD de 18 mm, bleus à décor jaune, sont tenus par une structure en acier Q235 protégée par cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
   "image": "/assets/products/FC-115.webp",
   "imageAlt": "3 Cercles de la gamme Woof! Agility Line, vue de trois quarts",
   "imageFace": "/assets/products/FC-115-face.webp",
@@ -27,7 +27,7 @@
   "arguments": [
     "Trois cercles alignés pour enchaîner plusieurs sauts sur un seul module.",
     "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
-    "Structure en acier Q235 protégée par cataphorèse puis peinture poudre.",
+    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
     "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
     "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
   ],
@@ -42,7 +42,7 @@
     },
     {
       "question": "En quels matériaux est fabriqués les 3 Cercles ?",
-      "answer": "Structure en acier Q235 protégée par cataphorèse puis peinture poudre ; cercles : PEHD 18 mm ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-115."
+      "answer": "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009 ; cercles : PEHD 18 mm ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-115."
     },
     {
       "question": "Pourquoi les 3 Cercles sont-ils bleu et jaune ?",
@@ -65,7 +65,7 @@
     },
     {
       "label": "Structure",
-      "value": "Acier Q235, cataphorèse et peinture poudre"
+      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
     },
     {
       "label": "Cercles",

@@ -37,8 +37,8 @@ const interdits: [string, RegExp][] = [
   ['zone de sécurité', /zones? de sécurité/i],
   ['gaine', /\bgaines?\b/i],
   ['massifs et profondeur enterrée', /massif|enterr|volume de béton/i],
-  ['couleur de structure non tranchée', /anthracite|vert sapin/i],
-  ['teinte RAL', /\bRAL\b|6009/],
+  ['anthracite', /anthracite/i],
+  ['teinte RAL autre que 6009', /\bRAL(?! 6009)/],
   ['épaisseur de lattes non tranchée', /(?<![\d,])8 ?mm\b/i],
   ['cotes du modèle 3D', /5 ?209|2 ?646|\b818 ?mm|3 ?625|1 ?017 ?mm|1 ?569/],
   ['prix', /\d[\d  ]*(,\d+)? ?(€|euros?\b)|€ ?HT/i],
@@ -85,6 +85,16 @@ test('Agility Line : chaque page lie sa fiche PDF et montre ses images', () => {
     const page = html(`produits/${slug}`);
     assert.ok(page.includes(`href="${data.technicalSheet}"`), slug);
     assert.ok(page.includes(`src="${data.image}"`) && page.includes(`src="${data.imageFace}"`), slug);
+  }
+});
+
+// Coloris confirmé par Antoine le 02/12 (D-20261202-15) ; le Slalom n'a que ses piquets
+test('Agility Line : structure vert sapin RAL 6009, sauf le Slalom', () => {
+  for (const { slug, data } of fiches) {
+    const structure = data.specs.find((s: { label: string }) => s.label === 'Structure').value;
+    const attendu = data.ref === 'FC-108' ? 'Acier Q235, cataphorèse et peinture poudre' : 'Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009';
+    assert.equal(structure, attendu, slug);
+    if (data.ref === 'FC-108') assert.ok(!/vert sapin|RAL/.test(nettoie(html(`produits/${slug}`))), slug);
   }
 });
 

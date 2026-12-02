@@ -3,7 +3,7 @@
   "slug": "barre-saut",
   "category": "saut",
   "description": "Haie de saut agility réglable Woof! Agility Line : barre sur 4 hauteurs, 300, 400, 500 et 600 mm, montants en PEHD de 18 mm.",
-  "longDescription": "La Haie de Saut Réglable est une haie d'agility dont la barre se place sur quatre hauteurs : 300, 400, 500 et 600 mm. Chaque propriétaire règle le saut selon la taille de son chien. Les montants portent des panneaux en PEHD de 18 mm, sur une structure en acier Q235 protégée par cataphorèse et peinture poudre, fixée par une visserie inox 304 anti-vol.",
+  "longDescription": "La Haie de Saut Réglable est une haie d'agility dont la barre se place sur quatre hauteurs : 300, 400, 500 et 600 mm. Chaque propriétaire règle le saut selon la taille de son chien. Les montants portent des panneaux en PEHD de 18 mm, sur une structure en acier Q235 protégée par cataphorèse et peinture poudre, coloris vert sapin RAL 6009, fixée par une visserie inox 304 anti-vol.",
   "image": "/assets/products/FC-107.webp",
   "imageAlt": "Haie de Saut Réglable de la gamme Woof! Agility Line, vue de trois quarts",
   "imageFace": "/assets/products/FC-107-face.webp",
@@ -27,7 +27,7 @@
   "arguments": [
     "Quatre hauteurs de barre pour adapter le saut à chaque chien.",
     "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
-    "Structure en acier Q235 protégée par cataphorèse puis peinture poudre.",
+    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
     "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
     "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
   ],
@@ -42,7 +42,7 @@
     },
     {
       "question": "En quels matériaux est fabriquée la Haie de Saut Réglable ?",
-      "answer": "Structure en acier Q235 protégée par cataphorèse puis peinture poudre ; panneaux : PEHD 18 mm ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-107."
+      "answer": "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009 ; panneaux : PEHD 18 mm ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-107."
     },
     {
       "question": "Comment se comparent ses hauteurs à celles de la compétition ?",
@@ -69,7 +69,7 @@
     },
     {
       "label": "Structure",
-      "value": "Acier Q235, cataphorèse et peinture poudre"
+      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
     },
     {
       "label": "Panneaux",

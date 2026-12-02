@@ -42,7 +42,7 @@
     },
     {
       "question": "En quels matériaux est fabriquée la Grande Balance ?",
-      "answer": "Structure en acier Q235 protégée par cataphorèse puis peinture poudre ; planche : contreplaqué marine 18 mm ; revêtement : époxy antidérapant ; butées : caoutchouc Ø 60 mm ; paliers : roulements inox 304 ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-111."
+      "answer": "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009 ; planche : contreplaqué marine 18 mm ; revêtement : époxy antidérapant ; butées : caoutchouc Ø 60 mm ; paliers : roulements inox 304 ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-111."
     },
     {
       "question": "Comment se compare-t-elle à la balance de compétition ?",
@@ -65,7 +65,7 @@
     },
     {
       "label": "Structure",
-      "value": "Acier Q235, cataphorèse et peinture poudre"
+      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
     },
     {
       "label": "Planche",

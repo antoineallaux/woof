@@ -24,7 +24,7 @@ export const GET: APIRoute = async () => {
     // Gamme Woof! Agility Line (D-20261201-28) : faits des fiches techniques FC
     `## Gamme Woof! Agility Line (${gamme.length} références)`,
     '',
-    "Agrès d'agility et mobilier de parc canin en bleu et jaune, deux couleurs que le chien distingue bien (vision dichromatique : Neitz, Geist et Jacobs, Visual Neuroscience, 1989). Structure en acier Q235 protégée par cataphorèse et peinture poudre, visserie inox 304 anti-vol, surfaces en contreplaqué marine à revêtement époxy antidérapant ou en PEHD de 18 mm. Dimensions comparées au règlement d'agility de la FCI sur la page /agility/.",
+    "Agrès d'agility et mobilier de parc canin en bleu et jaune, deux couleurs que le chien distingue bien (vision dichromatique : Neitz, Geist et Jacobs, Visual Neuroscience, 1989). Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009, visserie inox 304 anti-vol, surfaces en contreplaqué marine à revêtement époxy antidérapant ou en PEHD de 18 mm. Dimensions comparées au règlement d'agility de la FCI sur la page /agility/.",
     '',
     ...gamme.map((p) => `- [${p.data.name.split(' - ')[0]}](${site}/produits/${p.id}/) — Réf. ${p.data.ref} : ${p.data.specs.filter((s) => /dimensions|hauteur|réglage|nombre/i.test(s.label)).map((s) => `${s.label.toLowerCase()} ${s.value}`).join(', ')}. Fiche technique : ${site}${p.data.technicalSheet}`),
     '',

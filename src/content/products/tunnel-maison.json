@@ -3,7 +3,7 @@
   "slug": "tunnel-maison",
   "category": "tunnel",
   "description": "Tunnel Maison agility Woof! Agility Line : tunnel entre deux façades en forme de niche en PEHD de 18 mm, 1 256 mm de haut.",
-  "longDescription": "Le Tunnel Maison est un tunnel d'agility tendu entre deux façades en forme de niche, que le chien traverse. Les façades sont en PEHD de 18 mm, bleues à décor jaune. L'ensemble occupe 1 544 × 1 102 mm au sol pour 1 256 mm de haut, sur une structure en acier Q235 protégée par cataphorèse et peinture poudre.",
+  "longDescription": "Le Tunnel Maison est un tunnel d'agility tendu entre deux façades en forme de niche, que le chien traverse. Les façades sont en PEHD de 18 mm, bleues à décor jaune. L'ensemble occupe 1 544 × 1 102 mm au sol pour 1 256 mm de haut, sur une structure en acier Q235 protégée par cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
   "image": "/assets/products/FC-113.webp",
   "imageAlt": "Tunnel Maison de la gamme Woof! Agility Line, vue de trois quarts",
   "imageFace": "/assets/products/FC-113-face.webp",
@@ -27,7 +27,7 @@
   "arguments": [
     "Façades en forme de niche, faciles à repérer pour le chien et pour le maître.",
     "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
-    "Structure en acier Q235 protégée par cataphorèse puis peinture poudre.",
+    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
     "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
     "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
   ],
@@ -42,7 +42,7 @@
     },
     {
       "question": "En quels matériaux est fabriqué le Tunnel Maison ?",
-      "answer": "Structure en acier Q235 protégée par cataphorèse puis peinture poudre ; façades : PEHD 18 mm ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-113."
+      "answer": "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009 ; façades : PEHD 18 mm ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-113."
     },
     {
       "question": "Pourquoi le Tunnel Maison est-il bleu et jaune ?",
@@ -65,7 +65,7 @@
     },
     {
       "label": "Structure",
-      "value": "Acier Q235, cataphorèse et peinture poudre"
+      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
     },
     {
       "label": "Façades",

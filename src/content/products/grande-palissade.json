@@ -27,7 +27,7 @@
   "arguments": [
     "Rampes en contreplaqué marine de 18 mm revêtues d'époxy antidérapant, avec lattes en PEHD.",
     "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
-    "Structure en acier Q235 protégée par cataphorèse puis peinture poudre.",
+    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
     "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
     "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
   ],
@@ -42,7 +42,7 @@
     },
     {
       "question": "En quels matériaux est fabriquée la Grande Palissade ?",
-      "answer": "Structure en acier Q235 protégée par cataphorèse puis peinture poudre ; panneaux : contreplaqué marine 18 mm ; revêtement : époxy antidérapant ; lattes antidérapantes : PEHD ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-104."
+      "answer": "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009 ; panneaux : contreplaqué marine 18 mm ; revêtement : époxy antidérapant ; lattes antidérapantes : PEHD ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-104."
     },
     {
       "question": "Comment se compare-t-elle à la palissade de compétition ?",
@@ -65,7 +65,7 @@
     },
     {
       "label": "Structure",
-      "value": "Acier Q235, cataphorèse et peinture poudre"
+      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
     },
     {
       "label": "Panneaux",

@@ -3,7 +3,7 @@
   "slug": "banc",
   "category": "mobilier",
   "description": "Banc pour parc canin Woof! Agility Line : banc sans dossier de 1 544 mm, assise en PEHD de 18 mm bleu et jaune.",
-  "longDescription": "Le Banc est un banc sans dossier pour les maîtres, aux couleurs du parcours Agility Line. Long de 1 544 mm, il a une assise à 454 mm du sol en PEHD de 18 mm bleu et jaune. Sa structure en acier Q235 est protégée par cataphorèse et peinture poudre, et sa visserie est en inox 304 anti-vol.",
+  "longDescription": "Le Banc est un banc sans dossier pour les maîtres, aux couleurs du parcours Agility Line. Long de 1 544 mm, il a une assise à 454 mm du sol en PEHD de 18 mm bleu et jaune. Sa structure en acier Q235 est protégée par cataphorèse et peinture poudre, coloris vert sapin RAL 6009, et sa visserie est en inox 304 anti-vol.",
   "image": "/assets/products/FC-116.webp",
   "imageAlt": "Banc de la gamme Woof! Agility Line, vue de trois quarts",
   "imageFace": "/assets/products/FC-116-face.webp",
@@ -27,7 +27,7 @@
   "arguments": [
     "Assise en PEHD de 18 mm aux couleurs bleu et jaune du parcours.",
     "Banc sans dossier, utilisable des deux côtés.",
-    "Structure en acier Q235 protégée par cataphorèse puis peinture poudre.",
+    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
     "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
     "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
   ],
@@ -42,7 +42,7 @@
     },
     {
       "question": "En quels matériaux est fabriqué le Banc ?",
-      "answer": "Structure en acier Q235 protégée par cataphorèse puis peinture poudre ; assise : PEHD 18 mm bleu et jaune ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-116."
+      "answer": "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009 ; assise : PEHD 18 mm bleu et jaune ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-116."
     },
     {
       "question": "Pourquoi le Banc est-il bleu et jaune ?",
@@ -65,7 +65,7 @@
     },
     {
       "label": "Structure",
-      "value": "Acier Q235, cataphorèse et peinture poudre"
+      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
     },
     {
       "label": "Assise",

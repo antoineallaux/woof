@@ -1,11 +1,23 @@
 {
   "/": {
     "maj": "2026-12-02",
-    "empreinte": "94c7bd3bdd20"
+    "empreinte": "6d7223ea91c0"
   },
   "/agility/": {
     "maj": "2026-12-02",
-    "empreinte": "d0afe95b6f87"
+    "empreinte": "823c19f796f5"
+  },
+  "/blog/agility-line-bleu-et-jaune-les-couleurs-que-voit-le-chien/": {
+    "empreinte": "7d751bbb9228"
+  },
+  "/blog/agility-line-dimensions-comparees-au-reglement-fci/": {
+    "empreinte": "5b300769ca00"
+  },
+  "/blog/agility-line-materiaux-visserie-anti-vol-et-entretien/": {
+    "empreinte": "07194d7faec4"
+  },
+  "/blog/agility-line-surfaces-antiderapantes-epoxy-et-lattes/": {
+    "empreinte": "7068da30acfb"
   },
   "/blog/apprendre-les-zones-de-contact-en-agility-au-sein-du-parc-canin/": {
     "empreinte": "919f1e5dbb9a"
@@ -141,7 +153,7 @@
   },
   "/caniparc/": {
     "maj": "2026-12-02",
-    "empreinte": "27491b1bf50b"
+    "empreinte": "79a6c5ed102d"
   },
   "/contact/": {
     "maj": "2026-12-02",
@@ -156,12 +168,12 @@
     "empreinte": "a5cd65d05b86"
   },
   "/produits/": {
-    "maj": "2026-10-28",
-    "empreinte": "5c91a899456c"
+    "maj": "2026-12-02",
+    "empreinte": "794fc67448e6"
   },
   "/produits/3-cercles/": {
-    "maj": "2026-11-23",
-    "empreinte": "7a68463a1c34"
+    "maj": "2026-12-02",
+    "empreinte": "7142f61a86db"
   },
   "/produits/abris-en-bois/": {
     "maj": "2026-11-23",
@@ -187,9 +199,13 @@
     "maj": "2026-11-23",
     "empreinte": "17dcc4962386"
   },
+  "/produits/banc/": {
+    "maj": "2026-12-02",
+    "empreinte": "7824fc43f7bf"
+  },
   "/produits/barre-saut/": {
-    "maj": "2026-11-23",
-    "empreinte": "21e795051660"
+    "maj": "2026-12-02",
+    "empreinte": "619ad9fa8074"
   },
   "/produits/barres-hautes/": {
     "maj": "2026-11-23",
@@ -203,37 +219,45 @@
     "maj": "2026-11-23",
     "empreinte": "7b02c2ceed78"
   },
+  "/produits/borne-urinoir/": {
+    "maj": "2026-12-02",
+    "empreinte": "2f783a316196"
+  },
   "/produits/cerceau/": {
-    "maj": "2026-11-23",
-    "empreinte": "a21b925b129f"
+    "maj": "2026-12-02",
+    "empreinte": "6258e53dbcc8"
   },
   "/produits/cercle-flot/": {
     "maj": "2026-11-23",
     "empreinte": "36e9801b8c2b"
   },
   "/produits/champignons/": {
-    "maj": "2026-11-23",
-    "empreinte": "b8312cbe896f"
+    "maj": "2026-12-02",
+    "empreinte": "31fc45a0f1c4"
   },
   "/produits/grand-triangle/": {
     "maj": "2026-11-23",
     "empreinte": "12b12f7921ed"
   },
   "/produits/grande-balance/": {
-    "maj": "2026-11-23",
-    "empreinte": "9425516ed089"
+    "maj": "2026-12-02",
+    "empreinte": "cf11fdb97395"
   },
   "/produits/grande-palissade/": {
-    "maj": "2026-11-23",
-    "empreinte": "5a1448fa2e44"
+    "maj": "2026-12-02",
+    "empreinte": "34d40c0dee4f"
   },
   "/produits/grande-passerelle/": {
-    "maj": "2026-11-23",
-    "empreinte": "b86eeb08af9f"
+    "maj": "2026-12-02",
+    "empreinte": "168259173e2f"
   },
   "/produits/grande-plateforme/": {
-    "maj": "2026-11-23",
-    "empreinte": "1c27052c0bee"
+    "maj": "2026-12-02",
+    "empreinte": "343afa075918"
+  },
+  "/produits/haie-de-saut/": {
+    "maj": "2026-12-02",
+    "empreinte": "4b5e3badd238"
   },
   "/produits/labyrinthe/": {
     "maj": "2026-11-23",
@@ -248,8 +272,8 @@
     "empreinte": "fd0cb0c4385c"
   },
   "/produits/panneau-info/": {
-    "maj": "2026-11-23",
-    "empreinte": "ee882589842f"
+    "maj": "2026-12-02",
+    "empreinte": "377a83d3a7bd"
   },
   "/produits/parcours-agility-complet/": {
     "maj": "2026-11-23",
@@ -264,8 +288,8 @@
     "empreinte": "12549f614f0b"
   },
   "/produits/passerelle/": {
-    "maj": "2026-11-23",
-    "empreinte": "c6395982e9ee"
+    "maj": "2026-12-02",
+    "empreinte": "f8737965508c"
   },
   "/produits/patte/": {
     "maj": "2026-11-23",
@@ -276,16 +300,16 @@
     "empreinte": "56665f55f96f"
   },
   "/produits/petite-balance/": {
-    "maj": "2026-11-23",
-    "empreinte": "e16e0c4cc902"
+    "maj": "2026-12-02",
+    "empreinte": "9fd2d036efb8"
   },
   "/produits/petite-palissade/": {
-    "maj": "2026-11-23",
-    "empreinte": "b9aca090bec9"
+    "maj": "2026-12-02",
+    "empreinte": "eecece76166e"
   },
   "/produits/petite-plateforme/": {
-    "maj": "2026-11-23",
-    "empreinte": "e883e3b11786"
+    "maj": "2026-12-02",
+    "empreinte": "1626717a1c88"
   },
   "/produits/petits-murs/": {
     "maj": "2026-11-23",
@@ -304,8 +328,8 @@
     "empreinte": "4318eda1edcd"
   },
   "/produits/slalom/": {
-    "maj": "2026-11-23",
-    "empreinte": "875c99ba54fc"
+    "maj": "2026-12-02",
+    "empreinte": "dd8973b1f73a"
   },
   "/produits/triple-cerceau/": {
     "maj": "2026-11-23",
@@ -320,12 +344,12 @@
     "empreinte": "47bacd04cd5c"
   },
   "/produits/tunnel-maison-xl/": {
-    "maj": "2026-11-23",
-    "empreinte": "758748ce13c0"
+    "maj": "2026-12-02",
+    "empreinte": "e8cf9d7674f2"
   },
   "/produits/tunnel-maison/": {
-    "maj": "2026-11-23",
-    "empreinte": "11a2a98b2788"
+    "maj": "2026-12-02",
+    "empreinte": "55ecbb5f3802"
   },
   "/produits/tunnel-milou/": {
     "maj": "2026-11-23",

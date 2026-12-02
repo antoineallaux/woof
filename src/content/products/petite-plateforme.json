@@ -3,7 +3,7 @@
   "slug": "petite-plateforme",
   "category": "plateforme",
   "description": "Petite Plateforme agility Woof! Agility Line : table de pause de 300 mm de haut, plateau en contreplaqué marine et époxy antidérapant.",
-  "longDescription": "La Petite Plateforme est une table de pause d'agility pour chien : le chien y monte et y marque l'arrêt. Haute de 300 mm, elle convient aux premiers exercices de position dans un parcours canin en accès libre. Son plateau de 1 082 × 920 mm est en contreplaqué marine de 18 mm revêtu d'époxy antidérapant, posé sur une structure en acier Q235.",
+  "longDescription": "La Petite Plateforme est une table de pause d'agility pour chien : le chien y monte et y marque l'arrêt. Haute de 300 mm, elle convient aux premiers exercices de position dans un parcours canin en accès libre. Son plateau de 1 082 × 920 mm est en contreplaqué marine de 18 mm revêtu d'époxy antidérapant, posé sur une structure en acier Q235 vert sapin RAL 6009.",
   "image": "/assets/products/FC-101.webp",
   "imageAlt": "Petite Plateforme de la gamme Woof! Agility Line, vue de trois quarts",
   "imageFace": "/assets/products/FC-101-face.webp",
@@ -27,7 +27,7 @@
   "arguments": [
     "Surfaces de passage en contreplaqué marine de 18 mm, revêtues d'époxy antidérapant.",
     "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
-    "Structure en acier Q235 protégée par cataphorèse puis peinture poudre.",
+    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
     "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
     "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
   ],
@@ -42,7 +42,7 @@
     },
     {
       "question": "En quels matériaux est fabriquée la Petite Plateforme ?",
-      "answer": "Structure en acier Q235 protégée par cataphorèse puis peinture poudre ; plateau : contreplaqué marine 18 mm ; revêtement : époxy antidérapant ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-101."
+      "answer": "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009 ; plateau : contreplaqué marine 18 mm ; revêtement : époxy antidérapant ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-101."
     },
     {
       "question": "Pourquoi la Petite Plateforme est-elle bleu et jaune ?",
@@ -65,7 +65,7 @@
     },
     {
       "label": "Structure",
-      "value": "Acier Q235, cataphorèse et peinture poudre"
+      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
     },
     {
       "label": "Plateau",

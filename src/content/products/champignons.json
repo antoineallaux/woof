@@ -3,7 +3,7 @@
   "slug": "champignons",
   "category": "agility",
   "description": "Champignons agility Woof! Agility Line : 4 plots en PEHD de 225, 325, 425 et 525 mm de haut, sur 2 750 mm de long.",
-  "longDescription": "Les Champignons sont quatre plots de hauteurs croissantes que le chien franchit de l'un à l'autre : 225, 325, 425 et 525 mm. Alignés sur 2 750 mm, ils forment un escalier à franchir en marche ou en petits sauts. Les marches sont en PEHD, sur une structure en acier Q235 protégée par cataphorèse et peinture poudre.",
+  "longDescription": "Les Champignons sont quatre plots de hauteurs croissantes que le chien franchit de l'un à l'autre : 225, 325, 425 et 525 mm. Alignés sur 2 750 mm, ils forment un escalier à franchir en marche ou en petits sauts. Les marches sont en PEHD, sur une structure en acier Q235 protégée par cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
   "image": "/assets/products/FC-109.webp",
   "imageAlt": "Champignons de la gamme Woof! Agility Line, vue de trois quarts",
   "imageFace": "/assets/products/FC-109-face.webp",
@@ -27,7 +27,7 @@
   "arguments": [
     "Quatre hauteurs croissantes pour une progression visible d'un plot à l'autre.",
     "Couleurs bleu et jaune choisies pour la vision du chien, qui distingue surtout ces deux teintes (Neitz, Geist et Jacobs, Visual Neuroscience, 1989).",
-    "Structure en acier Q235 protégée par cataphorèse puis peinture poudre.",
+    "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009.",
     "Visserie en inox 304 de type anti-vol, adaptée à un équipement en accès libre.",
     "Fiche technique PDF avec plan coté et vues, pour préparer l'implantation avec les services techniques."
   ],
@@ -42,7 +42,7 @@
     },
     {
       "question": "En quels matériaux est fabriqués les Champignons ?",
-      "answer": "Structure en acier Q235 protégée par cataphorèse puis peinture poudre ; marches : PEHD ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-109."
+      "answer": "Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009 ; marches : PEHD ; visserie en inox 304 de type anti-vol. Ces matériaux sont ceux de la nomenclature de fabrication de la référence FC-109."
     },
     {
       "question": "Pourquoi les Champignons sont-ils bleu et jaune ?",
@@ -69,7 +69,7 @@
     },
     {
       "label": "Structure",
-      "value": "Acier Q235, cataphorèse et peinture poudre"
+      "value": "Acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009"
     },
     {
       "label": "Marches",
