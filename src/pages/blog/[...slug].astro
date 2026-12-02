@@ -81,7 +81,7 @@ const breadcrumbSchema = {
         {post.data.title}
       </h1>
       <p class="text-muted text-base mb-4">{post.data.description}</p>
-      <p class="text-xs text-muted mb-8">
+      <p class="text-xs text-muted mb-8" data-hors-empreinte>
         Par <a href="/qui-sommes-nous/" class="font-semibold text-text hover:text-primary">{author.name}</a>
         <span aria-hidden="true"> · </span>
         <time datetime={post.data.pubDate.toISOString()}>

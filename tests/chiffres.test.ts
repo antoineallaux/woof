@@ -137,8 +137,8 @@ test('aucun prix nouveau : /caniparc/ garde ses seuls repères, article loi sans
 test('article « ce que dit la loi » : mise à jour 2026, Woof! dans le titre, renvois vers le prix et le devis', () => {
   const page = lire('blog/creation-dun-parc-chien-collectivite-ce-que-dit-la-loi/index.html');
   assert.match(page.match(/<title>(.*?)<\/title>/)![1], /2026.*Woof!/);
-  assert.match(page, /"dateModified":"2026-11-23/);
-  assert.match(page, /Mis à jour le 23 novembre 2026/);
+  assert.match(page, /"dateModified":"2026-12-02/);
+  assert.match(page, /Mis à jour le 2 décembre 2026/);
   const corps = page.split('<div class="prose')[1].split('<aside')[0];
   for (const href of ['/prix-parc-canin/', '/devis/']) assert.ok(corps.includes(`href="${href}"`), href);
 });

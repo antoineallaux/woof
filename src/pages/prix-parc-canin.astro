@@ -5,7 +5,7 @@ import CTAFinal from '../components/sections/CTAFinal.astro';
 import Button from '../components/ui/Button.astro';
 import Badge from '../components/ui/Badge.astro';
 
-// Montants : tous tirés de l'article « combien coûte un parc canin » (lignes citées dans la fiche du lot 006)
+// Parcs et postes : article « combien coûte un parc canin » (lot 006) ; agrès et parcours : catalogue 2026 HT (lot 029)
 const article = '/blog/combien-coute-un-parc-canin-pour-une-commune-budget-detaille/';
 
 const parcs = [
@@ -15,8 +15,8 @@ const parcs = [
 ];
 
 const modules = [
-  { module: 'Tunnel ou passerelle isolée', prix: '400 à 1 500 € pièce', href: '/produits/grande-passerelle/' },
-  { module: 'Parcours d\'agility complet (slalom, obstacles, tunnels)', prix: '5 000 à 15 000 €', href: '/produits/parcours-agility-complet/' },
+  { module: 'Agrès à l\'unité (saut, tunnel, passerelle…)', prix: '260 à 2 750 € HT pièce', href: '/produits/' },
+  { module: 'Parcours d\'agility complet (8 à 12 agrès : slalom, sauts, tunnel…)', prix: '5 000 à 24 000 € HT', href: '/agility/' },
   { module: 'Mobilier : bancs, panneaux d\'information, porte-laisses', prix: '1 000 à 3 000 €', href: '/produits/banc-os/' },
 ];
 
@@ -38,7 +38,7 @@ const faqs = [
   },
   {
     q: 'Combien coûte un parcours d\'agility pour chiens ?',
-    a: 'Un tunnel ou une passerelle isolée coûte 400 à 1 500 € pièce. Un parcours d\'agility complet avec slalom, obstacles et tunnels coûte 5 000 à 15 000 €. Le mobilier (bancs, panneaux, porte-laisses) ajoute 1 000 à 3 000 €.',
+    a: 'Aux prix du catalogue 2026, un agrès à l\'unité coûte de 260 à 2 750 € HT. Un parcours d\'agility complet de 8 à 12 agrès (slalom, sauts, tunnel…) coûte de 5 000 à 24 000 € HT en équipements. Le mobilier (bancs, panneaux, porte-laisses) ajoute 1 000 à 3 000 €.',
   },
   {
     q: 'Quel sol choisir et à quel prix ?',

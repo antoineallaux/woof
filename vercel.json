@@ -1,4 +1,5 @@
 {
+  "buildCommand": "npm run build",
   "trailingSlash": true,
   "crons": [{ "path": "/api/cron/publish-blog/", "schedule": "0 8 * * *" }],
   "headers": [
@@ -53,6 +54,12 @@
     { "source": "/categories/parcours-agility-chien", "destination": "/produits/", "permanent": true },
     { "source": "/categories/parcours-agility-chien/", "destination": "/produits/", "permanent": true },
     { "source": "/blog/etude-les-benefices-du-parc-canin-sur-la-sante-des-proprietaire", "destination": "/blog/etude-les-benefices-du-parc-canin-sur-la-sante-des-proprietaires/", "permanent": true },
-    { "source": "/blog/etude-les-benefices-du-parc-canin-sur-la-sante-des-proprietaire/", "destination": "/blog/etude-les-benefices-du-parc-canin-sur-la-sante-des-proprietaires/", "permanent": true }
+    { "source": "/blog/etude-les-benefices-du-parc-canin-sur-la-sante-des-proprietaire/", "destination": "/blog/etude-les-benefices-du-parc-canin-sur-la-sante-des-proprietaires/", "permanent": true },
+    { "source": "/blog/succes-damenagement-du-terrain-vague-au-parc-chien-collectivite", "destination": "/blog/de-lidee-a-linauguration-les-7-etapes-dun-projet-de-caniparc/", "permanent": true },
+    { "source": "/blog/succes-damenagement-du-terrain-vague-au-parc-chien-collectivite/", "destination": "/blog/de-lidee-a-linauguration-les-7-etapes-dun-projet-de-caniparc/", "permanent": true },
+    { "source": "/blog/paroles-de-riverains-limpact-positif-du-parc-canin-sur-le-quartier", "destination": "/blog/urbanisme-implanter-un-parc-chien-collectivite-sans-gener-le-voisinage/", "permanent": true },
+    { "source": "/blog/paroles-de-riverains-limpact-positif-du-parc-canin-sur-le-quartier/", "destination": "/blog/urbanisme-implanter-un-parc-chien-collectivite-sans-gener-le-voisinage/", "permanent": true },
+    { "source": "/blog/un-educateur-donne-son-avis-sur-les-modules-dagility-en-libre-acces", "destination": "/blog/comment-debuter-avec-son-chien-dans-un-parc-canin-dagility/", "permanent": true },
+    { "source": "/blog/un-educateur-donne-son-avis-sur-les-modules-dagility-en-libre-acces/", "destination": "/blog/comment-debuter-avec-son-chien-dans-un-parc-canin-dagility/", "permanent": true }
   ]
 }
