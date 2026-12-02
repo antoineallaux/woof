@@ -53,7 +53,7 @@ Suite : aucune
 Lot en cours : reprise D-20261202-15 terminée, vérification à lancer par le chef ; publication toujours retenue (prix de Wiktoria, date d'Antoine).
 Fait : main repris (merge --no-ff, sans conflit) ; 38 images et 19 PDF FC en structure vert sapin ; textes « acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009 » (FC-108 sans couleur) ; test du coloris ; captures avant/après.
 Reste : rien dans ce lot ; publication retenue (prix et date d'Antoine).
-Dernière preuve : preuve.py code 0, 129 tests verts, build vert, diff de la PR sans « anthracite » ni « galvanisé » côté site, captures docs/chantier/lots/028-captures/vert-sapin/.
+Dernière preuve : 129 tests verts, build vert, diff de la PR sans « anthracite » ni « galvanisé » côté site, captures docs/chantier/lots/028-captures/vert-sapin/.
 
 Demande de fusion : PR #33 https://github.com/antoineallaux/woof/pull/33 (ouverte, NON fusionnée : publication retenue). Preuves de la première livraison (codes HTTP des 19 pages, PDF, images, articles ; plan du site) : version 4d3c304 de cette fiche.
 
