@@ -37,7 +37,7 @@ test('dateDuJour : format jj/mm/aaaa à l’heure de Paris', () => {
   assert.equal(dateDuJour(new Date('2026-10-01T08:00:00Z')), '01/10/2026');
 });
 
-test('filtre : garde seulement date du jour ET statut « À publier » (espaces tolérés)', () => {
+test('filtre : date échue ET statut « À publier » ou « En attente » (espaces tolérés)', () => {
   const items = [
     ligne({ date: '01/10/2026', statut: 'À publier', titre: 'a' }),
     ligne({ date: ' 01/10/2026 ', statut: 'À publier ', titre: 'b' }),
@@ -45,8 +45,12 @@ test('filtre : garde seulement date du jour ET statut « À publier » (espaces 
     ligne({ date: '08/10/2026', statut: 'À publier', titre: 'd' }),
     ligne({ date: '01/10/2026', statut: 'a publier', titre: 'e' }),
     ligne({ titre: 'f' }),
+    ligne({ date: '28/09/2026', statut: 'À publier', titre: 'g' }),
+    ligne({ date: '28/09/2026', statut: 'En attente : contrôle d\'image en panne (x)', titre: 'h' }),
+    ligne({ date: '28/09/2026', statut: 'Erreur : x', titre: 'i' }),
+    ligne({ statut: 'À publier', titre: 'j' }),
   ];
-  assert.deepEqual(filtrerArticlesDuJour(items, '01/10/2026').map((i) => i.titre), ['a', 'b']);
+  assert.deepEqual(filtrerArticlesDuJour(items, '01/10/2026').map((i) => i.titre), ['a', 'b', 'g', 'h']);
 });
 
 // Génération simulée : la réponse Claude est fabriquée, le commit est un faux qui enregistre le slug
@@ -279,14 +283,79 @@ test('essai image avec agrès (52-drainage) : acceptée, l\'article est rédigé
   assert.deepEqual(resultats[0].controle, { image: '/assets/blog/52-drainage/image.webp', agres: true, raison: 'tunnel niche, rampe et barre os' });
 });
 
-test('contrôle impossible (modèle en panne, verdict illisible, image absente) : publication bloquée aussi', async () => {
-  for (const [nom, outils] of [
-    ['panne', { lireImage, appelModele: async () => { throw new Error('Claude API 529'); } }],
-    ['illisible', { lireImage, appelModele: async () => ({ content: [{ type: 'text', text: 'oui' }] }) }],
-    ['absente', { lireImage: async () => { throw new Error('GitHub lecture 404'); }, appelModele: verdict(true, 'x') }],
+// --- Panne du contrôle (lot 031, D-20261215-2) : panne ≠ refus, l'article attend et repart seul
+
+const panne401 = async () => { throw new Error('Claude API 401: invalid x-api-key'); };
+
+test('panne du contrôle (401, 529, délai, verdict illisible, image absente) : « contrôle d\'image en panne », jamais « aucun agrès »', async () => {
+  for (const [nom, outils, cause] of [
+    ['401', { lireImage, appelModele: panne401 }, /clé API Claude refusée, code 401/],
+    ['403', { lireImage, appelModele: async () => { throw new Error('Claude API 403: forbidden'); } }, /clé API Claude refusée, code 403/],
+    ['529', { lireImage, appelModele: async () => { throw new Error('Claude API 529: overloaded'); } }, /Claude API 529/],
+    ['délai', { lireImage, appelModele: async () => { throw new DOMException('timeout', 'TimeoutError'); } }, /délai dépassé/],
+    ['illisible', { lireImage, appelModele: async () => ({ content: [{ type: 'text', text: 'oui' }] }) }, /réponse illisible/],
+    ['absente', { lireImage: async () => { throw new Error('GitHub lecture 404'); }, appelModele: verdict(true, 'x') }, /GitHub lecture 404/],
   ] as const) {
-    await assert.rejects(controlerImage(article12_11, outils as Parameters<typeof controlerImage>[1]), /image sans agrès Woof, publication bloquée .*contrôle impossible/, nom);
+    const alertes: { content: string }[] = [];
+    await assert.rejects(
+      controlerImage(article12_11, { ...outils, alerter: async (m: { content: string }) => void alertes.push(m) } as Parameters<typeof controlerImage>[1]),
+      /contrôle d'image en panne/,
+      nom,
+    );
+    assert.equal(alertes.length, 1, nom);
+    assert.match(alertes[0].content, /contrôle d'image en panne \(.+\) : publication du 12\/11\/2026 reportée/, nom);
+    assert.match(alertes[0].content, cause, nom);
+    assert.doesNotMatch(alertes[0].content, /aucun agrès/, nom);
+    if (nom === '401') console.log('Message #woof factice (panne) :\n' + JSON.stringify(alertes[0], null, 2));
   }
+});
+
+test('refus réel (verdict agres=false) : message de refus, pas de panne, statut « Erreur » définitif', async () => {
+  const alertes: { content: string }[] = [];
+  const planning = [{ ...article12_11 }];
+  await publierDuJour(planning, '12/11/2026', (e) => controlerImage(e, { lireImage, appelModele: verdict(false, 'pelouse vide'), alerter: async (m) => void alertes.push(m) }));
+  assert.match(alertes[0].content, /L'image prévue ne montre aucun agrès Woof \(pelouse vide\)/);
+  assert.doesNotMatch(alertes[0].content, /en panne/);
+  assert.match(planning[0].statut, /^Erreur : image sans agrès Woof/);
+  assert.equal((await publierDuJour(planning, '13/11/2026', async () => ({}))).trouves, 0, 'un vrai refus ne repart pas seul');
+});
+
+test('19/12 et 26/12 : une panne ne les marque pas « Erreur », elles repartent au passage suivant, publiées une seule fois', async () => {
+  const planning = [
+    ligne({ date: '19/12/2026', titre: 'Caniparc ou parc canin : quelle différence ?', categorie: 'Conseils', statut: 'À publier' }),
+    ligne({ date: '26/12/2026', titre: 'Faire connaître son parc canin : cartes en ligne et signalétique', categorie: 'Conseils', statut: 'À publier' }),
+  ];
+  const publies: string[] = [];
+  let enPanne = true;
+  const passage = (jour: string) =>
+    publierDuJour(planning, jour, async (e) => {
+      await controlerImage(e, { lireImage, appelModele: enPanne ? panne401 : verdict(true, 'tunnel niche'), alerter: async () => {} });
+      publies.push(e.titre);
+      return {};
+    });
+
+  for (const [panne, repare] of [['19/12/2026', '20/12/2026'], ['26/12/2026', '27/12/2026']]) {
+    const i = panne.startsWith('19') ? 0 : 1;
+    enPanne = true;
+    await passage(panne);
+    assert.match(planning[i].statut, /^En attente : contrôle d'image en panne \(clé API Claude refusée, code 401\)/, panne);
+    assert.doesNotMatch(planning[i].statut, /^Erreur/);
+    enPanne = false;
+    await passage(repare);
+    assert.equal(planning[i].statut, 'Publié', repare);
+    await passage(repare);
+  }
+  await passage('03/01/2027');
+  assert.deepEqual(publies, [planning[0].titre, planning[1].titre], 'chacune publiée une seule fois');
+});
+
+test('planning du dépôt : article copropriété replanifié au plus tard le 17/12/2026, « À publier », image prévue gardée', () => {
+  const planning: EntreePlanning[] = JSON.parse(readFileSync('src/content/planning-blog.json', 'utf8'));
+  const e = planning.find((x) => x.titre === "Parc canin en copropriété ou résidence : ce qu'il faut savoir")!;
+  const [j, m, a] = e.date.split('/');
+  assert.ok(`${a}-${m}-${j}` >= '2026-12-15' && `${a}-${m}-${j}` <= '2026-12-17', e.date);
+  assert.equal(e.statut, 'À publier');
+  assert.equal(e.image, undefined, 'image par défaut du planning, inchangée');
 });
 
 test('contrôle : sans image au planning, l\'image par défaut est contrôlée ; alerte en échec ne débloque rien', async () => {
