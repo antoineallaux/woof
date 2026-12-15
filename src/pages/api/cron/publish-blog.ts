@@ -98,6 +98,7 @@ export const GET: APIRoute = async ({ request, url }) => {
 
   const today = dateForcee || dateDuJour();
   const { planning, sha } = await lirePlanning(branch);
+  const avant = JSON.stringify(planning);
 
   const { trouves, resultats } = await publierDuJour(planning, today, async (e) => {
     // Image contrôlée avant la rédaction : sans agrès Woof, rien n'est publié (alerte #woof hors recette dry)
@@ -112,10 +113,11 @@ export const GET: APIRoute = async ({ request, url }) => {
     return { slug: article.slug, branch, sha: commit };
   });
 
-  if (trouves && !dry) {
+  // Sans changement (panne qui dure), pas de commit : pas de redéploiement chaque matin
+  if (trouves && !dry && JSON.stringify(planning) !== avant) {
     await commitGithub(PLANNING, `content: planning du blog - ${today}`, JSON.stringify(planning, null, 2) + '\n', branch, sha);
   }
 
-  const echec = resultats.some((r) => String(r.statut).startsWith('Erreur'));
+  const echec = resultats.some((r) => /^(Erreur|En attente)/.test(String(r.statut)));
   return json({ date: today, dry, branch, trouves, resultats }, echec ? 500 : 200);
 };

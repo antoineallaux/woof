@@ -1,7 +1,7 @@
 // Logique du publieur de blog (reprise du workflow n8n « Woof! Blog Auto-Publisher v5 ») :
 // filtre du planning src/content/planning-blog.json, prompt, validation MDX.
 
-// Entrée de src/content/planning-blog.json (date jj/mm/aaaa, statut « À publier », « Publié » ou « Erreur : … »)
+// Entrée de src/content/planning-blog.json (date jj/mm/aaaa, statut « À publier », « Publié », « En attente : … » ou « Erreur : … »)
 export type EntreePlanning = { date: string; titre: string; categorie: string; motCle?: string; image?: string; statut: string };
 
 // --- Nœud « Filtrer articles du jour »
@@ -15,8 +15,16 @@ export function dateDuJour(now: Date = new Date()): string {
   });
 }
 
+const iso = (d: string) => (/^\d{2}\/\d{2}\/\d{4}$/.test(d.trim()) ? d.trim().split('/').reverse().join('-') : '');
+
+// Date échue (jour passé manqué compris) et « À publier », ou « En attente » après une panne du contrôle d'image.
+// ponytail: tout le retard part en un passage, à étaler si un jour plusieurs entrées s'accumulent
 export function filtrerArticlesDuJour(items: EntreePlanning[], todayStr: string): EntreePlanning[] {
-  return items.filter((item) => (item.date || '').trim() === todayStr && (item.statut || '').trim() === 'À publier');
+  return items.filter((item) => {
+    const statut = (item.statut || '').trim();
+    const date = iso(item.date || '');
+    return (statut === 'À publier' || statut.startsWith('En attente')) && date !== '' && date <= iso(todayStr);
+  });
 }
 
 // Publie les entrées du jour et met leur statut à jour dans le planning (modifié en place)
@@ -32,7 +40,7 @@ export async function publierDuJour(
       resultats.push({ titre: e.titre, statut: 'Publié', ...(await publier(e)) });
       e.statut = 'Publié';
     } catch (err) {
-      e.statut = statutErreur(err);
+      e.statut = err instanceof PanneControle ? `En attente : ${err.message}, reprise seule au prochain passage` : statutErreur(err);
       console.error('publish-blog', e.titre, e.statut);
       resultats.push({ titre: e.titre, statut: e.statut });
     }
@@ -259,28 +267,50 @@ export function messageImageRefusee(e: EntreePlanning, image: string, raison: st
   };
 }
 
-// Contrôle avant rédaction : sans agrès (ou contrôle impossible), alerte #woof puis erreur -> statut « Erreur : … »
+// Panne du contrôle (clé refusée, réseau, délai, réponse illisible, image introuvable) : l'entrée passe « En attente »
+export class PanneControle extends Error {}
+
+// Cause courte pour #woof et le planning, sans secret : code HTTP ou nature de l'erreur, jamais d'en-tête
+export function causePanne(err: unknown): string {
+  const msg = String((err as Error)?.message || err);
+  const code = msg.match(/Claude API (\d{3})/)?.[1];
+  if (code === '401' || code === '403') return `clé API Claude refusée, code ${code}`;
+  if (code) return `Claude API ${code}`;
+  if (/Timeout|Abort/.test((err as Error)?.name || '')) return 'délai dépassé';
+  if (err instanceof SyntaxError || msg === 'verdict illisible') return 'réponse illisible';
+  return msg.slice(0, 80);
+}
+
+export function messagePanneControle(e: EntreePlanning, cause: string) {
+  return {
+    content:
+      `⚠️ Blog Woof : contrôle d'image en panne (${cause}) : publication du ${e.date} reportée, « ${e.titre} ».\n` +
+      `Rien à changer dans le planning : l'article repart seul au prochain passage du matin, une fois le contrôle réparé.`,
+  };
+}
+
+// Contrôle avant rédaction : sans agrès, alerte #woof puis erreur -> « Erreur : … » ; panne -> PanneControle
 export async function controlerImage(
   e: EntreePlanning,
   outils: {
     lireImage: (chemin: string) => Promise<Uint8Array>;
     appelModele: (requete: ReturnType<typeof requeteControleImage>) => Promise<{ content?: { type: string; text?: string }[] }>;
-    alerter?: (message: ReturnType<typeof messageImageRefusee>) => Promise<void>;
+    alerter?: (message: { content: string; embeds?: object[] }) => Promise<void>;
   },
 ) {
   const image = e.image?.trim() || IMAGE_PAR_DEFAUT;
+  const alerte = async (m: { content: string; embeds?: object[] }) =>
+    outils.alerter && outils.alerter(m).catch((err) => console.error('publish-blog: alerte #woof échouée', err));
   let verdict;
   try {
     verdict = lireVerdictImage(await outils.appelModele(requeteControleImage(await outils.lireImage(image), image)));
   } catch (err) {
-    verdict = { agres: false, raison: `contrôle impossible : ${(err as Error)?.message || err}` };
+    const cause = causePanne(err);
+    await alerte(messagePanneControle(e, cause));
+    throw new PanneControle(`contrôle d'image en panne (${cause})`);
   }
   if (verdict.agres) return { image, ...verdict };
-  if (outils.alerter) {
-    await outils.alerter(messageImageRefusee(e, image, verdict.raison, propositionImage(image, e.titre))).catch((err) =>
-      console.error('publish-blog: alerte #woof échouée', err),
-    );
-  }
+  await alerte(messageImageRefusee(e, image, verdict.raison, propositionImage(image, e.titre)));
   throw new Error(`image sans agrès Woof, publication bloquée (${image} : ${verdict.raison})`);
 }
 
