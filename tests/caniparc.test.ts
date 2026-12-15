@@ -94,7 +94,7 @@ test('article drainage-éclairage : title, H1, méta, date de mise à jour', () 
   assert.deepEqual(meta(article), {
     title: 'Drainage et éclairage d\'un parc canin en hiver | Woof!',
     h1: 'Drainage et éclairage d\'un parc canin : rester ouvert tout l\'hiver',
-    description: 'Drainage et éclairage d\'un parc canin : pente, drains, sol, horaires d\'éclairage (arrêté de 2018) et place des agrès pour l\'ouvrir toute l\'année.',
+    description: 'Drainage et éclairage d\'un parc canin : pente, drains, sol, règles d\'éclairage (arrêté de 2018) et place des agrès pour l\'ouvrir toute l\'année.',
   });
   assert.ok(meta(article).title.length <= 60 && meta(article).description.length <= 155);
   assert.match(article, /"dateModified":"2026-12-15/);
@@ -104,6 +104,14 @@ test('article drainage-éclairage : lie /caniparc/ une fois dans le texte, plus 
   const corps = article.split('<div class="prose')[1].split('<aside class="mt-12')[0];
   assert.equal(corps.split('href="/caniparc/"').length - 1, 1);
   for (const href of ['/blog/comparatif-des-revetements-de-sol-pour-un-parc-chien-collectivite-durable/', '/devis/']) assert.ok(corps.includes(`href="${href}"`), href);
+});
+
+test('article drainage-éclairage : l\'arrêté de 2018 distingue mise en lumière (b, horaires) et éclairage pour se déplacer (a)', () => {
+  const t = visible(article);
+  assert.match(t, /article 1er, a\)/);
+  assert.match(t, /Mise en lumière du parc \(b\)/);
+  assert.match(t, /article 2, II/);
+  for (const faux of [/plutôt qu'un niveau de lumière/, /oblige donc/, /fixe donc des horaires/, /Non, s'il relève/]) assert.doesNotMatch(t, faux);
 });
 
 test('/caniparc/ et article drainage-éclairage : aucun mot interdit du site', () => {
