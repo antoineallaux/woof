@@ -54,7 +54,7 @@ const steps = [
   { title: 'Identifier le besoin', desc: 'Recueillir les demandes des habitants et poser le cadre politique du projet.' },
   { title: 'Choisir le site', desc: 'Surface, accès, distance aux habitations, drainage du sol.' },
   { title: 'Cadrer le budget', desc: 'Chiffrer fourniture, livraison et pose ; identifier les financements.' },
-  { title: 'Vérifier la réglementation', desc: 'Arrêté municipal, règlement intérieur, conformité des équipements.' },
+  { title: 'Vérifier la réglementation', desc: 'Arrêté municipal, règlement intérieur, fiches techniques des équipements.' },
   { title: 'Concevoir l\'aménagement', desc: 'Plan du parc, choix des agrès et du mobilier.' },
   { title: 'Installer', desc: 'Travaux, pose des équipements, contrôle avant ouverture.' },
   { title: 'Inaugurer', desc: 'Informer les habitants et ouvrir le parc.' },
@@ -71,6 +71,10 @@ const faqs = [
   {
     q: 'Qu\'est-ce qu\'un caniparc ?',
     a: 'Un caniparc est un espace public clôturé réservé aux chiens, où ils peuvent se dépenser sans laisse sous la surveillance de leur maître. Il est souvent équipé de modules d\'agility, de bancs, d\'un panneau de règlement et de distributeurs de sacs. Pour la commune, il canalise la présence canine sur une zone dédiée.',
+  },
+  {
+    q: 'Quelles règles dans un caniparc ?',
+    a: 'Le règlement est fixé par arrêté du maire et affiché à l\'entrée. Il demande en général : un maître présent qui surveille son chien, le ramassage des déjections, un chien en bonne santé et vacciné. Les chiens de première catégorie n\'ont pas accès aux lieux publics autres que la voie publique ; ceux de deuxième catégorie y sont muselés et tenus en laisse par une personne majeure (article L211-16 du Code rural).',
   },
   {
     q: 'Quelle surface prévoir pour un caniparc ?',
@@ -94,7 +98,7 @@ const faqs = [
   },
   {
     q: 'Les équipements Woof! sont-ils garantis ?',
-    a: 'Oui, tous les équipements Woof! sont garantis 5 ans. Les agrès sont en acier galvanisé, conçus pour un usage collectif en libre accès, et l\'installation est possible sur devis.',
+    a: 'Oui, tous les équipements Woof! sont garantis 5 ans. Les agrès sont conçus pour un usage collectif en libre accès, et l\'installation est possible sur devis.',
   },
   // Achat public (lot 020) : jamais l'UGAP
   {
@@ -118,11 +122,35 @@ const faqs = [
     a: 'Installation possible sur devis : le transport et la pose sont chiffrés à part de la fourniture. Vos services techniques ou votre entreprise de travaux peuvent aussi poser les équipements à partir de la fiche technique (plan coté, massifs béton).',
   },
 ];
+
+const siteUrl = Astro.site?.origin ?? 'https://www.woof-parcs.fr';
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: 'Caniparc',
+    serviceType: 'Équipement de parcs canins',
+    description: 'Agrès d\'agility et mobilier pour créer un caniparc, garantis 5 ans ; installation possible sur devis.',
+    provider: { '@id': `${siteUrl}/#organization` },
+    areaServed: { '@type': 'Country', name: 'France' },
+    audience: { '@type': 'Audience', audienceType: 'Collectivités et sites privés accueillant des chiens' },
+    url: `${siteUrl}/caniparc/`,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Accueil', item: `${siteUrl}/` },
+      { '@type': 'ListItem', position: 2, name: 'Caniparc' },
+    ],
+  },
+];
 ---
 
 <Layout
-  title="Caniparc : équipement et aménagement pour collectivités, Woof!"
-  description="Caniparc pour votre commune : 300 à 1 500 m², de 8 000 à 45 000 €, installation possible sur devis, 6 à 12 mois de projet. Modules d'agility garantis 5 ans, devis sous 48 h."
+  title="Caniparc : comment créer et équiper un parc canin | Woof!"
+  description="Caniparc ou parc canin : définition, règles d'usage, 300 à 1 500 m², modules d'agility, budget de 8 000 à 45 000 € et étapes du projet. Devis sous 48 h."
+  schema={schemas}
 >
 
   <!-- ===== HERO ===== -->
@@ -144,10 +172,10 @@ const faqs = [
           Collectivités et sites privés
         </span>
         <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl text-white leading-tight mb-6">
-          Caniparc : équipement et aménagement pour collectivités
+          Caniparc : créer et équiper un parc canin
         </h1>
         <p class="text-white/80 text-base sm:text-lg leading-relaxed mb-8 max-w-xl">
-          Surface, modules, budget, étapes : les repères pour créer un parc canin dans votre commune. Woof! fournit et installe les équipements, garantis 5 ans.
+          Un <strong>caniparc</strong> se prépare en quatre repères, surface, modules, budget et étapes, pour créer un parc canin dans votre commune. Woof! fournit les équipements, garantis 5 ans, avec installation possible sur devis.
         </p>
         <div class="flex flex-wrap gap-3">
           <Button href="/contact/" variant="white" size="lg">
@@ -175,7 +203,7 @@ const faqs = [
       </h2>
       <div class="text-muted text-base leading-relaxed space-y-4">
         <p>
-          Un caniparc, ou parc canin, est un espace public clôturé réservé aux chiens. Ils s'y dépensent sans laisse, sous la surveillance de leur maître, sur un terrain équipé de modules d'agility et de mobilier.
+          Un caniparc, ou parc canin, est un espace public clôturé réservé aux chiens. Ils s'y dépensent sans laisse, sous la surveillance de leur maître, sur un terrain équipé de modules d'agility et de mobilier. On parle aussi d'espace canin ou d'aire canine. À ne pas confondre avec le canisite, un petit espace sanitaire où le chien fait ses besoins.
         </p>
         <p>
           Pour la commune, c'est un espace canin qui répond à une demande fréquente des habitants : il canalise la présence des chiens sur une zone dédiée, améliore la propreté des rues et crée un lieu de rencontre entre propriétaires.
@@ -184,6 +212,28 @@ const faqs = [
           Un caniparc complet comprend une clôture d'au moins 1,20 m avec un double sas d'entrée, un sol stable et drainant, des agrès d'agility, des bancs, un panneau de règlement, des poubelles et distributeurs de sacs, et si possible un point d'eau.
         </p>
       </div>
+    </div>
+  </section>
+
+  <!-- ===== RÈGLES (suite de la définition, même fond) ===== -->
+  <section class="pb-20 bg-bg">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <p class="font-bold text-xs text-primary uppercase tracking-widest mb-3">Règlement</p>
+      <h2 class="font-display font-extrabold text-3xl md:text-4xl text-text leading-tight mb-6">
+        Les règles d'usage d'un parc canin
+      </h2>
+      <p class="text-muted text-base leading-relaxed mb-4">
+        Le règlement est fixé par arrêté du maire et affiché à l'entrée, sur un <a href="/produits/panneau-info/" class="text-primary font-semibold underline">panneau d'information</a>. On y trouve le plus souvent :
+      </p>
+      <ul class="list-disc pl-6 text-muted text-base leading-relaxed space-y-2">
+        <li>un maître présent qui surveille son chien, jamais laissé seul dans l'enclos ;</li>
+        <li>le ramassage des déjections, avec sacs et poubelles sur place ;</li>
+        <li>un chien en bonne santé et à jour de ses vaccins ; les chiennes en chaleur sont souvent exclues ;</li>
+        <li>les règles nationales des chiens catégorisés : accès interdit aux chiens de première catégorie dans les lieux publics autres que la voie publique, chiens de deuxième catégorie muselés et tenus en laisse par une personne majeure (<a href="https://www.service-public.fr/particuliers/vosdroits/F1839" class="text-primary font-semibold underline">article L211-16 du Code rural</a>).</li>
+      </ul>
+      <p class="text-muted text-sm mt-6">
+        Pour aller plus loin : <a href="/blog/creation-dun-parc-chien-collectivite-ce-que-dit-la-loi/" class="text-primary font-semibold underline">ce que dit la loi</a> et <a href="/blog/hygiene-et-proprete-obligations-des-usagers-du-parc-chien-collectivite/" class="text-primary font-semibold underline">les obligations d'hygiène des usagers</a>.
+      </p>
     </div>
   </section>
 
@@ -231,7 +281,7 @@ const faqs = [
         ))}
       </div>
       <p class="text-center text-muted text-sm mt-8">
-        Emplacement, sol et clôture : <a href="/blog/quelle-surface-et-quel-emplacement-pour-un-caniparc-reussi/" class="text-primary font-semibold underline">notre guide surface et emplacement</a>.
+        Emplacement, sol et clôture : <a href="/blog/quelle-surface-et-quel-emplacement-pour-un-caniparc-reussi/" class="text-primary font-semibold underline">notre guide surface et emplacement</a> ; pour un parc ouvert l'hiver : <a href="/blog/un-caniparc-ouvert-toute-lannee-drainage-eclairage-et-revetements/" class="text-primary font-semibold underline">drainage et éclairage</a>.
       </p>
     </div>
   </section>
@@ -275,7 +325,7 @@ const faqs = [
           Les modules d'un caniparc
         </h2>
         <p class="text-muted text-base max-w-2xl mx-auto">
-          Un parcours prêt à installer pour démarrer, des agrès à l'unité pour composer votre propre parcours, et le mobilier pour l'accueil des propriétaires. Agrès en acier galvanisé, tout l'équipement garanti 5 ans, installation possible sur devis.
+          Un parcours prêt à installer pour démarrer, des agrès à l'unité pour composer votre propre parcours, et le mobilier pour l'accueil des propriétaires. Tout l'équipement est garanti 5 ans, installation possible sur devis.
         </p>
       </div>
 
