@@ -1,11 +1,11 @@
 {
   "/": {
-    "maj": "2026-12-02",
-    "empreinte": "1b3ef00b0717"
+    "maj": "2026-12-15",
+    "empreinte": "f8b0683454d5"
   },
   "/agility/": {
-    "maj": "2026-12-02",
-    "empreinte": "930be337d7c8"
+    "maj": "2026-12-15",
+    "empreinte": "102aba3c99e0"
   },
   "/blog/agility-sport-bleu-et-jaune-les-couleurs-que-voit-le-chien/": {
     "empreinte": "808e757dda3a"
@@ -167,17 +167,21 @@
     "maj": "2026-12-02",
     "empreinte": "b2fed14ea0e9"
   },
+  "/materiel-agility-professionnel/": {
+    "maj": "2026-12-15",
+    "empreinte": "06c2a1edfcf5"
+  },
   "/prix-parc-canin/": {
     "maj": "2026-12-02",
     "empreinte": "a5cd65d05b86"
   },
   "/produits/": {
-    "maj": "2026-12-02",
-    "empreinte": "01c3f0c64a19"
+    "maj": "2026-12-15",
+    "empreinte": "af63ccc62dd4"
   },
   "/produits/3-cercles-agility/": {
-    "maj": "2026-12-02",
-    "empreinte": "65863fc39f10"
+    "maj": "2026-12-15",
+    "empreinte": "83d4d1922c22"
   },
   "/produits/3-cercles/": {
     "maj": "2026-12-02",
@@ -200,8 +204,8 @@
     "empreinte": "7a6ccda49785"
   },
   "/produits/banc-agility/": {
-    "maj": "2026-12-02",
-    "empreinte": "de7058dc438d"
+    "maj": "2026-12-15",
+    "empreinte": "b1dc5a847a18"
   },
   "/produits/banc-dos/": {
     "maj": "2026-11-23",
@@ -228,12 +232,12 @@
     "empreinte": "444a7d40a59e"
   },
   "/produits/borne-urinoir-agility/": {
-    "maj": "2026-12-02",
-    "empreinte": "34c47975a597"
+    "maj": "2026-12-15",
+    "empreinte": "bb61a51ea39b"
   },
   "/produits/cerceau-agility/": {
-    "maj": "2026-12-02",
-    "empreinte": "35ac0342e065"
+    "maj": "2026-12-15",
+    "empreinte": "4c813d4d52bf"
   },
   "/produits/cerceau/": {
     "maj": "2026-12-02",
@@ -244,8 +248,8 @@
     "empreinte": "40083f24a957"
   },
   "/produits/champignons-agility/": {
-    "maj": "2026-12-02",
-    "empreinte": "e311d0997bbe"
+    "maj": "2026-12-15",
+    "empreinte": "4d73fbf51a7b"
   },
   "/produits/champignons/": {
     "maj": "2026-12-02",
@@ -256,44 +260,44 @@
     "empreinte": "8e3fec6de102"
   },
   "/produits/grande-balance-agility/": {
-    "maj": "2026-12-02",
-    "empreinte": "df691f242a93"
+    "maj": "2026-12-15",
+    "empreinte": "2d71e05479c4"
   },
   "/produits/grande-balance/": {
     "maj": "2026-12-02",
     "empreinte": "2b34611e385f"
   },
   "/produits/grande-palissade-agility/": {
-    "maj": "2026-12-02",
-    "empreinte": "ba5a47c05f69"
+    "maj": "2026-12-15",
+    "empreinte": "42534c42eec1"
   },
   "/produits/grande-palissade/": {
     "maj": "2026-12-02",
     "empreinte": "dcaa73f213d6"
   },
   "/produits/grande-passerelle-agility/": {
-    "maj": "2026-12-02",
-    "empreinte": "c65b2a537c05"
+    "maj": "2026-12-15",
+    "empreinte": "a2bb3d46bbf2"
   },
   "/produits/grande-passerelle/": {
     "maj": "2026-12-02",
     "empreinte": "be05e5fadb49"
   },
   "/produits/grande-plateforme-agility/": {
-    "maj": "2026-12-02",
-    "empreinte": "9803626ebe1f"
+    "maj": "2026-12-15",
+    "empreinte": "28bde2bed7a5"
   },
   "/produits/grande-plateforme/": {
     "maj": "2026-12-02",
     "empreinte": "6a24e916e170"
   },
   "/produits/haie-de-saut-agility/": {
-    "maj": "2026-12-02",
-    "empreinte": "d5e99d436d54"
+    "maj": "2026-12-15",
+    "empreinte": "3c695563a19d"
   },
   "/produits/haie-de-saut-reglable-agility/": {
-    "maj": "2026-12-02",
-    "empreinte": "e3b16fc451fa"
+    "maj": "2026-12-15",
+    "empreinte": "31eabaedb4c6"
   },
   "/produits/labyrinthe/": {
     "maj": "2026-12-02",
@@ -308,8 +312,8 @@
     "empreinte": "099337111667"
   },
   "/produits/panneau-info-agility/": {
-    "maj": "2026-12-02",
-    "empreinte": "a9a7f2018ca3"
+    "maj": "2026-12-15",
+    "empreinte": "6b5e5d8bc1c9"
   },
   "/produits/panneau-info/": {
     "maj": "2026-12-02",
@@ -328,8 +332,8 @@
     "empreinte": "80173a4b7008"
   },
   "/produits/passerelle-agility/": {
-    "maj": "2026-12-02",
-    "empreinte": "aa602c26b1db"
+    "maj": "2026-12-15",
+    "empreinte": "25a23d4ae238"
   },
   "/produits/passerelle/": {
     "maj": "2026-12-02",
@@ -344,24 +348,24 @@
     "empreinte": "e9687b7b4354"
   },
   "/produits/petite-balance-agility/": {
-    "maj": "2026-12-02",
-    "empreinte": "08d6fb8ed32f"
+    "maj": "2026-12-15",
+    "empreinte": "39bbf7c0eccc"
   },
   "/produits/petite-balance/": {
     "maj": "2026-12-02",
     "empreinte": "8b71bef12d50"
   },
   "/produits/petite-palissade-agility/": {
-    "maj": "2026-12-02",
-    "empreinte": "85fa084f88fd"
+    "maj": "2026-12-15",
+    "empreinte": "833cfa3e45e3"
   },
   "/produits/petite-palissade/": {
     "maj": "2026-12-02",
     "empreinte": "1eeed96f77fb"
   },
   "/produits/petite-plateforme-agility/": {
-    "maj": "2026-12-02",
-    "empreinte": "c5b5a11bf2d7"
+    "maj": "2026-12-15",
+    "empreinte": "824b6712f8a5"
   },
   "/produits/petite-plateforme/": {
     "maj": "2026-12-02",
@@ -384,8 +388,8 @@
     "empreinte": "4318eda1edcd"
   },
   "/produits/slalom-agility/": {
-    "maj": "2026-12-02",
-    "empreinte": "5b3f4bf915dc"
+    "maj": "2026-12-15",
+    "empreinte": "a40be62c1fa5"
   },
   "/produits/slalom/": {
     "maj": "2026-12-02",
@@ -404,12 +408,12 @@
     "empreinte": "c03a705535b0"
   },
   "/produits/tunnel-maison-agility/": {
-    "maj": "2026-12-02",
-    "empreinte": "1c04d03d5df1"
+    "maj": "2026-12-15",
+    "empreinte": "2108e39b1add"
   },
   "/produits/tunnel-maison-xl-agility/": {
-    "maj": "2026-12-02",
-    "empreinte": "f54540f42dc6"
+    "maj": "2026-12-15",
+    "empreinte": "98038fae4212"
   },
   "/produits/tunnel-maison-xl/": {
     "maj": "2026-12-02",

@@ -212,6 +212,7 @@ const schemas = [productSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : 
         {gamme && autreGamme && (
           <div class="text-sm text-muted font-body flex flex-col gap-1" data-gammes>
             <p>Gamme <a href={pagesGamme[gamme].href} class="text-primary font-semibold underline">{pagesGamme[gamme].texte}</a>.</p>
+            {sport && <p>Vue de près : <a href="/materiel-agility-professionnel/" class="text-primary font-semibold underline">matériel agility professionnel Woof! Agility Sport</a>.</p>}
             <p>Autre gamme : <a href={pagesGamme[autreGamme].href} class="text-primary font-semibold underline">{pagesGamme[autreGamme].texte}</a>{equivalent && <>, dont <a href={`/produits/${equivalent.id}/`} class="text-primary font-semibold underline">{equivalent.data.name.split(' - ')[0]}</a></>}.</p>
           </div>
         )}

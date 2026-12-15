@@ -17,6 +17,7 @@ export const GET: APIRoute = async () => {
     '',
     `- [Accueil](${site}/) : présentation des parcours canins agility pour collectivités`,
     `- [Nos produits](${site}/produits/) : catalogue complet`,
+    `- [Matériel agility professionnel](${site}/materiel-agility-professionnel/) : la gamme Woof! Agility Sport vue de près`,
     `- [L'Agility](${site}/agility/) : guide complet de l'agility canine en collectivité`,
     `- [Qui sommes-nous](${site}/qui-sommes-nous/) : histoire et valeurs de la marque`,
     `- [Contact](${site}/contact/) : demande de devis gratuit (réponse en 48h)`,
