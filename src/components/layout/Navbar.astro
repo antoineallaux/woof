@@ -2,6 +2,7 @@
 const navLinks = [
   { label: 'Accueil', href: '/' },
   { label: 'Nos Produits', href: '/produits/' },
+  { label: 'Matériel agility pro', href: '/materiel-agility-professionnel/' },
   { label: "L'Agility", href: '/agility/' },
   { label: 'Caniparc', href: '/caniparc/' },
   { label: 'Qui sommes-nous', href: '/qui-sommes-nous/' },
@@ -17,12 +18,12 @@ const currentPath = Astro.url.pathname;
         <img src="/assets/logo-header-woof.webp" alt="Woof! - Parcours Canin Agility" width="400" height="132" class="h-9 w-auto" />
       </a>
 
-      <nav class="hidden md:flex items-center gap-6" aria-label="Navigation principale">
+      <nav class="hidden lg:flex items-center gap-5 xl:gap-6" aria-label="Navigation principale">
         {navLinks.map(({ label, href }) => (
           <a
             href={href}
             class:list={[
-              'font-body font-semibold text-sm transition-colors',
+              'font-body font-semibold text-sm whitespace-nowrap transition-colors',
               currentPath === href ? 'text-primary-dark' : 'text-text/70 hover:text-primary',
             ]}
           >
@@ -31,8 +32,8 @@ const currentPath = Astro.url.pathname;
         ))}
       </nav>
 
-      <div class="hidden md:flex items-center gap-3">
-        <a href="tel:+33184602330" class="text-sm font-semibold text-muted hover:text-primary transition-colors">
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="tel:+33184602330" class="hidden xl:inline whitespace-nowrap text-sm font-semibold text-muted hover:text-primary transition-colors">
           +33 1 84 60 23 30
         </a>
         <a href="/devis/" class="relative p-2 text-text/70 hover:text-primary transition-colors" aria-label="Votre sélection pour devis">
@@ -49,7 +50,7 @@ const currentPath = Astro.url.pathname;
         </a>
       </div>
 
-      <div class="flex md:hidden items-center gap-1">
+      <div class="flex lg:hidden items-center gap-1">
         <a href="/devis/" class="relative p-2 text-text/70 hover:text-primary transition-colors" aria-label="Votre sélection pour devis">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007Z" />
@@ -70,7 +71,7 @@ const currentPath = Astro.url.pathname;
     </div>
   </div>
 
-  <div id="mobile-menu" class="hidden md:hidden border-t border-primary-light bg-bg px-4 py-4">
+  <div id="mobile-menu" class="hidden lg:hidden border-t border-primary-light bg-bg px-4 py-4">
     <nav class="flex flex-col gap-3" aria-label="Menu mobile">
       {navLinks.map(({ label, href }) => (
         <a href={href} class="font-semibold text-sm py-2 text-text/80 hover:text-primary transition-colors">

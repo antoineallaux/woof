@@ -14,6 +14,7 @@ Woof! n'est pas un parc de loisirs canin ni un service de promenade ou de garde 
 
 - [Accueil](https://www.woof-parcs.fr/) : présentation des parcours canins agility pour collectivités
 - [Nos produits](https://www.woof-parcs.fr/produits/) : catalogue complet (obstacles de saut, tunnels, balances, passerelles, plateformes, mobilier)
+- [Matériel agility professionnel](https://www.woof-parcs.fr/materiel-agility-professionnel/) : la gamme Woof! Agility Sport vue de près (surfaces antidérapantes, bleu et jaune, matériaux)
 - [L'Agility](https://www.woof-parcs.fr/agility/) : guide complet de l'agility canine en collectivité
 - [Qui sommes-nous](https://www.woof-parcs.fr/qui-sommes-nous/) : histoire et valeurs de la marque
 - [Blog](https://www.woof-parcs.fr/blog/) : conseils d'aménagement, réglementation, bien-être animal

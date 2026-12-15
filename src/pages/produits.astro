@@ -25,24 +25,52 @@ const categories = [
   title="Équipements d'agility canine garantis 5 ans | Woof!"
   description="Sauts, tunnels, passerelles, balances, plateformes, mobilier et parcours complets pour collectivités. Fabriqués en Europe, garantis 5 ans."
 >
-  <section class="py-16 bg-bg">
+  <!-- Haut de page, piste 3 (D-20261215-1) : les deux gammes face à face, sans cote -->
+  <section class="pt-12 pb-10 bg-bg text-center" data-fourche>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <p class="font-bold text-xs text-primary uppercase tracking-widest mb-3">Nos produits</p>
+      <h1 class="font-display font-extrabold text-3xl md:text-5xl text-text leading-tight mb-3">
+        Matériel agility chien et équipement de parc canin
+      </h1>
+      <p class="font-display font-extrabold text-xl md:text-2xl text-primary-darker">Quel parc voulez-vous créer ?</p>
+      <div class="grid md:grid-cols-[1fr_70px_1fr] items-stretch mt-8 text-left">
+        <a href="/materiel-agility-professionnel/" class="flex flex-col rounded-3xl p-5 md:p-8 bg-[#1D4E86] text-white no-underline">
+          <div class="rounded-2xl h-44 md:h-64 bg-[#E9F1FA] flex items-center justify-center mb-5">
+            <img src="/assets/products/FC-105.webp" alt="Grande Passerelle Agility Sport de Woof!" width="1600" height="1200" class="h-[92%] w-auto object-contain mix-blend-multiply" />
+          </div>
+          <p class="font-display font-extrabold text-xs uppercase tracking-widest text-[#E3B24C] mb-2">Un vrai parcours d'agility</p>
+          <h2 class="font-display font-extrabold text-3xl">Agility Sport</h2>
+          <p class="font-bold opacity-80 mt-1 mb-4">Nouveau · {products.filter((p) => p.data.gamme === 'Agility Sport').length} références</p>
+          <ul class="list-disc pl-5 grid gap-1.5 mb-6">
+            <li>Dimensions proches de l'agility de compétition</li>
+            <li>Bleu et jaune pour la vision du chien</li>
+            <li>Époxy antidérapant, visserie inox 304 anti-vol</li>
+          </ul>
+          <span class="mt-auto text-center font-bold rounded-lg px-6 py-3 bg-[#E3B24C] text-text">Choisir Agility Sport</span>
+        </a>
+        <div class="self-center justify-self-center my-3 w-13 h-13 rounded-full bg-white border-2 border-primary-light font-display font-extrabold text-muted flex items-center justify-center" aria-hidden="true">ou</div>
+        <a href="/jeux-pour-chien-exterieur/" class="flex flex-col rounded-3xl p-5 md:p-8 bg-white border-2 border-primary-light text-text no-underline">
+          <div class="rounded-2xl h-44 md:h-64 bg-surface flex items-center justify-center mb-5">
+            <img src="/assets/products/AG35.webp" alt="Parcours Dog Park 1, gamme Agility Loisir de Woof!" width="1600" height="1200" class="h-[92%] w-auto object-contain mix-blend-multiply" />
+          </div>
+          <p class="font-display font-extrabold text-xs uppercase tracking-widest text-primary mb-2">Un espace de jeu et de découverte</p>
+          <h2 class="font-display font-extrabold text-3xl">Agility Loisir</h2>
+          <p class="font-bold text-muted mt-1 mb-4">{products.filter((p) => p.data.gamme === 'Agility Loisir').length} références</p>
+          <ul class="list-disc pl-5 grid gap-1.5 mb-6">
+            <li>Formes ludiques : pattes, os, tunnels niche</li>
+            <li>Parcours prêts à installer Dog Park 1, 2 et 3</li>
+            <li>Garantie 5 ans</li>
+          </ul>
+          <span class="mt-auto text-center font-bold rounded-lg px-6 py-3 bg-primary text-white">Choisir Agility Loisir</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="pb-16 bg-bg">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-      <div class="mb-10">
-        <p class="font-bold text-xs text-primary uppercase tracking-widest mb-3">Notre gamme</p>
-        <h1 class="font-display font-extrabold text-4xl text-text mb-4">
-          Équipements d'agility canine pour collectivités
-        </h1>
-        <p class="text-muted text-base max-w-2xl">
-          Chaque obstacle est pensé pour un usage intensif en espace public, en deux gammes.
-        </p>
-        <p class="text-muted text-base max-w-2xl mt-3" data-gamme="Agility Sport">
-          Nouveau : la gamme <a href="/agility/#agility-sport" class="text-primary font-semibold underline">Woof! Agility Sport</a>, 19 agrès en bleu et jaune, deux couleurs que le chien distingue bien, aux dimensions comparées au règlement d'agility FCI. Structure en acier Q235, cataphorèse et peinture poudre, coloris vert sapin RAL 6009, visserie inox 304 anti-vol, fiche technique PDF pour chaque référence, prix sur devis.
-        </p>
-        <p class="text-muted text-base max-w-2xl mt-3" data-gamme-loisir>
-          La gamme <a href="/jeux-pour-chien-exterieur/" class="text-primary font-semibold underline">Woof! Agility Loisir</a> réunit les jeux pour chien en extérieur aux formes ludiques et les parcours prêts à installer, fabriqués en Europe et garantis 5 ans.
-        </p>
-      </div>
+      <h2 class="font-display font-extrabold text-2xl text-text mb-4">Tout le catalogue d'équipement de parc canin</h2>
 
       <!-- Category filters -->
       <div class="flex flex-wrap gap-2 mb-10" id="filters" role="group" aria-label="Filtrer par catégorie">
