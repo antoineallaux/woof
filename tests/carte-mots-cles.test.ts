@@ -96,6 +96,12 @@ test('build : dans le texte des articles, un lien vers une page cible a pour tex
   assert.deepEqual(fautes, []);
 });
 
+test('Herkules et Woof : aucun lien ajouté vers herkules-fitness.com (décision du 16/12, Q-20261216-33)', () => {
+  assert.match(section('Herkules et Woof'), /aucun renvoi ni lien ajouté/i);
+  const liens = [...sitemap(), ...horsIndex].flatMap((p) => [...html(p).matchAll(/href="(https?:\/\/(?:www\.)?herkules-fitness\.com[^"]*)"/g)].map((m) => `${p} → ${m[1]}`));
+  assert.deepEqual(liens, ['/qui-sommes-nous/ → https://www.herkules-fitness.com']);
+});
+
 test('fusions : redirection 301 vers l\'article gardé, ancien article retiré', () => {
   const redirections = JSON.parse(readFileSync('vercel.json', 'utf8')).redirects as { source: string; destination: string; permanent: boolean }[];
   for (const [ancienne, nouvelle] of fusions) {

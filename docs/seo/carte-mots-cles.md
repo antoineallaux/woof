@@ -2,6 +2,10 @@
 
 À quoi elle sert : chaque page indexable vise **un mot-clé principal qu'aucune autre page ne vise**, plus 2 ou 3 secondaires, eux aussi à elle seule. Fini les 4 à 9 pages Woof! qui se disputaient la même requête agility.
 
+## Herkules et Woof
+
+Décision d'Antoine du 16/12/2026 (Q-20261216-33, choix 3 « On garde les deux comme aujourd'hui ») : sur l'agility, rien ne change entre herkules-fitness.com et woof-parcs.fr. Aucun renvoi ni lien ajouté entre les deux sites, aucune page d'un site réorientée à cause de l'autre. La cannibalisation se règle seulement entre les pages de woof-parcs.fr. Seul lien existant, gardé tel quel : la page /qui-sommes-nous/ vers l'accueil d'Herkules (contrôlé par le test).
+
 ## Règles
 
 - **Une requête, une page.** Un mot-clé (principal ou secondaire) n'apparaît qu'une fois dans cette carte. Le test `tests/carte-mots-cles.test.ts` échoue sinon. Il compare les requêtes en minuscules, sans accents, sans les petits mots (de, du, pour, un…) et sans le « s » du pluriel : « parc agility pour chien » et « parcs agility chien » sont la même requête.
