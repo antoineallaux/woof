@@ -77,6 +77,7 @@ export default config({
           ],
           defaultValue: 'Guide Pratique',
         }),
+        noindex: fields.checkbox({ label: 'Hors index (article pour particuliers)', defaultValue: false }),
         content: fields.mdx({ label: 'Contenu' }),
       },
     }),

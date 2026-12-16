@@ -79,7 +79,8 @@ test('Agility Loisir : les pages AG restent à leur adresse, produit AG, gamme A
     assert.match(d.ref, /^AG/, slug);
     assert.ok(existsSync(`dist/client/produits/${slug}/index.html`), slug);
   }
-  assert.ok(html('jeux-pour-chien-exterieur').includes('href="/agility/#agility-sport"'));
+  // Les liens vers la gamme Sport mènent à sa vitrine (carte des mots-clés, D-20261216-8)
+  assert.ok(html('jeux-pour-chien-exterieur').includes('href="/materiel-agility-professionnel/"'));
   assert.ok(html('agility').includes('href="/jeux-pour-chien-exterieur/"'));
 });
 
@@ -87,7 +88,7 @@ test('Agility Sport : titre, méta, première phrase avec Woof!, FAQ de 4 à 6 q
   for (const { slug, data } of fiches) {
     const page = html(`produits/${slug}`);
     assert.ok(data.seoTitle.length <= 60 && data.seoTitle.includes('agility'), slug);
-    assert.ok(page.includes(`<title>${data.seoTitle}</title>`), slug);
+    assert.ok(page.includes(`<title>${data.seoTitle.replace(/'/g, '&#39;')}</title>`), slug);
     assert.ok(data.description.length <= 160 && data.description.includes('Woof!'), slug);
     assert.match(data.longDescription.split('. ')[0], /Agility Sport de Woof!/, slug);
     assert.ok(data.faq.length >= 4 && data.faq.length <= 6, slug);

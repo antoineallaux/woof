@@ -36,4 +36,6 @@ pnpm-debug.log*
 /woof-homepage-full.png
 
 # docs stratégiques hors repo public (déplacés dans ~/Projects/woof-docs-prives)
-docs/
+docs/*
+# sauf la carte des mots-clés (D-20261216-8)
+!docs/seo/

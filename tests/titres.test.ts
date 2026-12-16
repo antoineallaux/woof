@@ -23,12 +23,12 @@ const pages = {
     description: "Quoi contrôler et quand : la checklist d'entretien d'un parc canin (agrès, sol, clôture), semaine, mois, trimestre et année, plus le registre et le budget.",
   },
   produits: {
-    title: "Équipements d'agility canine garantis 5 ans | Woof!",
-    description: 'Sauts, tunnels, passerelles, balances, plateformes, mobilier et parcours complets pour collectivités. Fabriqués en Europe, garantis 5 ans.',
+    title: 'Matériel agility chien et équipement de parc canin | Woof!',
+    description: 'Matériel agility chien pour collectivités : sauts, tunnels, passerelles, balances, mobilier et parcours complets, gammes Agility Sport et Loisir.',
   },
   agility: {
     title: 'Parcours agility chien pour collectivités | Woof!',
-    description: "3 parcours agility prêts à installer (Dog Park 1, 2 et 3) et des agrès à l'unité en acier galvanisé pour l'espace canin de votre commune. Devis en 48h.",
+    description: "Parcours agility chien pour votre commune : 3 parcours Dog Park prêts à installer et des agrès à l'unité, gammes Loisir et Sport. Devis en 48 h.",
   },
 };
 
