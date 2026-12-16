@@ -124,7 +124,7 @@ Décision d'Antoine du 16/12/2026 (Q-20261216-33, choix 3 « On garde les deux c
 | /produits/tunnel-maison-xl/ | tunnel maison xl parc canin | tunnel maison xl agility loisir; tunnel maison xl woof | appui → /jeux-pour-chien-exterieur/ | non mesuré |
 | /produits/tunnel-maison/ | tunnel maison parc canin | tunnel maison agility loisir; tunnel maison woof | appui → /jeux-pour-chien-exterieur/ | non mesuré |
 | /produits/tunnel-milou/ | tunnel milou parc canin | tunnel milou agility loisir; tunnel milou woof | appui → /jeux-pour-chien-exterieur/ | non mesuré |
-| /produits/tunnel-niche/ | tunnel niche parc canin | niche tunnel; tunnel pour chien | appui → /jeux-pour-chien-exterieur/ | non mesuré (Search Console : « niche tunnel » au 4e rang) |
+| /produits/tunnel-niche/ | tunnel niche parc canin | niche tunnel; tunnel pour chien | appui → /jeux-pour-chien-exterieur/ | non mesuré |
 | /produits/tunnel-rex/ | tunnel rex parc canin | tunnel rex agility loisir; tunnel rex woof | appui → /jeux-pour-chien-exterieur/ | non mesuré |
 
 ## Pages hors index (noindex, follow ; retirées du plan du site, gardées en ligne)
