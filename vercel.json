@@ -60,6 +60,14 @@
     { "source": "/blog/paroles-de-riverains-limpact-positif-du-parc-canin-sur-le-quartier", "destination": "/blog/urbanisme-implanter-un-parc-chien-collectivite-sans-gener-le-voisinage/", "permanent": true },
     { "source": "/blog/paroles-de-riverains-limpact-positif-du-parc-canin-sur-le-quartier/", "destination": "/blog/urbanisme-implanter-un-parc-chien-collectivite-sans-gener-le-voisinage/", "permanent": true },
     { "source": "/blog/un-educateur-donne-son-avis-sur-les-modules-dagility-en-libre-acces", "destination": "/blog/comment-debuter-avec-son-chien-dans-un-parc-canin-dagility/", "permanent": true },
-    { "source": "/blog/un-educateur-donne-son-avis-sur-les-modules-dagility-en-libre-acces/", "destination": "/blog/comment-debuter-avec-son-chien-dans-un-parc-canin-dagility/", "permanent": true }
+    { "source": "/blog/un-educateur-donne-son-avis-sur-les-modules-dagility-en-libre-acces/", "destination": "/blog/comment-debuter-avec-son-chien-dans-un-parc-canin-dagility/", "permanent": true },
+    { "source": "/blog/bien-etre-animal-lessor-des-zones-dagility-en-collectivite", "destination": "/blog/les-tendances-2026-de-lagility-en-parc-chien-collectivite/", "permanent": true },
+    { "source": "/blog/bien-etre-animal-lessor-des-zones-dagility-en-collectivite/", "destination": "/blog/les-tendances-2026-de-lagility-en-parc-chien-collectivite/", "permanent": true },
+    { "source": "/blog/equipements-de-parc-pour-chien-pourquoi-choisir-le-pehd-et-lacier-", "destination": "/blog/parc-canin-guide-dachat-des-meilleurs-modules-dagility-en-acier/", "permanent": true },
+    { "source": "/blog/equipements-de-parc-pour-chien-pourquoi-choisir-le-pehd-et-lacier-/", "destination": "/blog/parc-canin-guide-dachat-des-meilleurs-modules-dagility-en-acier/", "permanent": true },
+    { "source": "/blog/pourquoi-varier-les-obstacles-dagility-en-parc-chien-collectivite", "destination": "/blog/quels-sont-les-cinq-obstacles-incontournables-dans-un-parc-agility-canin/", "permanent": true },
+    { "source": "/blog/pourquoi-varier-les-obstacles-dagility-en-parc-chien-collectivite/", "destination": "/blog/quels-sont-les-cinq-obstacles-incontournables-dans-un-parc-agility-canin/", "permanent": true },
+    { "source": "/blog/prevention-des-nuisances-sonores-autour-du-parc-canin", "destination": "/blog/urbanisme-implanter-un-parc-chien-collectivite-sans-gener-le-voisinage/", "permanent": true },
+    { "source": "/blog/prevention-des-nuisances-sonores-autour-du-parc-canin/", "destination": "/blog/urbanisme-implanter-un-parc-chien-collectivite-sans-gener-le-voisinage/", "permanent": true }
   ]
 }

@@ -47,7 +47,7 @@ const related = allProducts
 
 // Liens croisés entre gammes : même nom de vente, sauf la haie réglable (AG17 Barre de Saut 5 Niveaux)
 const pagesGamme: Record<string, { href: string; texte: string }> = {
-  'Agility Sport': { href: '/agility/#agility-sport', texte: 'Woof! Agility Sport : agrès aux dimensions comparées au règlement FCI, fiche technique PDF' },
+  'Agility Sport': { href: '/materiel-agility-professionnel/', texte: 'Woof! Agility Sport : matériel agility professionnel, agrès aux dimensions comparées au règlement FCI, fiche technique PDF' },
   'Agility Loisir': { href: '/jeux-pour-chien-exterieur/', texte: 'Woof! Agility Loisir : jeux pour chien en extérieur, formes ludiques et parcours prêts à installer' },
 };
 const autreGamme = gamme === 'Agility Sport' ? 'Agility Loisir' : gamme === 'Agility Loisir' ? 'Agility Sport' : undefined;
@@ -63,10 +63,13 @@ const categoryLabels: Record<string, string> = {
 
 const siteUrl = Astro.site?.origin ?? 'https://www.woof-parcs.fr';
 
-// Matériau déduit des descriptions (acier galvanisé / PEHD / bois)
+// Agility Loisir et mobilier : requête « <nom> parc canin » (docs/seo/carte-mots-cles.md) ; Agility Sport : seoTitle de la fiche
+const titreLoisir = `${name} : ${category === 'mobilier' ? 'mobilier' : slug.startsWith('parcours-agility-') ? 'parcours tout-en-un' : 'agrès'} pour parc canin | Woof!`;
+
+// Matériau déduit des descriptions (acier / PEHD / bois)
 const fullText = `${description} ${longDescription}`.toLowerCase();
 const materials = [
-  fullText.includes('acier') && 'Acier galvanisé thermolaqué',
+  fullText.includes('acier') && 'Acier thermolaqué',
   fullText.includes('pehd') && 'PEHD (polyéthylène haute densité)',
   fullText.includes('bois') && 'Bois',
 ].filter(Boolean);
@@ -123,7 +126,7 @@ const faqSchema = faq.length > 0 ? {
 const schemas = [productSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : [])];
 ---
 
-<Layout title={seoTitle ?? `${name} | Woof!`} description={description} ogImage={image} schema={schemas}>
+<Layout title={seoTitle ?? titreLoisir} description={description} ogImage={image} schema={schemas}>
   <!-- Breadcrumb -->
   <nav class="max-w-6xl mx-auto px-4 pt-28 pb-4 text-sm text-muted font-body" aria-label="Fil d'Ariane">
     <ol class="flex items-center gap-2">
@@ -212,7 +215,6 @@ const schemas = [productSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : 
         {gamme && autreGamme && (
           <div class="text-sm text-muted font-body flex flex-col gap-1" data-gammes>
             <p>Gamme <a href={pagesGamme[gamme].href} class="text-primary font-semibold underline">{pagesGamme[gamme].texte}</a>.</p>
-            {sport && <p>Vue de près : <a href="/materiel-agility-professionnel/" class="text-primary font-semibold underline">matériel agility professionnel Woof! Agility Sport</a>.</p>}
             <p>Autre gamme : <a href={pagesGamme[autreGamme].href} class="text-primary font-semibold underline">{pagesGamme[autreGamme].texte}</a>{equivalent && <>, dont <a href={`/produits/${equivalent.id}/`} class="text-primary font-semibold underline">{equivalent.data.name.split(' - ')[0]}</a></>}.</p>
           </div>
         )}

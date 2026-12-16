@@ -4,6 +4,7 @@ import Layout from '../layouts/Layout.astro';
 import Badge from '../components/ui/Badge.astro';
 import Button from '../components/ui/Button.astro';
 import CTAFinal from '../components/sections/CTAFinal.astro';
+import FAQSection from '../components/sections/FAQSection.astro';
 import { getCollection } from 'astro:content';
 
 const produits = await getCollection('products');
@@ -17,11 +18,30 @@ const differences = [
   { critere: 'Délai de fabrication', loisir: '3 à 4 semaines en coloris standard, 12 à 15 en coloris spécial', sport: '3 à 4 semaines en coloris standard' },
   { critere: 'Prix', loisir: 'Sur devis', sport: 'Sur devis' },
 ];
+
+// Faits repris des fiches et de /agility/ (D-20261216-8) : rien d'autre
+const faqs = [
+  { q: 'Quels jeux pour chien en extérieur pour un parc public ?', a: `La gamme Woof! Agility Loisir compte ${loisir.length} références : sauts, tunnels, plateformes, cerceaux, obstacles en forme d'os, de pattes ou de triangles, et trois parcours Dog Park prêts à installer. On les combine pour créer une aire de jeux pour chien dans un parc public, un caniparc ou un camping.` },
+  { q: 'Quelle différence avec la gamme Agility Sport ?', a: "Agility Loisir privilégie le jeu et les formes ludiques. Agility Sport réunit des agrès de parcours d'agility aux dimensions comparées au règlement de la FCI, en bleu et jaune sur structure vert sapin. Les deux gammes se combinent dans un même parc." },
+  { q: 'Quelle surface faut-il pour un parcours pour chien ?', a: 'Un parcours d\'agility pour collectivité s\'installe à partir de 30 m². Les parcours prêts à installer mesurent 5,48 × 4,11 m (Dog Park 1), 4,96 × 3,20 m (Dog Park 2) et 2,58 × 2,51 m (Dog Park 3).' },
+  { q: 'Quelle garantie et quel délai de fabrication ?', a: 'Les équipements Agility Loisir sont garantis 5 ans. Comptez 3 à 4 semaines de fabrication en coloris standard, 12 à 15 en coloris spécial. Le transport et la pose sont en plus, sur devis.' },
+  { q: 'Où trouver les dimensions de chaque jeu ?', a: "Chaque fiche produit donne l'emprise au sol, la hauteur et les massifs béton, avec une fiche technique PDF à joindre au dossier des services techniques." },
+];
+
+const siteUrl = Astro.site?.origin ?? 'https://www.woof-parcs.fr';
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: 'Woof! Agility Loisir : jeux pour chien extérieur',
+  numberOfItems: loisir.length,
+  itemListElement: loisir.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.data.name, url: `${siteUrl}/produits/${p.id}/` })),
+};
 ---
 
 <Layout
   title="Jeux pour chien extérieur : gamme Agility Loisir | Woof!"
   description="Jeux pour chien extérieur Woof! Agility Loisir : 38 agrès et parcours pour créer une aire de jeux pour chien en collectivité. Garantie 5 ans, devis gratuit."
+  schema={[schema]}
 >
   <section class="pt-28 pb-16 bg-bg">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -34,7 +54,7 @@ const differences = [
           La gamme Woof! Agility Loisir réunit {loisir.length} jeux pour chien en extérieur : sauts, tunnels, plateformes et cerceaux, dont des obstacles en forme d'os, de pattes ou de triangles, et trois parcours Dog Park prêts à installer. Ils servent à aménager une aire de jeux pour chien dans un parc public, un caniparc ou un espace d'accueil.
         </p>
         <p class="text-muted text-base leading-relaxed">
-          Les équipements Agility Loisir sont garantis 5 ans ; l'installation est possible sur devis. Pour des agrès aux dimensions de l'agility de compétition, voir la gamme <a href="/agility/#agility-sport" class="text-primary font-semibold underline">Woof! Agility Sport</a> ({sport} références).
+          Les équipements Agility Loisir sont garantis 5 ans ; l'installation est possible sur devis. Pour des agrès aux dimensions de l'agility de compétition, voir le <a href="/materiel-agility-professionnel/" class="text-primary font-semibold underline">matériel agility professionnel Woof! Agility Sport</a> ({sport} références). Pour un parcours complet, voir aussi notre <a href="/agility/" class="text-primary font-semibold underline">parcours agility chien pour collectivités</a>.
         </p>
       </div>
 
@@ -60,7 +80,7 @@ const differences = [
             <tr class="bg-surface text-left">
               <th scope="col" class="px-4 py-3 font-semibold text-text"></th>
               <th scope="col" class="px-4 py-3 font-semibold text-text">Agility Loisir</th>
-              <th scope="col" class="px-4 py-3 font-semibold text-text"><a href="/agility/#agility-sport" class="text-primary underline">Agility Sport</a></th>
+              <th scope="col" class="px-4 py-3 font-semibold text-text"><a href="/materiel-agility-professionnel/" class="text-primary underline">Agility Sport</a></th>
             </tr>
           </thead>
           <tbody>
@@ -82,5 +102,6 @@ const differences = [
     </div>
   </section>
 
+  <FAQSection faqs={faqs} title="Jeux pour chien en extérieur : questions fréquentes" />
   <CTAFinal />
 </Layout>

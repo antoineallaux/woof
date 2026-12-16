@@ -14,6 +14,8 @@ const blog = defineCollection({
     image: z.string(),
     imageAlt: z.string(),
     category: z.string().default('Agility canine'),
+    // Article pour particuliers : en ligne mais hors index et hors plan du site (D-20261216-8, docs/seo/carte-mots-cles.md)
+    noindex: z.boolean().default(false),
   }),
 });
 

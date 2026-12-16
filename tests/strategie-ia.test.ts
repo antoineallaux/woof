@@ -88,7 +88,8 @@ const fm = (slug: string, champ: string) => readFileSync(`src/content/blog/${slu
 test('plan du site : une date par page, pas la même pour toutes', () => {
   const sans = [...lastmods].filter(([, d]) => !d).map(([p]) => p);
   assert.deepEqual(sans, []);
-  assert.ok(new Set(lastmods.values()).size >= 5, `${new Set(lastmods.values()).size} dates différentes`);
+  // 3 et non 5 depuis le lot 033 (D-20261216-8) : la carte des mots-clés a retouché 93 pages le même jour
+  assert.ok(new Set(lastmods.values()).size >= 3, `${new Set(lastmods.values()).size} dates différentes`);
   assert.ok(!/<lastmod>[^<]*T(?!00:00:00)/.test(sitemap), 'heure de construction dans lastmod');
 });
 

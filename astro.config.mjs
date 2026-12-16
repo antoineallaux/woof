@@ -14,6 +14,8 @@ const dateArticle = (slug) => {
   const fm = readFileSync(`src/content/blog/${slug}.mdx`, 'utf8').split('---')[1];
   return (fm.match(/^updatedDate:\s*['"]?([\d-]{10})/m) ?? fm.match(/^pubDate:\s*['"]?([\d-]{10})/m))[1];
 };
+// Article pour particuliers (noindex: true) : hors du plan du site, D-20261216-8
+const horsIndex = (slug) => /^noindex:\s*true\s*$/m.test(readFileSync(`src/content/blog/${slug}.mdx`, 'utf8').split('---')[1]);
 const dernierArticle = () => readdirSync('src/content/blog').map((f) => dateArticle(f.replace(/\.mdx$/, ''))).sort().at(-1);
 const lastmod = (chemin) => {
   if (chemin === '/blog/') return dernierArticle();
@@ -32,10 +34,13 @@ export default defineConfig({
     react(),
     keystatic(),
     mdx(),
-    // pages légales exclues : bloquées par robots.txt, incohérent de les déclarer
+    // pages légales exclues : bloquées par robots.txt, incohérent de les déclarer ; pages en noindex exclues
     sitemap({
-      filter: (page) =>
-        !['/cgv/', '/confidentialite/', '/mentions-legales/'].some((p) => page.endsWith(p)),
+      filter: (page) => {
+        const chemin = new URL(page).pathname;
+        const article = chemin.match(/^\/blog\/([^/]+)\/$/);
+        return !['/cgv/', '/confidentialite/', '/mentions-legales/', '/devis/'].includes(chemin) && !(article && horsIndex(article[1]));
+      },
       serialize: (item) => ({ ...item, lastmod: lastmod(new URL(item.url).pathname) }),
     }),
   ],
