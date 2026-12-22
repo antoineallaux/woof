@@ -349,12 +349,12 @@ test('19/12 et 26/12 : une panne ne les marque pas « Erreur », elles repartent
   assert.deepEqual(publies, [planning[0].titre, planning[1].titre], 'chacune publiée une seule fois');
 });
 
-test('planning du dépôt : article copropriété replanifié au plus tard le 17/12/2026, « À publier », image prévue gardée', () => {
+test('planning du dépôt : article copropriété replanifié au plus tard le 17/12/2026, « Publié » depuis, image prévue gardée', () => {
   const planning: EntreePlanning[] = JSON.parse(readFileSync('src/content/planning-blog.json', 'utf8'));
   const e = planning.find((x) => x.titre === "Parc canin en copropriété ou résidence : ce qu'il faut savoir")!;
   const [j, m, a] = e.date.split('/');
   assert.ok(`${a}-${m}-${j}` >= '2026-12-15' && `${a}-${m}-${j}` <= '2026-12-17', e.date);
-  assert.equal(e.statut, 'À publier');
+  assert.equal(e.statut, 'Publié');
   assert.equal(e.image, undefined, 'image par défaut du planning, inchangée');
 });
 

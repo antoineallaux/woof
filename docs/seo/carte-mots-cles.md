@@ -39,7 +39,8 @@ Décision d'Antoine du 16/12/2026 (Q-20261216-33, choix 3 « On garde les deux c
 | /blog/agility-sport-surfaces-antiderapantes-epoxy-et-lattes/ | agility antidérapant | époxy antidérapant; lattes antidérapantes palissade | appui → /materiel-agility-professionnel/ | < 10 ou non mesuré |
 | /blog/bailleurs-sociaux-un-espace-canin-en-pied-dimmeuble-bonne-idee/ | espace canin pied d'immeuble | bailleur social parc canin; parc canin résidence | appui → /caniparc/ | < 10 ou non mesuré |
 | /blog/budget-participatif-faire-elire-un-projet-de-caniparc-dans-sa-ville/ | budget participatif caniparc | faire élire un projet de caniparc; budget participatif parc canin | appui → /caniparc/ | < 10 ou non mesuré |
-| /blog/campings-et-hotellerie-de-plein-air-le-parc-canin-qui-fidelise/ | parc canin camping | agility camping; hôtellerie de plein air chien | appui → /agility/ | < 10 ou non mesuré |
+| /blog/campings-et-hotellerie-de-plein-air-le-parc-canin-qui-fidelise/ | parc canin camping | agility camping; prix parc canin camping; hôtellerie de plein air chien | appui → /agility/ | < 10 ou non mesuré |
+| /blog/caniparc-ou-parc-canin-quelle-difference/ | différence caniparc parc canin | aire canine ou caniparc; définition caniparc | appui → /caniparc/ | < 10 ou non mesuré |
 | /blog/cloture-de-parc-canin-hauteur-sas-dentree-et-reglementation/ | clôture parc canin | hauteur clôture chien; sas d'entrée parc canin; loi chien clôture | appui → /caniparc/ | < 10 ou non mesuré |
 | /blog/combien-coute-un-parc-canin-pour-une-commune-budget-detaille/ | combien coûte un parc canin | budget parc canin; coût d'un caniparc | appui → /prix-parc-canin/ | < 10 ou non mesuré |
 | /blog/creation-dun-parc-chien-collectivite-ce-que-dit-la-loi/ | parc canin loi | réglementation parc canin; autorisation ouvrir un parc canin; réglementation parc de loisir pour chien | appui → /caniparc/ | < 10 ou non mesuré |
@@ -52,6 +53,7 @@ Décision d'Antoine du 16/12/2026 (Q-20261216-33, choix 3 « On garde les deux c
 | /blog/inclusion-comment-les-nouveaux-modeles-de-parc-pour-chien-sadaptent-desormais-aux-maitres-a-mobilite-reduite/ | caniparc accessible PMR | parc canin PMR; accessibilité parc canin | appui → /caniparc/ | < 10 ou non mesuré |
 | /blog/les-tendances-2026-de-lagility-en-parc-chien-collectivite/ | tendances agility | agility collectivité; zones d'agility en collectivité | appui → /agility/ | < 10 ou non mesuré |
 | /blog/optimiser-lespace-dun-petit-parc-pour-chien-avec-des-modules-compacts/ | petit parc canin | modules compacts parc canin; aménager un petit parc canin | appui → /jeux-pour-chien-exterieur/ | < 10 ou non mesuré |
+| /blog/parc-canin-en-copropriete-ou-residence-ce-quil-faut-savoir/ | parc canin copropriété | règlement de copropriété parc canin; espace canin résidence | appui → /caniparc/ | < 10 ou non mesuré |
 | /blog/parc-canin-et-assurance-ce-que-la-commune-doit-prevoir/ | assurance parc canin | responsabilité civile parc canin commune; assurer un parc canin | appui → /caniparc/ | < 10 ou non mesuré |
 | /blog/parc-canin-guide-dachat-des-meilleurs-modules-dagility-en-acier/ | modules agility acier | PEHD ou acier parc canin; guide d'achat agrès agility | appui → /produits/ | < 10 ou non mesuré |
 | /blog/pourquoi-le-parc-chien-collectivite-devient-un-critere-dattractivite/ | attractivité parc canin | parc canin ville attractive; pourquoi un parc canin en ville | appui → /caniparc/ | < 10 ou non mesuré |

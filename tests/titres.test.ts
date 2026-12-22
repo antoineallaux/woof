@@ -22,6 +22,10 @@ const pages = {
     title: "Entretien d'un parc canin : checklist et fréquences | Woof!",
     description: "Quoi contrôler et quand : la checklist d'entretien d'un parc canin (agrès, sol, clôture), semaine, mois, trimestre et année, plus le registre et le budget.",
   },
+  'blog/campings-et-hotellerie-de-plein-air-le-parc-canin-qui-fidelise': {
+    title: 'Parc canin en camping : quel prix, quelle surface ? | Woof!',
+    description: "Enclos de 300 à 500 m² : 8 000 à 15 000 €. Agrès dès 2,58 × 2,51 m, clôture, sas, règlement, délais avant la saison : le guide du gérant de camping.",
+  },
   produits: {
     title: 'Matériel agility chien et équipement de parc canin | Woof!',
     description: 'Matériel agility chien pour collectivités : sauts, tunnels, passerelles, balances, mobilier et parcours complets, gammes Agility Sport et Loisir.',
